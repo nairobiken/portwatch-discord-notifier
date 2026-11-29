@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-29T15:57:41.977Z",
+  "updated": "2026-11-29T21:59:39.484Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1414,6 +1414,7 @@
     }
   },
   "news_ids": [
+    "2026-11-29-portwatch-lab",
     "2026-11-27-belobug-dmca",
     "2026-11-26-multiplayer-running",
     "2026-11-25-belobug-way-ahead",
