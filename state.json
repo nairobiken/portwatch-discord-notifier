@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-28T15:58:48.246Z",
+  "updated": "2026-11-29T01:27:21.391Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -11,6 +11,7 @@
       ],
       "verification": null,
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -38,6 +39,7 @@
       ],
       "verification": "portwatch",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -65,6 +67,7 @@
       ],
       "verification": "portwatch",
       "nuked": true,
+      "keep_score": true,
       "nuked_note": "Repository and GitHub account removed by GitHub on Nov 27 for a Terms of Service violation, confirmed by PortWatch. Its progress still counts in our overall number.",
       "gta": {
         "loads": 1,
@@ -92,6 +95,7 @@
       ],
       "verification": "portwatch",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -119,6 +123,7 @@
       ],
       "verification": "self-reported",
       "nuked": true,
+      "keep_score": false,
       "nuked_note": "GitHub repo and the Zettrox account gone on Nov 25 (HTTP 404 by 17:26 UTC). No DMCA notice is published yet.",
       "gta": {
         "loads": 1,
@@ -146,6 +151,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -173,6 +179,7 @@
       ],
       "verification": "portwatch",
       "nuked": true,
+      "keep_score": true,
       "nuked_note": "Repository and GitHub account removed by GitHub on Nov 27 for a Terms of Service violation, as with Belobug, confirmed by PortWatch. Its progress still counts in our overall number.",
       "gta": {
         "loads": 1,
@@ -200,6 +207,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -228,6 +236,7 @@
       ],
       "verification": "portwatch",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -255,6 +264,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -280,6 +290,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -305,6 +316,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": true,
+      "keep_score": false,
       "nuked_note": "Taken down on Nov 25 (the owner's report). Its code was never public; Swaggely's Rumble channel, where it was streamed, still loaded at 18:18 UTC.",
       "gta": {
         "loads": 1,
@@ -330,6 +342,7 @@
       "gpu": [],
       "verification": "portwatch",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -357,6 +370,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -384,6 +398,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -409,6 +424,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -442,6 +458,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -472,6 +489,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -504,6 +522,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -534,6 +553,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": true,
+      "keep_score": false,
       "nuked_note": "GitHub repo gone since about 22:00 UTC on Nov 23 (HTTP 404). Its owner's account is still active and no DMCA notice is published, so it was likely deleted or made private.",
       "gta": {
         "loads": 0,
@@ -564,6 +584,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": true,
+      "keep_score": false,
       "nuked_note": "Discord gone, GitHub repo deleted and creator quit on Nov 23. On Nov 24 a Take-Two DMCA notice disabled its network of 3,007 GitHub forks; separately uploaded copies and a frozen mirror remain.",
       "gta": {
         "loads": 1,
@@ -597,6 +618,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -629,6 +651,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -663,6 +686,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -696,6 +720,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -726,6 +751,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -756,6 +782,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -786,6 +813,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -818,6 +846,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -848,6 +877,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -878,6 +908,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -910,6 +941,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -940,6 +972,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -970,6 +1003,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -1002,6 +1036,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -1032,6 +1067,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -1064,6 +1100,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -1096,6 +1133,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -1128,6 +1166,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -1161,6 +1200,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -1193,6 +1233,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -1223,6 +1264,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -1253,6 +1295,7 @@
       "gpu": [],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 0,
@@ -1285,6 +1328,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -1317,6 +1361,7 @@
       ],
       "verification": "self-reported",
       "nuked": false,
+      "keep_score": false,
       "nuked_note": "",
       "gta": {
         "loads": 1,
@@ -1339,6 +1384,33 @@
       "stage": "Exe runs",
       "summary": "Open continuation of Leonida after its repo went private. It reports GTA VI's exe running past 300 s, executing its draws and presenting to its own window, but every frame reads back black. Self-reported, one RTX 4090.",
       "url": "https://github.com/luizwidmer/palmetto"
+    }
+  },
+  "team_bars": {
+    "whiplash": {
+      "name": "Whiplash",
+      "avatar": "assets/img/efforts/whiplash.jpg",
+      "summary": "Whiplash is working towards a 1:1 match with the Xbox Series X version on medium-to-high-end PCs: rendered at 1440p native, like the Series X, then upscaled to 4K.",
+      "access": "Private: builds are shared only inside the team's own server and aren't hosted or linked anywhere, so a download that claims to be Whiplash's is fake.",
+      "updated_at": "2026-11-28",
+      "score": 60.0,
+      "parts": {
+        "Visual parity": {
+          "display": "90%",
+          "ratio": 0.9,
+          "note": "How close the picture is to the Series X version, including ray tracing on NVIDIA and AMD."
+        },
+        "Memory usage": {
+          "display": "20%",
+          "ratio": 0.2,
+          "note": "Video memory use is still too high for most graphics cards, which keeps the build out of reach for most PCs."
+        },
+        "Frame rate": {
+          "display": "17/30 fps",
+          "ratio": 0.5667,
+          "note": "Frames per second now, against the 30 fps goal."
+        }
+      }
     }
   },
   "news_ids": [
