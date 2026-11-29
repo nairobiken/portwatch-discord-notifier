@@ -12,7 +12,10 @@ PINNED_URL = "https://portwatch-vi.xyz/data/pinned.json"
 SITE_URL = "https://portwatch-vi.xyz/"
 STATE_FILE = "state.json"
 
-USER_AGENT = "PortWatchDiscordNotifier/2.1 (+https://portwatch-vi.xyz/)"
+USER_AGENT = "PortWatchDiscordNotifier/2.2 (+https://portwatch-vi.xyz/)"
+
+# Set to True if you also want unverified automated README "claim" alerts (hidden on the website)
+INCLUDE_UNVERIFIED_CLAIMS = True
 
 STAGE_LABELS = [
     ("playable", "Playable"),
@@ -137,20 +140,67 @@ def effort_url(effort: dict) -> str:
 
 
 def snapshot_effort(effort: dict) -> dict:
+    nuked = effort.get("nuked")
     return {
         "name": effort.get("name") or effort.get("id"),
         "tier": effort.get("tier"),
         "repo": effort.get("repo"),
         "gpu": effort.get("gpu") or [],
         "verification": effort.get("verification"),
-        "nuked": bool(effort.get("nuked")),
-        "nuked_note": (effort.get("nuked") or {}).get("note", "") if isinstance(effort.get("nuked"), dict) else "",
+        "nuked": bool(nuked),
+        "keep_score": bool(nuked.get("keepScore")) if isinstance(nuked, dict) else False,
+        "nuked_note": (nuked.get("note", "") if isinstance(nuked, dict) else ""),
         "gta": effort.get("gta") or {},
         "groundwork": effort.get("groundwork") or {},
         "score": compute_score(effort),
         "stage": get_stage_name(effort),
         "summary": effort.get("summary") or "",
         "url": effort_url(effort),
+    }
+
+
+def part_ratio(part: dict) -> float:
+    if "value" in part and part["value"] is not None:
+        return max(0.0, min(1.0, to_float(part["value"], 0.0)))
+    target = to_float(part.get("target"), 0.0)
+    if target > 0:
+        return max(0.0, min(1.0, to_float(part.get("current"), 0.0) / target))
+    return 0.0
+
+
+def format_part_value(part: dict) -> str:
+    if "current" in part and "target" in part:
+        unit = f" {part['unit']}" if part.get("unit") else ""
+        return f"{part['current']}/{part['target']}{unit}"
+    return f"{int(round(part_ratio(part) * 100))}%"
+
+
+def compute_team_bar_score(team: dict) -> float:
+    parts = [p for p in (team.get("parts") or []) if isinstance(p, dict)]
+    total_w = sum(to_float(p.get("weight"), 1.0) for p in parts)
+    if total_w <= 0:
+        return 0.0
+    weighted = sum(part_ratio(p) * to_float(p.get("weight"), 1.0) for p in parts)
+    return round((weighted / total_w) * 100.0, 1)
+
+
+def snapshot_team_bar(team: dict) -> dict:
+    parts = {}
+    for p in (team.get("parts") or []):
+        if isinstance(p, dict) and p.get("label"):
+            parts[p["label"]] = {
+                "display": format_part_value(p),
+                "ratio": round(part_ratio(p), 4),
+                "note": (p.get("note") or "").strip(),
+            }
+    return {
+        "name": team.get("name") or team.get("id"),
+        "avatar": (team.get("avatar") or "").strip(),
+        "summary": (team.get("summary") or "").strip(),
+        "access": (team.get("access") or "").strip(),
+        "updated_at": (team.get("updatedAt") or "").strip(),
+        "score": compute_team_bar_score(team),
+        "parts": parts,
     }
 
 
@@ -176,19 +226,26 @@ def is_editorial_change(entry: dict) -> bool:
     text = (entry.get("text") or "").strip()
     if not text:
         return False
+    if not INCLUDE_UNVERIFIED_CLAIMS and entry.get("kind") == "claim":
+        return False
     if entry.get("kind") == "new" and text.startswith("Scout spotted "):
         return False
     return True
 
 
 def get_leaders(efforts_map: dict[str, dict]) -> tuple[tuple[str, float] | None, tuple[str, float] | None]:
-    active = [
+    overall_eligible = [
         (eid, e) for eid, e in efforts_map.items()
-        if not e.get("nuked") and e.get("tier") == "tracked"
+        if e.get("tier") == "tracked" and (not e.get("nuked") or e.get("keep_score"))
     ]
-    overall = max(active, key=lambda kv: kv[1]["score"], default=None)
-    public_only = [(eid, e) for eid, e in active if e.get("repo")]
-    public_leader = max(public_only, key=lambda kv: kv[1]["score"], default=None)
+    overall = max(overall_eligible, key=lambda kv: kv[1]["score"], default=None)
+
+    public_eligible = [
+        (eid, e) for eid, e in efforts_map.items()
+        if e.get("tier") == "tracked" and not e.get("nuked") and e.get("repo")
+    ]
+    public_leader = max(public_eligible, key=lambda kv: kv[1]["score"], default=None)
+
     return (
         (overall[0], overall[1]["score"]) if overall else None,
         (public_leader[0], public_leader[1]["score"]) if public_leader else None,
@@ -200,6 +257,11 @@ def build_state(tracker: dict, pinned) -> dict:
         e["id"]: snapshot_effort(e)
         for e in (tracker.get("efforts") or [])
         if isinstance(e, dict) and e.get("id")
+    }
+    team_bars = {
+        t["id"]: snapshot_team_bar(t)
+        for t in (tracker.get("teamBars") or [])
+        if isinstance(t, dict) and t.get("id")
     }
     news_ids = [
         n["id"] for n in (tracker.get("news") or [])
@@ -217,6 +279,7 @@ def build_state(tracker: dict, pinned) -> dict:
         "schema_version": 2,
         "updated": tracker.get("updated"),
         "efforts": efforts,
+        "team_bars": team_bars,
         "news_ids": news_ids,
         "dmca_paths": dmca_paths,
         "editorial_hashes": editorial_hashes,
@@ -236,7 +299,6 @@ def load_old_state() -> dict | None:
             return build_state(old_tracker, data.get("pinned"))
         return None
 
-    # Migrate v2.0 (pinned_text) -> v2.1 (pinned dict)
     if "pinned" not in data:
         data["pinned"] = {
             "show": bool(data.get("pinned_text")),
@@ -246,6 +308,8 @@ def load_old_state() -> dict | None:
             "name": "4lwayz",
             "avatar": "",
         }
+    if "team_bars" not in data:
+        data["team_bars"] = {}
     return data
 
 
@@ -340,7 +404,7 @@ def main() -> None:
             "description": (
                 f"**Overall Leader:** {overall_str}\n"
                 f"**Public Race #1:** {public_str}\n\n"
-                "Watching for progress jumps, new builds, takedowns/DMCAs, news articles, and pinned announcements."
+                "Watching for progress jumps, team bars, new builds, takedowns/DMCAs, news articles, and pinned announcements."
             ),
             "color": 0x7A5CFF,
             "timestamp": now_iso,
@@ -411,7 +475,74 @@ def main() -> None:
                 "timestamp": now_iso,
             })
 
-    # 4. Effort updates
+    # 4. Team bars (e.g., Whiplash — tracked on their own goals outside the main race)
+    old_teams = old_state.get("team_bars") or {}
+    new_teams = new_state["team_bars"]
+    for tid, cur in new_teams.items():
+        if tid not in old_teams:
+            parts_lines = [
+                f"• **{label}:** `{p['display']}`"
+                for label, p in (cur.get("parts") or {}).items()
+            ]
+            desc = (
+                f"`{make_bar(cur['score'])}` **{cur['score']}%**\n\n"
+                f"{truncate(cur['summary'], 350)}\n\n"
+                + "\n".join(parts_lines)
+            )
+            embed = {
+                "title": f"🎯 Team Bar Added: {cur['name']} ({cur['score']}%)",
+                "url": f"{SITE_URL}#team-bars",
+                "description": truncate(desc, 1500),
+                "color": 0x9B59B6,
+                "footer": {"text": f"Team goals tracker • Updated {cur['updated_at'] or 'recently'}"},
+                "timestamp": now_iso,
+            }
+            if cur.get("avatar"):
+                embed["thumbnail"] = {"url": abs_url(cur["avatar"])}
+            embeds.append(embed)
+            continue
+
+        prev = old_teams[tid]
+        prev_parts = prev.get("parts") or {}
+        cur_parts = cur.get("parts") or {}
+        part_changes = []
+        for label, p in cur_parts.items():
+            if label not in prev_parts:
+                part_changes.append(f"• **Added {label}:** `{p['display']}`")
+            elif prev_parts[label].get("display") != p.get("display"):
+                part_changes.append(f"• **{label}:** `{prev_parts[label]['display']}` → **`{p['display']}`**")
+
+        score_changed = abs(cur["score"] - to_float(prev.get("score"), 0.0)) >= 0.1
+        summary_changed = cur.get("summary") != prev.get("summary")
+        access_changed = cur.get("access") != prev.get("access")
+
+        if score_changed or part_changes or summary_changed or access_changed:
+            diff = round(cur["score"] - to_float(prev.get("score"), 0.0), 1)
+            arrow = f"+{diff}%" if diff > 0 else f"{diff}%"
+            score_line = (
+                f"`{make_bar(cur['score'])}` **{prev.get('score')}% → {cur['score']}%** (`{arrow}`)"
+                if score_changed
+                else f"`{make_bar(cur['score'])}` **{cur['score']}%**"
+            )
+            extra = []
+            if access_changed and cur.get("access"):
+                extra.append(f"• **Access:** {truncate(cur['access'], 200)}")
+            if summary_changed and cur.get("summary"):
+                extra.append(f"• **Summary:** {truncate(cur['summary'], 250)}")
+            body = score_line + ("\n\n" + "\n".join(part_changes + extra) if (part_changes or extra) else "")
+            embed = {
+                "title": f"🎯 Team Progress Updated: {cur['name']}",
+                "url": f"{SITE_URL}#team-bars",
+                "description": truncate(body, 1500),
+                "color": 0x2ECC71 if diff > 0 else (0xE67E22 if diff < 0 else 0x9B59B6),
+                "footer": {"text": f"Team goals tracker • Updated {cur['updated_at'] or 'recently'}"},
+                "timestamp": now_iso,
+            }
+            if cur.get("avatar"):
+                embed["thumbnail"] = {"url": abs_url(cur["avatar"])}
+            embeds.append(embed)
+
+    # 5. Effort updates
     old_efforts = old_state.get("efforts") or {}
     new_efforts = new_state["efforts"]
 
@@ -484,23 +615,25 @@ def main() -> None:
                 "timestamp": now_iso,
             })
 
-    # 5. New #1 Leader callout
-    old_overall, old_public = get_leaders(old_efforts)
-    leader_notes = []
-    if overall_leader and (not old_overall or overall_leader[0] != old_overall[0]):
-        leader_notes.append(f"👑 **New Overall Leader:** **{overall_str}**")
-    if public_leader and (not old_public or public_leader[0] != old_public[0]):
-        leader_notes.append(f"🏁 **New #1 in Public Race:** **{public_str}**")
-    if leader_notes:
-        embeds.insert(0, {
-            "title": "🏆 Leaderboard Shake-Up!",
-            "url": f"{SITE_URL}#race",
-            "description": "\n".join(leader_notes),
-            "color": 0xF1C40F,
-            "timestamp": now_iso,
-        })
+    # 6. New #1 Leader callout (only after keep_score is present in saved state)
+    had_keep_score = any("keep_score" in e for e in old_efforts.values())
+    if had_keep_score:
+        old_overall, old_public = get_leaders(old_efforts)
+        leader_notes = []
+        if overall_leader and (not old_overall or overall_leader[0] != old_overall[0]):
+            leader_notes.append(f"👑 **New Overall Leader:** **{overall_str}**")
+        if public_leader and (not old_public or public_leader[0] != old_public[0]):
+            leader_notes.append(f"🏁 **New #1 in Public Race:** **{public_str}**")
+        if leader_notes:
+            embeds.insert(0, {
+                "title": "🏆 Leaderboard Shake-Up!",
+                "url": f"{SITE_URL}#race",
+                "description": "\n".join(leader_notes),
+                "color": 0xF1C40F,
+                "timestamp": now_iso,
+            })
 
-    # 6. Editorial changelog notes (non-scout entries)
+    # 7. Editorial changelog notes (non-scout entries)
     seen_hashes = set(old_state.get("editorial_hashes") or [])
     fresh_editorial = [
         c for c in (tracker.get("changes") or [])
@@ -524,6 +657,9 @@ def main() -> None:
         send_discord(embeds)
         save_state(new_state)
     else:
+        # Save once if migrating keep_score / team_bars into state.json
+        if not had_keep_score:
+            save_state(new_state)
         print(
             f"[OK] Checked PortWatch VI (site updated {tracker.get('updated')}) | "
             f"Overall #1: {overall_str} | Public #1: {public_str} | No new updates."
