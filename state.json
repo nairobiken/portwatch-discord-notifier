@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-11-30T19:20:55.254Z",
-  "community_updated": "2026-11-30T21:39:17.623Z",
+  "updated": "2026-11-30T22:15:02.650Z",
+  "community_updated": "2026-11-30T22:51:33.947Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,20 +1393,20 @@
       "name": "VIctory-NVIDIA",
       "repo": "trustno1-coder/VIctory-NVIDIA",
       "status": "testing",
-      "score": 58.8,
+      "score": 57.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.9,
+        "score": 55.6,
         "fps": 9.7
       },
       "rt_off": {
-        "score": 58.8,
-        "fps": 12.0
+        "score": 57.9,
+        "fps": 12.1
       },
-      "testers": 665,
-      "reports": 547,
+      "testers": 675,
+      "reports": 555,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
     },
     "dexnom": {
@@ -1437,15 +1437,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.8,
-        "fps": 11.5
+        "score": 61.2,
+        "fps": 12.5
       },
       "rt_off": {
         "score": 61.4,
-        "fps": 14.7
+        "fps": 14.8
       },
-      "testers": 376,
-      "reports": 315,
+      "testers": 393,
+      "reports": 329,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
@@ -1462,35 +1462,35 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 23,
-      "reports": 16,
+      "testers": 25,
+      "reports": 18,
       "url": "https://github.com/Slaktarn700/SlaktarnVI"
     },
     "eikkapine-s-amd-victory-build": {
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 62.4,
+      "score": 62.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 50.6,
-        "fps": 7.1
+        "fps": 7.2
       },
       "rt_off": {
-        "score": 62.4,
-        "fps": 14.1
+        "score": 62.5,
+        "fps": 14.4
       },
-      "testers": 150,
-      "reports": 122,
+      "testers": 160,
+      "reports": 132,
       "url": "https://github.com/eikkapine/victory-amd"
     },
     "gta6-engine": {
       "name": "GTA6-Engine",
       "repo": "StanixF/GTA6-Engine",
       "status": "testing",
-      "score": 21.0,
+      "score": 27.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1498,33 +1498,51 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 21.0
+        "score": 27.0
       },
-      "testers": 30,
-      "reports": 20,
+      "testers": 35,
+      "reports": 23,
       "url": "https://github.com/StanixF/GTA6-Engine"
     },
     "victory-nvidia-hwrt": {
       "name": "VIctory-NVIDIA-HWRT",
       "repo": "Leslie-d-a/VIctory-NVIDIA-HWRT",
       "status": "testing",
-      "score": 0.0,
+      "score": 3.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 0.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 0.0
       },
       "testers": 3,
-      "reports": 1,
+      "reports": 2,
       "url": "https://github.com/Leslie-d-a/VIctory-NVIDIA-HWRT"
     },
     "razda4a-xen": {
       "name": "RAZDA4A-XEN",
       "repo": "crossducking/RAZDA4A-XEN",
+      "status": "testing",
+      "score": 3.0,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 3.0
+      },
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 4,
+      "reports": 2,
+      "url": "https://github.com/crossducking/RAZDA4A-XEN"
+    },
+    "victory-xmem": {
+      "name": "VIctory-xmem",
+      "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
       "score": 0.0,
       "best_mode": "RT on",
@@ -1538,29 +1556,70 @@
       },
       "testers": 2,
       "reports": 1,
-      "url": "https://github.com/crossducking/RAZDA4A-XEN"
-    },
-    "victory-xmem": {
-      "name": "VIctory-xmem",
-      "repo": "lobomfz/VIctory-xmem",
-      "status": "testing",
-      "score": 0.0,
-      "best_mode": "RT off",
-      "fps": null,
-      "stage": "",
-      "rt_on": {},
-      "rt_off": {
-        "score": 0.0
-      },
-      "testers": 1,
-      "reports": 1,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 24.0,
+      "score": 27.0,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 27.0
+      },
+      "rt_off": {
+        "score": 24.0
+      },
+      "testers": 13,
+      "reports": 9,
+      "url": "https://github.com/n-romanovich/NVIctory"
+    },
+    "whiplash-amd": {
+      "name": "Whiplash-AMD",
+      "repo": "",
+      "status": "testing",
+      "score": 41.8,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 41.8,
+        "fps": 6.2
+      },
+      "rt_off": {
+        "score": 30.0
+      },
+      "testers": 63,
+      "reports": 38,
+      "url": "https://portwatch-vi.xyz/lab/"
+    },
+    "whiplash-nvidia": {
+      "name": "Whiplash-NVIDIA",
+      "repo": "",
+      "status": "testing",
+      "score": 61.7,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 61.7,
+        "fps": 12.6
+      },
+      "rt_off": {
+        "score": 54.1,
+        "fps": 13.1
+      },
+      "testers": 85,
+      "reports": 49,
+      "url": "https://portwatch-vi.xyz/lab/"
+    },
+    "vesper": {
+      "name": "vesper",
+      "repo": "monte-alt/vesper",
+      "status": "testing",
+      "score": 21.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1568,66 +1627,9 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 24.0
+        "score": 21.0
       },
-      "testers": 9,
-      "reports": 4,
-      "url": "https://github.com/n-romanovich/NVIctory"
-    },
-    "whiplash-amd": {
-      "name": "Whiplash-AMD",
-      "repo": "",
-      "status": "testing",
-      "score": 50.2,
-      "best_mode": "RT off",
-      "fps": null,
-      "stage": "",
-      "rt_on": {
-        "score": 30.0
-      },
-      "rt_off": {
-        "score": 50.2,
-        "fps": 11.3
-      },
-      "testers": 59,
-      "reports": 25,
-      "url": "https://portwatch-vi.xyz/lab/"
-    },
-    "whiplash-nvidia": {
-      "name": "Whiplash-NVIDIA",
-      "repo": "",
-      "status": "testing",
-      "score": 62.6,
-      "best_mode": "RT on",
-      "fps": null,
-      "stage": "",
-      "rt_on": {
-        "score": 62.6,
-        "fps": 12.4
-      },
-      "rt_off": {
-        "score": 54.1,
-        "fps": 13.1
-      },
-      "testers": 79,
-      "reports": 45,
-      "url": "https://portwatch-vi.xyz/lab/"
-    },
-    "vesper": {
-      "name": "vesper",
-      "repo": "monte-alt/vesper",
-      "status": "testing",
-      "score": 0.0,
-      "best_mode": "RT on",
-      "fps": null,
-      "stage": "",
-      "rt_on": {
-        "score": 0.0
-      },
-      "rt_off": {
-        "score": 0.0
-      },
-      "testers": 5,
+      "testers": 11,
       "reports": 4,
       "url": "https://github.com/monte-alt/vesper"
     },
@@ -1635,7 +1637,7 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 3.0,
+      "score": 15.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1643,10 +1645,10 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 15.0
       },
-      "testers": 5,
-      "reports": 4,
+      "testers": 9,
+      "reports": 7,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     }
   },
@@ -1685,9 +1687,9 @@
   "editorial_hashes": [],
   "pinned": {
     "show": true,
-    "text": "The progress updates continuously every hour based on new tests. The new leader [Eikkapine's AMD Victory Build] seems promising due to very low memory usage, check it out!",
+    "text": "Why are the top builds all struggling with memory? 🤔\n\nSome devs think it's the VIctory base code they all share.\n\nAnd some are saying it's time for a complete rewrite...",
     "gif": "",
-    "updated": "2026-11-30T20:04:03Z",
+    "updated": "2026-11-30T23:02:36Z",
     "name": "4lwayz",
     "avatar": "assets/img/4lwayz-2.jpg"
   }
