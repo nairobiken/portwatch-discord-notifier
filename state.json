@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-11-30T16:18:36.611Z",
-  "community_updated": "2026-11-30T17:47:42.544Z",
+  "updated": "2026-11-30T19:20:55.254Z",
+  "community_updated": "2026-11-30T19:50:14.259Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,20 +1393,20 @@
       "name": "VIctory-NVIDIA",
       "repo": "trustno1-coder/VIctory-NVIDIA",
       "status": "testing",
-      "score": 57.0,
+      "score": 58.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 54.9,
-        "fps": 9.8
+        "score": 54.7,
+        "fps": 9.7
       },
       "rt_off": {
-        "score": 57.0,
-        "fps": 11.7
+        "score": 58.5,
+        "fps": 11.8
       },
-      "testers": 616,
-      "reports": 509,
+      "testers": 645,
+      "reports": 533,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
     },
     "dexnom": {
@@ -1424,28 +1424,28 @@
         "score": 44.8,
         "fps": 3.2
       },
-      "testers": 77,
-      "reports": 53,
+      "testers": 79,
+      "reports": 55,
       "url": "https://github.com/DexNom/VIctory"
     },
     "foxhound": {
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 64.9,
+      "score": 61.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 53.5,
-        "fps": 9.9
+        "score": 58.3,
+        "fps": 10.1
       },
       "rt_off": {
-        "score": 64.9,
-        "fps": 14.5
+        "score": 61.2,
+        "fps": 14.6
       },
-      "testers": 273,
-      "reports": 225,
+      "testers": 332,
+      "reports": 275,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
@@ -1457,52 +1457,68 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 0.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 16,
-      "reports": 11,
+      "testers": 19,
+      "reports": 13,
       "url": "https://github.com/Slaktarn700/SlaktarnVI"
     },
     "eikkapine-s-amd-victory-build": {
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 63.2,
+      "score": 63.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 44.6,
-        "fps": 7.4
+        "score": 53.0,
+        "fps": 7.7
       },
       "rt_off": {
-        "score": 63.2,
-        "fps": 14.1
+        "score": 63.6,
+        "fps": 14.4
       },
-      "testers": 113,
-      "reports": 91,
+      "testers": 129,
+      "reports": 106,
       "url": "https://github.com/eikkapine/victory-amd"
     },
     "gta6-engine": {
       "name": "GTA6-Engine",
       "repo": "StanixF/GTA6-Engine",
       "status": "testing",
-      "score": 24.0,
-      "best_mode": "RT on",
+      "score": 15.0,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 24.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 15.0
       },
-      "testers": 23,
-      "reports": 7,
+      "testers": 25,
+      "reports": 18,
       "url": "https://github.com/StanixF/GTA6-Engine"
+    },
+    "nvictory": {
+      "name": "NVIctory",
+      "repo": "n-romanovich/NVIctory",
+      "status": "testing",
+      "score": 0.0,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 2,
+      "reports": 2,
+      "url": "https://github.com/n-romanovich/NVIctory"
     },
     "whiplash-amd": {
       "name": "Whiplash-AMD",
@@ -1516,29 +1532,30 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 9.0
       },
-      "testers": 28,
-      "reports": 17,
+      "testers": 38,
+      "reports": 21,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 58.2,
+      "score": 60.3,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 58.2,
-        "fps": 11.6
+        "score": 60.3,
+        "fps": 11.8
       },
       "rt_off": {
-        "score": 30.0
+        "score": 54.3,
+        "fps": 12.9
       },
-      "testers": 32,
-      "reports": 16,
+      "testers": 64,
+      "reports": 37,
       "url": "https://portwatch-vi.xyz/lab/"
     }
   },
@@ -1577,9 +1594,9 @@
   "editorial_hashes": [],
   "pinned": {
     "show": true,
-    "text": "**The progress bar has changed, for good.** 📊\nUntil now I scored builds by hand, from READMEs and what teams told me. That's how it got to 91%, and a lot of you said that was too high. You were right.\nNow the bar is **your tests in the Lab**: same rules for every build (1440p upscaled to 4K, no frame gen), RT on and off scored apart.\nThe number is lower because it's real. This is the bar from now on, and it only moves when your tests do. 🧪",
+    "text": "The progress updates continuously every hour based on new tests. The new leader [Eikkapine's AMD Victory Build] seems promising due to very low memory usage, check it out!",
     "gif": "",
-    "updated": "2026-11-30T17:45:01Z",
+    "updated": "2026-11-30T20:04:03Z",
     "name": "4lwayz",
     "avatar": "assets/img/4lwayz-2.jpg"
   }
