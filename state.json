@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-29T21:59:39.484Z",
+  "updated": "2026-11-30T13:36:13.152Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1391,8 +1391,8 @@
       "name": "Whiplash",
       "avatar": "assets/img/efforts/whiplash.jpg",
       "summary": "Whiplash is working towards a 1:1 match with the Xbox Series X version on medium-to-high-end PCs: rendered at 1440p native, like the Series X, then upscaled to 4K.",
-      "access": "Private: builds are shared only inside the team's own server and aren't hosted or linked anywhere, so a download that claims to be Whiplash's is fake.",
-      "updated_at": "2026-11-28",
+      "access": "A build is out: the team shares it as a torrent in Whiplash's own Fluxer server. PortWatch doesn't host or link it and hasn't checked the file, so get it only from there: copies posted anywhere else may be fake or carry malware.",
+      "updated_at": "2026-11-30",
       "score": 60.0,
       "parts": {
         "Visual parity": {
