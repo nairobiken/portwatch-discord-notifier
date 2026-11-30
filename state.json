@@ -1,6 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "updated": "2026-11-30T16:18:36.611Z",
+  "community_updated": "2026-11-30T17:47:42.544Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1387,6 +1388,160 @@
     }
   },
   "team_bars": {},
+  "lab_builds": {
+    "victory-nvidia": {
+      "name": "VIctory-NVIDIA",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "status": "testing",
+      "score": 57.0,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 54.9,
+        "fps": 9.8
+      },
+      "rt_off": {
+        "score": 57.0,
+        "fps": 11.7
+      },
+      "testers": 616,
+      "reports": 509,
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    "dexnom": {
+      "name": "DexNom",
+      "repo": "DexNom/VIctory",
+      "status": "testing",
+      "score": 44.8,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 30.0
+      },
+      "rt_off": {
+        "score": 44.8,
+        "fps": 3.2
+      },
+      "testers": 77,
+      "reports": 53,
+      "url": "https://github.com/DexNom/VIctory"
+    },
+    "foxhound": {
+      "name": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "status": "testing",
+      "score": 64.9,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 53.5,
+        "fps": 9.9
+      },
+      "rt_off": {
+        "score": 64.9,
+        "fps": 14.5
+      },
+      "testers": 273,
+      "reports": 225,
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    "slaktarnvi": {
+      "name": "SlaktarnVI",
+      "repo": "Slaktarn700/SlaktarnVI",
+      "status": "testing",
+      "score": 30.0,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 0.0
+      },
+      "rt_off": {
+        "score": 30.0
+      },
+      "testers": 16,
+      "reports": 11,
+      "url": "https://github.com/Slaktarn700/SlaktarnVI"
+    },
+    "eikkapine-s-amd-victory-build": {
+      "name": "Eikkapine's AMD Victory Build",
+      "repo": "eikkapine/victory-amd",
+      "status": "testing",
+      "score": 63.2,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 44.6,
+        "fps": 7.4
+      },
+      "rt_off": {
+        "score": 63.2,
+        "fps": 14.1
+      },
+      "testers": 113,
+      "reports": 91,
+      "url": "https://github.com/eikkapine/victory-amd"
+    },
+    "gta6-engine": {
+      "name": "GTA6-Engine",
+      "repo": "StanixF/GTA6-Engine",
+      "status": "testing",
+      "score": 24.0,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 24.0
+      },
+      "rt_off": {
+        "score": 15.0
+      },
+      "testers": 23,
+      "reports": 7,
+      "url": "https://github.com/StanixF/GTA6-Engine"
+    },
+    "whiplash-amd": {
+      "name": "Whiplash-AMD",
+      "repo": "",
+      "status": "testing",
+      "score": 30.0,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 30.0
+      },
+      "rt_off": {
+        "score": 3.0
+      },
+      "testers": 28,
+      "reports": 17,
+      "url": "https://portwatch-vi.xyz/lab/"
+    },
+    "whiplash-nvidia": {
+      "name": "Whiplash-NVIDIA",
+      "repo": "",
+      "status": "testing",
+      "score": 58.2,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 58.2,
+        "fps": 11.6
+      },
+      "rt_off": {
+        "score": 30.0
+      },
+      "testers": 32,
+      "reports": 16,
+      "url": "https://portwatch-vi.xyz/lab/"
+    }
+  },
   "news_ids": [
     "2026-11-29-portwatch-lab",
     "2026-11-27-belobug-dmca",
