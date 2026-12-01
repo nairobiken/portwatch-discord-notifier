@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-11-30T22:15:02.650Z",
-  "community_updated": "2026-12-01T00:45:15.066Z",
+  "updated": "2026-12-01T02:03:40.758Z",
+  "community_updated": "2026-12-01T03:24:19.136Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,7 +1393,7 @@
       "name": "VIctory-NVIDIA",
       "repo": "trustno1-coder/VIctory-NVIDIA",
       "status": "testing",
-      "score": 59.4,
+      "score": 58.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1402,11 +1402,11 @@
         "fps": 9.8
       },
       "rt_off": {
-        "score": 59.4,
-        "fps": 12.3
+        "score": 58.4,
+        "fps": 12.4
       },
-      "testers": 686,
-      "reports": 563,
+      "testers": 699,
+      "reports": 571,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
     },
     "dexnom": {
@@ -1432,27 +1432,27 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 61.8,
+      "score": 63.2,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 61.8,
-        "fps": 12.8
+        "score": 63.2,
+        "fps": 13.5
       },
       "rt_off": {
-        "score": 61.6,
-        "fps": 14.9
+        "score": 61.3,
+        "fps": 15.1
       },
-      "testers": 414,
-      "reports": 77,
+      "testers": 437,
+      "reports": 84,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
       "name": "SlaktarnVI",
       "repo": "Slaktarn700/SlaktarnVI",
       "status": "testing",
-      "score": 30.0,
+      "score": 40.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1460,49 +1460,31 @@
         "score": 27.0
       },
       "rt_off": {
-        "score": 30.0
+        "score": 40.6
       },
-      "testers": 29,
-      "reports": 19,
+      "testers": 36,
+      "reports": 25,
       "url": "https://github.com/Slaktarn700/SlaktarnVI"
     },
     "eikkapine-s-amd-victory-build": {
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 64.4,
+      "score": 65.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 50.8,
+        "score": 50.9,
         "fps": 7.2
       },
       "rt_off": {
-        "score": 64.4,
-        "fps": 14.8
+        "score": 65.3,
+        "fps": 15.3
       },
-      "testers": 174,
-      "reports": 145,
+      "testers": 191,
+      "reports": 159,
       "url": "https://github.com/eikkapine/victory-amd"
-    },
-    "gta6-engine": {
-      "name": "GTA6-Engine",
-      "repo": "StanixF/GTA6-Engine",
-      "status": "testing",
-      "score": 27.0,
-      "best_mode": "RT off",
-      "fps": null,
-      "stage": "",
-      "rt_on": {
-        "score": 3.0
-      },
-      "rt_off": {
-        "score": 27.0
-      },
-      "testers": 41,
-      "reports": 29,
-      "url": "https://github.com/StanixF/GTA6-Engine"
     },
     "victory-nvidia-hwrt": {
       "name": "VIctory-NVIDIA-HWRT",
@@ -1516,65 +1498,65 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 21.0
       },
-      "testers": 7,
-      "reports": 5,
+      "testers": 10,
+      "reports": 6,
       "url": "https://github.com/Leslie-d-a/VIctory-NVIDIA-HWRT"
     },
     "razda4a-xen": {
       "name": "RAZDA4A-XEN",
       "repo": "crossducking/RAZDA4A-XEN",
       "status": "testing",
-      "score": 3.0,
-      "best_mode": "RT off",
+      "score": 30.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 0.0
+        "score": 30.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 30.0
       },
-      "testers": 5,
-      "reports": 3,
+      "testers": 10,
+      "reports": 4,
       "url": "https://github.com/crossducking/RAZDA4A-XEN"
     },
     "victory-xmem": {
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 3.0,
+      "score": 30.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 3.0
+        "score": 30.0
       },
       "rt_off": {
-        "score": 0.0
+        "score": 30.0
       },
-      "testers": 7,
-      "reports": 4,
+      "testers": 12,
+      "reports": 7,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 34.2,
+      "score": 41.9,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 34.2,
-        "fps": 2.2
+        "score": 41.9,
+        "fps": 2.3
       },
       "rt_off": {
         "score": 24.0
       },
-      "testers": 19,
-      "reports": 14,
+      "testers": 27,
+      "reports": 19,
       "url": "https://github.com/n-romanovich/NVIctory"
     },
     "whiplash-amd": {
@@ -1592,35 +1574,35 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 63,
-      "reports": 38,
+      "testers": 69,
+      "reports": 41,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 61.6,
+      "score": 60.5,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 61.6,
-        "fps": 12.7
+        "score": 60.5,
+        "fps": 12.5
       },
       "rt_off": {
         "score": 53.4,
         "fps": 13.0
       },
-      "testers": 95,
-      "reports": 55,
+      "testers": 102,
+      "reports": 62,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "vesper": {
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 21.0,
+      "score": 24.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1628,10 +1610,10 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 21.0
+        "score": 24.0
       },
-      "testers": 12,
-      "reports": 5,
+      "testers": 15,
+      "reports": 8,
       "url": "https://github.com/monte-alt/vesper"
     },
     "revictory": {
@@ -1648,8 +1630,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 12,
-      "reports": 10,
+      "testers": 19,
+      "reports": 15,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     }
   },
