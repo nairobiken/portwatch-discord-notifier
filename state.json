@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-01T08:40:41.269Z",
+  "updated": "2026-12-01T11:26:45.051Z",
   "community_updated": "2026-12-01T10:41:14.657Z",
   "efforts": {
     "kelvaroq": {
@@ -1751,9 +1751,9 @@
   "editorial_hashes": [],
   "pinned": {
     "show": true,
-    "text": "Why are the top builds all struggling with memory? 🤔\n\nSome devs think it's the VIctory base code they all share.\n\nAnd some are saying it's time for a complete rewrite...",
+    "text": "VIctory-xmem looking very promising, beating almost every known build on linux, we need more testers trying it out to find out for sure.\n\nAnother open source W?",
     "gif": "",
-    "updated": "2026-11-30T23:02:36Z",
+    "updated": "2026-12-01T12:54:24Z",
     "name": "4lwayz",
     "avatar": "assets/img/4lwayz-2.jpg"
   }
