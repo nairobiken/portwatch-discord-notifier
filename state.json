@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-01T05:17:36.492Z",
-  "community_updated": "2026-12-01T07:56:32.059Z",
+  "updated": "2026-12-01T08:40:41.269Z",
+  "community_updated": "2026-12-01T10:41:14.657Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1398,15 +1398,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 54.7,
-        "fps": 9.8
+        "score": 54.5,
+        "fps": 9.7
       },
       "rt_off": {
         "score": 58.8,
         "fps": 12.6
       },
-      "testers": 717,
-      "reports": 584,
+      "testers": 730,
+      "reports": 594,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
     },
     "dexnom": {
@@ -1424,28 +1424,28 @@
         "score": 44.8,
         "fps": 3.2
       },
-      "testers": 80,
-      "reports": 56,
+      "testers": 81,
+      "reports": 57,
       "url": "https://github.com/DexNom/VIctory"
     },
     "foxhound": {
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 65.0,
-      "best_mode": "RT on",
+      "score": 64.1,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 65.0,
-        "fps": 14.1
+        "score": 57.9,
+        "fps": 13.8
       },
       "rt_off": {
-        "score": 64.9,
-        "fps": 15.1
+        "score": 64.1,
+        "fps": 14.9
       },
-      "testers": 474,
-      "reports": 97,
+      "testers": 495,
+      "reports": 401,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
@@ -1470,7 +1470,7 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 65.7,
+      "score": 65.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1479,11 +1479,11 @@
         "fps": 7.3
       },
       "rt_off": {
-        "score": 65.7,
-        "fps": 15.5
+        "score": 65.9,
+        "fps": 15.6
       },
-      "testers": 220,
-      "reports": 183,
+      "testers": 235,
+      "reports": 198,
       "url": "https://github.com/eikkapine/victory-amd"
     },
     "victory-nvidia-hwrt": {
@@ -1500,7 +1500,7 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 16,
+      "testers": 18,
       "reports": 8,
       "url": "https://github.com/Leslie-d-a/VIctory-NVIDIA-HWRT"
     },
@@ -1532,7 +1532,7 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 15,
+      "testers": 20,
       "reports": 4,
       "url": "https://github.com/crossducking/RAZDA4A-XEN"
     },
@@ -1540,19 +1540,19 @@
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 73.6,
+      "score": 79.5,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 73.6,
-        "fps": 17.1
+        "score": 79.5,
+        "fps": 18.4
       },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 21,
-      "reports": 13,
+      "testers": 24,
+      "reports": 15,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
@@ -1570,7 +1570,7 @@
       "rt_off": {
         "score": 24.0
       },
-      "testers": 37,
+      "testers": 39,
       "reports": 26,
       "url": "https://github.com/n-romanovich/NVIctory"
     },
@@ -1578,45 +1578,45 @@
       "name": "Whiplash-AMD",
       "repo": "",
       "status": "testing",
-      "score": 41.9,
+      "score": 41.8,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 41.9,
-        "fps": 6.2
+        "score": 41.8,
+        "fps": 6.1
       },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 72,
-      "reports": 42,
+      "testers": 75,
+      "reports": 43,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 58.6,
+      "score": 58.4,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 58.6,
-        "fps": 12.3
+        "score": 58.4,
+        "fps": 12.2
       },
       "rt_off": {
-        "score": 53.8,
-        "fps": 13.2
+        "score": 53.6,
+        "fps": 13.1
       },
-      "testers": 113,
-      "reports": 68,
+      "testers": 122,
+      "reports": 74,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory": {
       "name": "victory",
       "repo": "FormidableLabs/victory",
-      "status": "testing",
+      "status": "held",
       "score": null,
       "best_mode": "",
       "fps": null,
@@ -1641,8 +1641,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 25,
-      "reports": 13,
+      "testers": 34,
+      "reports": 16,
       "url": "https://github.com/monte-alt/vesper"
     },
     "revictory": {
@@ -1659,8 +1659,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 34,
-      "reports": 9,
+      "testers": 40,
+      "reports": 13,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
@@ -1671,13 +1671,49 @@
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
-      "rt_on": {},
+      "rt_on": {
+        "score": 9.0
+      },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 4,
-      "reports": 4,
+      "testers": 12,
+      "reports": 11,
       "url": "https://github.com/ProjectLeonida/mandy"
+    },
+    "kuma": {
+      "name": "kuma",
+      "repo": "klong4/kuma",
+      "status": "testing",
+      "score": 9.0,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 9.0
+      },
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 3,
+      "reports": 3,
+      "url": "https://github.com/klong4/kuma"
+    },
+    "victory-8gb": {
+      "name": "VIctory-8GB",
+      "repo": "warpGTAIV/VIctory-8GB",
+      "status": "testing",
+      "score": 0.0,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 1,
+      "reports": 1,
+      "url": "https://github.com/warpGTAIV/VIctory-8GB"
     }
   },
   "news_ids": [
