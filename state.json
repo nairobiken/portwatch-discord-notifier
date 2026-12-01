@@ -39,9 +39,9 @@
         "NVIDIA"
       ],
       "verification": "portwatch",
-      "nuked": false,
+      "nuked": true,
       "keep_score": false,
-      "nuked_note": "",
+      "nuked_note": "Disabled on Dec 1 by Take-Two's DMCA notice against trustno1-coder/VIctory-NVIDIA and its fork network (HTTP 451).",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -95,9 +95,9 @@
         "AMD"
       ],
       "verification": "portwatch",
-      "nuked": false,
+      "nuked": true,
       "keep_score": false,
-      "nuked_note": "",
+      "nuked_note": "Disabled on Dec 1 inside VIctory's fork network by Take-Two's DMCA notice against Marvisak/VIctory (HTTP 451).",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -370,9 +370,9 @@
         "NVIDIA"
       ],
       "verification": "self-reported",
-      "nuked": false,
+      "nuked": true,
       "keep_score": false,
-      "nuked_note": "",
+      "nuked_note": "Disabled on Dec 1 by Take-Two's DMCA notice against fxceless/victory-fork and its fork network (HTTP 451).",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -398,9 +398,9 @@
         "AMD"
       ],
       "verification": "self-reported",
-      "nuked": false,
+      "nuked": true,
       "keep_score": false,
-      "nuked_note": "",
+      "nuked_note": "Disabled on Dec 1 by Take-Two's DMCA notice against Marvisak/VIctory and its fork network (HTTP 451).",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -720,9 +720,9 @@
         "AMD"
       ],
       "verification": "self-reported",
-      "nuked": false,
+      "nuked": true,
       "keep_score": false,
-      "nuked_note": "",
+      "nuked_note": "Disabled on Dec 1 by Take-Two's DMCA notice against LooperSalty/AnyXboxX and its fork network (HTTP 451).",
       "gta": {
         "loads": 0,
         "boots": 0,
