@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-01T05:17:36.492Z",
-  "community_updated": "2026-12-01T05:46:09.826Z",
+  "community_updated": "2026-12-01T07:56:32.059Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1405,15 +1405,15 @@
         "score": 58.8,
         "fps": 12.6
       },
-      "testers": 709,
-      "reports": 580,
+      "testers": 717,
+      "reports": 584,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
     },
     "dexnom": {
       "name": "DexNom",
       "repo": "DexNom/VIctory",
       "status": "testing",
-      "score": 45.0,
+      "score": 44.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1421,8 +1421,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 45.0,
-        "fps": 3.3
+        "score": 44.8,
+        "fps": 3.2
       },
       "testers": 80,
       "reports": 56,
@@ -1432,20 +1432,20 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 64.9,
-      "best_mode": "RT off",
+      "score": 65.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.5,
-        "fps": 13.9
+        "score": 65.0,
+        "fps": 14.1
       },
       "rt_off": {
         "score": 64.9,
         "fps": 15.1
       },
-      "testers": 459,
-      "reports": 374,
+      "testers": 474,
+      "reports": 97,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
@@ -1470,20 +1470,20 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 65.3,
+      "score": 65.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 50.9,
-        "fps": 7.2
+        "score": 51.2,
+        "fps": 7.3
       },
       "rt_off": {
-        "score": 65.3,
-        "fps": 15.3
+        "score": 65.7,
+        "fps": 15.5
       },
-      "testers": 209,
-      "reports": 173,
+      "testers": 220,
+      "reports": 183,
       "url": "https://github.com/eikkapine/victory-amd"
     },
     "victory-nvidia-hwrt": {
@@ -1500,9 +1500,23 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 14,
+      "testers": 16,
       "reports": 8,
       "url": "https://github.com/Leslie-d-a/VIctory-NVIDIA-HWRT"
+    },
+    "awesome": {
+      "name": "awesome",
+      "repo": "sindresorhus/awesome",
+      "status": "held",
+      "score": null,
+      "best_mode": "",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {},
+      "testers": 0,
+      "reports": 0,
+      "url": "https://github.com/sindresorhus/awesome"
     },
     "razda4a-xen": {
       "name": "RAZDA4A-XEN",
@@ -1518,7 +1532,7 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 13,
+      "testers": 15,
       "reports": 4,
       "url": "https://github.com/crossducking/RAZDA4A-XEN"
     },
@@ -1526,37 +1540,38 @@
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 30.0,
+      "score": 73.6,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 30.0
+        "score": 73.6,
+        "fps": 17.1
       },
       "rt_off": {
-        "score": 3.0
+        "score": 30.0
       },
-      "testers": 16,
-      "reports": 9,
+      "testers": 21,
+      "reports": 13,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 41.3,
+      "score": 41.1,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 41.3,
+        "score": 41.1,
         "fps": 2.2
       },
       "rt_off": {
         "score": 24.0
       },
-      "testers": 36,
-      "reports": 25,
+      "testers": 37,
+      "reports": 26,
       "url": "https://github.com/n-romanovich/NVIctory"
     },
     "whiplash-amd": {
@@ -1574,8 +1589,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 71,
-      "reports": 41,
+      "testers": 72,
+      "reports": 42,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
@@ -1592,11 +1607,25 @@
       },
       "rt_off": {
         "score": 53.8,
-        "fps": 13.1
+        "fps": 13.2
       },
-      "testers": 109,
-      "reports": 67,
+      "testers": 113,
+      "reports": 68,
       "url": "https://portwatch-vi.xyz/lab/"
+    },
+    "victory": {
+      "name": "victory",
+      "repo": "FormidableLabs/victory",
+      "status": "testing",
+      "score": null,
+      "best_mode": "",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {},
+      "testers": 0,
+      "reports": 0,
+      "url": "https://github.com/FormidableLabs/victory"
     },
     "vesper": {
       "name": "vesper",
@@ -1612,8 +1641,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 21,
-      "reports": 12,
+      "testers": 25,
+      "reports": 13,
       "url": "https://github.com/monte-alt/vesper"
     },
     "revictory": {
@@ -1621,18 +1650,34 @@
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
       "score": 30.0,
-      "best_mode": "RT off",
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 3.0
+        "score": 30.0
       },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 26,
-      "reports": 20,
+      "testers": 34,
+      "reports": 9,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
+    },
+    "mandy": {
+      "name": "mandy",
+      "repo": "ProjectLeonida/mandy",
+      "status": "testing",
+      "score": 30.0,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {
+        "score": 30.0
+      },
+      "testers": 4,
+      "reports": 4,
+      "url": "https://github.com/ProjectLeonida/mandy"
     }
   },
   "news_ids": [
