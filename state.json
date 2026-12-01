@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-01T17:02:53.402Z",
-  "community_updated": "2026-12-01T19:10:48.870Z",
+  "community_updated": "2026-12-01T19:16:32.463Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1437,14 +1437,14 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 58.1,
-        "fps": 13.9
+        "score": 58.3,
+        "fps": 14.0
       },
       "rt_off": {
         "score": 61.0,
         "fps": 15.4
       },
-      "testers": 582,
+      "testers": 583,
       "reports": 466,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
@@ -1508,7 +1508,7 @@
       "name": "RAZDA4A-XEN",
       "repo": "crossducking/RAZDA4A-XEN",
       "status": "testing",
-      "score": 47.8,
+      "score": 47.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1516,8 +1516,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 47.8,
-        "fps": 6.6
+        "score": 47.7,
+        "fps": 6.5
       },
       "testers": 32,
       "reports": 28,
@@ -1641,17 +1641,17 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 71.1,
+      "score": 70.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 57.9,
-        "fps": 10.9
+        "score": 57.7,
+        "fps": 10.8
       },
       "rt_off": {
-        "score": 71.1,
-        "fps": 16.2
+        "score": 70.9,
+        "fps": 16.1
       },
       "testers": 89,
       "reports": 67,
@@ -1661,7 +1661,7 @@
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 66.8,
+      "score": 66.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1669,11 +1669,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 66.8,
-        "fps": 14.3
+        "score": 66.6,
+        "fps": 14.4
       },
-      "testers": 55,
-      "reports": 47,
+      "testers": 56,
+      "reports": 49,
       "url": "https://github.com/ProjectLeonida/mandy"
     },
     "victorynvidialinux": {
@@ -1801,6 +1801,7 @@
     }
   },
   "news_ids": [
+    "2026-12-01-take-two-dmca-victory",
     "2026-11-29-portwatch-lab",
     "2026-11-27-belobug-dmca",
     "2026-11-26-multiplayer-running",
