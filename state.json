@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-01T17:02:53.402Z",
+  "updated": "2026-12-01T20:17:35.350Z",
   "community_updated": "2026-12-01T19:16:32.463Z",
   "efforts": {
     "kelvaroq": {
@@ -41,7 +41,7 @@
       "verification": "portwatch",
       "nuked": true,
       "keep_score": false,
-      "nuked_note": "Disabled on Dec 1 by Take-Two's DMCA notice against trustno1-coder/VIctory-NVIDIA and its fork network (HTTP 451).",
+      "nuked_note": "Disabled on Dec 1 by Take-Two's DMCA notice against trustno1-coder/VIctory-NVIDIA and its fork network (HTTP 451). Retired from PortWatch Lab.",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -97,7 +97,7 @@
       "verification": "portwatch",
       "nuked": true,
       "keep_score": false,
-      "nuked_note": "Disabled on Dec 1 inside VIctory's fork network by Take-Two's DMCA notice against Marvisak/VIctory (HTTP 451).",
+      "nuked_note": "Disabled on Dec 1 inside VIctory's fork network by Take-Two's DMCA notice against Marvisak/VIctory (HTTP 451). Retired from PortWatch Lab.",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -1830,10 +1830,37 @@
     "2026-11-16-kurtaj-plea"
   ],
   "dmca_paths": [
+    "2026/12/2026-12-01-take-two.md",
+    "2026/12/2026-12-01-take-two-2.md",
+    "2026/12/2026-12-01-take-two-3.md",
+    "2026/12/2026-12-01-take-two-4.md",
+    "2026/12/2026-12-01-take-two-5.md",
+    "2026/12/2026-12-01-take-two-6.md",
+    "2026/12/2026-12-01-take-two-7.md",
+    "2026/12/2026-12-01-take-two-8.md",
+    "2026/12/2026-12-01-take-two-9.md",
+    "2026/12/2026-12-01-take-two-10.md",
+    "2026/12/2026-12-01-take-two-11.md",
     "2026/11/2026-11-24-take-two.md",
     "2026/11/2026-11-18-take-two-4.md"
   ],
-  "editorial_hashes": [],
+  "editorial_hashes": [
+    "f1fc59aa91b3d0f9",
+    "f1fc59aa91b3d0f9",
+    "f1fc59aa91b3d0f9",
+    "b4b37712b912fa16",
+    "be7f31e94ff23705",
+    "f1fc59aa91b3d0f9",
+    "069da2599e907d7a",
+    "c379db560edaa76a",
+    "f1fc59aa91b3d0f9",
+    "f1fc59aa91b3d0f9",
+    "7819c24e5eb3f279",
+    "f1fc59aa91b3d0f9",
+    "51529afa61f89dd1",
+    "f1fc59aa91b3d0f9",
+    "f1fc59aa91b3d0f9"
+  ],
   "pinned": {
     "show": true,
     "text": "ReVIctory and Mandy are projects that seem to have promising results so far but need more testing to confirm.",
