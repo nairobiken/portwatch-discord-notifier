@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-02T11:28:14.663Z",
-  "community_updated": "2026-12-02T12:34:16.889Z",
+  "community_updated": "2026-12-02T14:24:55.129Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,7 +1393,7 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 61.3,
+      "score": 65.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1402,49 +1402,50 @@
         "fps": 14.8
       },
       "rt_off": {
-        "score": 61.3,
+        "score": 65.1,
         "fps": 15.8
       },
-      "testers": 642,
-      "reports": 520,
+      "testers": 647,
+      "reports": 525,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
       "name": "SlaktarnVI",
       "repo": "Slaktarn700/SlaktarnVI",
       "status": "testing",
-      "score": 37.9,
-      "best_mode": "RT on",
+      "score": 44.8,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 37.9
       },
       "rt_off": {
-        "score": 37.8
+        "score": 44.8,
+        "fps": 3.4
       },
-      "testers": 56,
-      "reports": 23,
+      "testers": 57,
+      "reports": 38,
       "url": "https://github.com/Slaktarn700/SlaktarnVI"
     },
     "eikkapine-s-amd-victory-build": {
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 66.1,
+      "score": 66.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 51.5,
+        "score": 51.4,
         "fps": 7.5
       },
       "rt_off": {
-        "score": 66.1,
+        "score": 66.4,
         "fps": 15.5
       },
-      "testers": 284,
-      "reports": 238,
+      "testers": 286,
+      "reports": 240,
       "url": "https://github.com/eikkapine/victory-amd"
     },
     "victory-xmem": {
@@ -1456,27 +1457,27 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 75.7,
+        "score": 75.6,
         "fps": 17.7
       },
       "rt_off": {
         "score": 78.3,
-        "fps": 20.2
+        "fps": 20.3
       },
-      "testers": 116,
-      "reports": 63,
+      "testers": 118,
+      "reports": 66,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 41.6,
+      "score": 41.4,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 41.6,
+        "score": 41.4,
         "fps": 2.3
       },
       "rt_off": {
@@ -1502,8 +1503,8 @@
         "score": 49.3,
         "fps": 10.1
       },
-      "testers": 85,
-      "reports": 39,
+      "testers": 87,
+      "reports": 40,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
@@ -1530,12 +1531,12 @@
       "name": "Northstar",
       "repo": "Zetsukae/Northstar",
       "status": "testing",
-      "score": 30.0,
+      "score": 27.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 30.0
+        "score": 27.0
       },
       "rt_off": {
         "score": 15.0
@@ -1567,40 +1568,40 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 71.2,
+      "score": 70.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 60.2,
-        "fps": 11.2
+        "score": 61.8,
+        "fps": 12.0
       },
       "rt_off": {
-        "score": 71.2,
-        "fps": 15.7
+        "score": 70.8,
+        "fps": 15.5
       },
-      "testers": 139,
-      "reports": 113,
+      "testers": 145,
+      "reports": 114,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 69.1,
+      "score": 68.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 52.7,
-        "fps": 6.5
+        "score": 52.9,
+        "fps": 6.6
       },
       "rt_off": {
-        "score": 69.1,
-        "fps": 16.1
+        "score": 68.8,
+        "fps": 16.3
       },
-      "testers": 188,
-      "reports": 158,
+      "testers": 202,
+      "reports": 172,
       "url": "https://github.com/ProjectLeonida/mandy"
     },
     "sixmoon": {
@@ -1617,7 +1618,7 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 24,
+      "testers": 25,
       "reports": 10,
       "url": "https://github.com/srmooon/sixmoon"
     },
@@ -1635,7 +1636,7 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 20,
+      "testers": 21,
       "reports": 11,
       "url": "https://github.com/klong4/kuma"
     },
@@ -1643,20 +1644,20 @@
       "name": "Leila",
       "repo": "tshadofr/Leila",
       "status": "testing",
-      "score": 66.2,
+      "score": 66.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 51.0,
-        "fps": 6.6
+        "score": 52.2,
+        "fps": 7.2
       },
       "rt_off": {
-        "score": 66.2,
-        "fps": 14.4
+        "score": 66.4,
+        "fps": 14.5
       },
-      "testers": 109,
-      "reports": 88,
+      "testers": 115,
+      "reports": 92,
       "url": "https://github.com/tshadofr/Leila"
     },
     "vktory": {
@@ -1671,7 +1672,7 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 15.0
       },
       "testers": 10,
       "reports": 5,
@@ -1681,21 +1682,23 @@
       "name": "Valhalla-xmem",
       "repo": "Skrills68/Valhalla-xmem",
       "status": "testing",
-      "score": null,
-      "best_mode": "",
+      "score": 0.0,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
-      "rt_off": {},
-      "testers": 0,
-      "reports": 0,
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 1,
+      "reports": 1,
       "url": "https://github.com/Skrills68/Valhalla-xmem"
     },
     "minivi": {
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 61.6,
+      "score": 61.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1703,12 +1706,28 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.6,
-        "fps": 12.0
+        "score": 61.9,
+        "fps": 12.3
       },
-      "testers": 42,
-      "reports": 36,
+      "testers": 46,
+      "reports": 40,
       "url": "https://github.com/Androtim/MiniVI"
+    },
+    "ivlime-1-0": {
+      "name": "IVlime-1.0",
+      "repo": "spwebfamily-crypto/IVlime-1.0",
+      "status": "testing",
+      "score": 0.0,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 2,
+      "reports": 2,
+      "url": "https://github.com/spwebfamily-crypto/IVlime-1.0"
     },
     "victory-lite": {
       "name": "VIctory-LITE",
@@ -1730,7 +1749,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 60.8,
+      "score": 30.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1738,18 +1757,17 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 60.8,
-        "fps": 11.4
+        "score": 30.0
       },
-      "testers": 20,
-      "reports": 16,
+      "testers": 25,
+      "reports": 21,
       "url": "https://github.com/composerdemon-design/HITMAN-V7"
     },
     "victory-bogdy": {
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 3.0,
+      "score": 27.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1757,10 +1775,10 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 27.0
       },
-      "testers": 5,
-      "reports": 2,
+      "testers": 6,
+      "reports": 3,
       "url": "https://github.com/ByBogdy/victory-bogdy"
     },
     "longroad": {
@@ -1775,9 +1793,9 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 30.0
       },
-      "testers": 7,
+      "testers": 9,
       "reports": 5,
       "url": "https://github.com/Lesloo/longroad"
     }
