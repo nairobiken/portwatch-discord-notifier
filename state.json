@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-02T11:28:14.663Z",
-  "community_updated": "2026-12-02T14:24:55.129Z",
+  "updated": "2026-12-02T14:28:13.105Z",
+  "community_updated": "2026-12-02T14:57:30.931Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,7 +1393,7 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 65.1,
+      "score": 65.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1402,11 +1402,11 @@
         "fps": 14.8
       },
       "rt_off": {
-        "score": 65.1,
+        "score": 65.3,
         "fps": 15.8
       },
-      "testers": 647,
-      "reports": 525,
+      "testers": 649,
+      "reports": 527,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
@@ -1424,8 +1424,8 @@
         "score": 44.8,
         "fps": 3.4
       },
-      "testers": 57,
-      "reports": 38,
+      "testers": 58,
+      "reports": 39,
       "url": "https://github.com/Slaktarn700/SlaktarnVI"
     },
     "eikkapine-s-amd-victory-build": {
@@ -1462,22 +1462,22 @@
       },
       "rt_off": {
         "score": 78.3,
-        "fps": 20.3
+        "fps": 20.2
       },
-      "testers": 118,
-      "reports": 66,
+      "testers": 121,
+      "reports": 69,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 41.4,
+      "score": 41.3,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 41.4,
+        "score": 41.3,
         "fps": 2.3
       },
       "rt_off": {
@@ -1503,8 +1503,8 @@
         "score": 49.3,
         "fps": 10.1
       },
-      "testers": 87,
-      "reports": 40,
+      "testers": 88,
+      "reports": 41,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
@@ -1531,12 +1531,12 @@
       "name": "Northstar",
       "repo": "Zetsukae/Northstar",
       "status": "testing",
-      "score": 27.0,
+      "score": 30.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 27.0
+        "score": 30.0
       },
       "rt_off": {
         "score": 15.0
@@ -1568,7 +1568,7 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 70.8,
+      "score": 71.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1577,10 +1577,10 @@
         "fps": 12.0
       },
       "rt_off": {
-        "score": 70.8,
-        "fps": 15.5
+        "score": 71.0,
+        "fps": 15.6
       },
-      "testers": 145,
+      "testers": 146,
       "reports": 114,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
@@ -1588,7 +1588,7 @@
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 68.8,
+      "score": 68.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1597,11 +1597,11 @@
         "fps": 6.6
       },
       "rt_off": {
-        "score": 68.8,
+        "score": 68.4,
         "fps": 16.3
       },
-      "testers": 202,
-      "reports": 172,
+      "testers": 205,
+      "reports": 174,
       "url": "https://github.com/ProjectLeonida/mandy"
     },
     "sixmoon": {
@@ -1656,8 +1656,8 @@
         "score": 66.4,
         "fps": 14.5
       },
-      "testers": 115,
-      "reports": 92,
+      "testers": 116,
+      "reports": 93,
       "url": "https://github.com/tshadofr/Leila"
     },
     "vktory": {
@@ -1698,7 +1698,7 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 61.9,
+      "score": 61.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1706,11 +1706,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.9,
-        "fps": 12.3
+        "score": 61.7,
+        "fps": 12.2
       },
-      "testers": 46,
-      "reports": 40,
+      "testers": 47,
+      "reports": 41,
       "url": "https://github.com/Androtim/MiniVI"
     },
     "ivlime-1-0": {
@@ -1741,8 +1741,8 @@
       "rt_off": {
         "score": 0.0
       },
-      "testers": 1,
-      "reports": 1,
+      "testers": 2,
+      "reports": 2,
       "url": "https://github.com/vix0e0e/VIctory-LITE"
     },
     "hitman-v7": {
@@ -1759,8 +1759,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 25,
-      "reports": 21,
+      "testers": 26,
+      "reports": 22,
       "url": "https://github.com/composerdemon-design/HITMAN-V7"
     },
     "victory-bogdy": {
