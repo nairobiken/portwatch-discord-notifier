@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-03T17:15:53.449Z",
+  "updated": "2026-12-03T20:10:38.044Z",
   "community_updated": "2026-12-03T18:20:32.807Z",
   "efforts": {
     "kelvaroq": {
@@ -1924,7 +1924,7 @@
     },
     "darner": {
       "name": "Darner",
-      "repo": "git.gtahub.st/github/codefloe.com--TrustNo1--Darner/releases",
+      "repo": "",
       "status": "testing",
       "score": 76.4,
       "best_mode": "RT off",
@@ -1940,7 +1940,7 @@
       },
       "testers": 267,
       "reports": 228,
-      "url": "https://github.com/git.gtahub.st/github/codefloe.com--TrustNo1--Darner/releases"
+      "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
       "name": "VIctory-INTEL",
@@ -2017,6 +2017,13 @@
     "2026-11-16-kurtaj-plea"
   ],
   "dmca_paths": [
+    "2026/12/2026-12-03-take-two.md",
+    "2026/12/2026-12-03-take-two-2.md",
+    "2026/12/2026-12-03-take-two-3.md",
+    "2026/12/2026-12-03-take-two-4.md",
+    "2026/12/2026-12-03-take-two-5.md",
+    "2026/12/2026-12-03-take-two-7.md",
+    "2026/12/2026-12-03-take-two-8.md",
     "2026/12/2026-12-01-take-two.md",
     "2026/12/2026-12-01-take-two-2.md",
     "2026/12/2026-12-01-take-two-3.md",
@@ -2031,7 +2038,20 @@
     "2026/11/2026-11-24-take-two.md",
     "2026/11/2026-11-18-take-two-4.md"
   ],
-  "editorial_hashes": [],
+  "editorial_hashes": [
+    "5101fd4c691801b6",
+    "5d0317292ca78e49",
+    "af61cb9bdcd8d11d",
+    "5d0317292ca78e49",
+    "f994894d1dfbdd77",
+    "5d0317292ca78e49",
+    "5d0317292ca78e49",
+    "15545a1097fb00ac",
+    "5d0317292ca78e49",
+    "866bc850e6bdd34b",
+    "b0e2e94315c18cbf",
+    "5d0317292ca78e49"
+  ],
   "pinned": {
     "show": true,
     "text": "ReVIctory and Mandy are projects that seem to have promising results so far but need more testing to confirm.",
