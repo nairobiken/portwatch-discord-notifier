@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-04T07:41:19.391Z",
-  "community_updated": "2026-12-04T09:13:04.044Z",
+  "updated": "2026-12-04T10:20:42.166Z",
+  "community_updated": "2026-12-04T10:28:21.853Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1398,15 +1398,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 58.5,
-        "fps": 14.2
+        "score": 58.7,
+        "fps": 14.3
       },
       "rt_off": {
         "score": 65.2,
         "fps": 15.6
       },
-      "testers": 703,
-      "reports": 577,
+      "testers": 705,
+      "reports": 578,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
@@ -1445,15 +1445,15 @@
         "score": 68.6,
         "fps": 16.5
       },
-      "testers": 307,
-      "reports": 257,
+      "testers": 308,
+      "reports": 258,
       "url": "https://github.com/eikkapine/victory-amd"
     },
     "victory-xmem": {
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 77.7,
+      "score": 78.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1462,7 +1462,7 @@
         "fps": 18.4
       },
       "rt_off": {
-        "score": 77.7,
+        "score": 78.0,
         "fps": 20.6
       },
       "testers": 165,
@@ -1473,7 +1473,7 @@
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 57.7,
+      "score": 57.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1482,8 +1482,8 @@
         "fps": 2.5
       },
       "rt_off": {
-        "score": 57.7,
-        "fps": 12.7
+        "score": 57.8,
+        "fps": 12.8
       },
       "testers": 65,
       "reports": 37,
@@ -1525,8 +1525,8 @@
         "score": 60.2,
         "fps": 12.6
       },
-      "testers": 145,
-      "reports": 84,
+      "testers": 146,
+      "reports": 85,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "northstar": {
@@ -1543,7 +1543,7 @@
       "rt_off": {
         "score": 15.0
       },
-      "testers": 18,
+      "testers": 19,
       "reports": 7,
       "url": "https://github.com/Zetsukae/Northstar"
     },
@@ -1576,15 +1576,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 65.6,
-        "fps": 12.9
+        "score": 65.2,
+        "fps": 12.8
       },
       "rt_off": {
         "score": 71.2,
         "fps": 16.6
       },
-      "testers": 217,
-      "reports": 176,
+      "testers": 218,
+      "reports": 177,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
@@ -1629,7 +1629,7 @@
       "name": "sixmoon",
       "repo": "srmooon/sixmoon",
       "status": "testing",
-      "score": 66.5,
+      "score": 66.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1637,11 +1637,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 66.5,
-        "fps": 14.3
+        "score": 66.9,
+        "fps": 14.5
       },
-      "testers": 58,
-      "reports": 49,
+      "testers": 59,
+      "reports": 50,
       "url": "https://github.com/srmooon/sixmoon"
     },
     "kuma": {
@@ -1729,7 +1729,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 45.1,
+        "score": 45.2,
         "fps": 3.7
       },
       "rt_off": {
@@ -1773,15 +1773,15 @@
         "score": 59.6,
         "fps": 10.8
       },
-      "testers": 32,
-      "reports": 31,
+      "testers": 33,
+      "reports": 32,
       "url": "https://github.com/vix0e0e/VIctory-LITE"
     },
     "hitman-v7": {
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 60.5,
+      "score": 60.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1789,8 +1789,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 60.5,
-        "fps": 11.6
+        "score": 60.6,
+        "fps": 11.7
       },
       "testers": 45,
       "reports": 39,
@@ -1818,19 +1818,19 @@
       "name": "longroad",
       "repo": "Lesloo/longroad",
       "status": "testing",
-      "score": 68.2,
+      "score": 66.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 56.7,
+        "score": 62.0,
         "fps": 13.2
       },
       "rt_off": {
-        "score": 68.2,
-        "fps": 16.8
+        "score": 66.1,
+        "fps": 16.9
       },
-      "testers": 48,
+      "testers": 49,
       "reports": 36,
       "url": "https://github.com/Lesloo/longroad"
     },
@@ -1848,8 +1848,8 @@
       "rt_off": {
         "score": 3.0
       },
-      "testers": 6,
-      "reports": 5,
+      "testers": 7,
+      "reports": 6,
       "url": "https://github.com/fxceless/blackbebec"
     },
     "linkoarts-build": {
@@ -1864,8 +1864,8 @@
       "rt_off": {
         "score": 0.0
       },
-      "testers": 1,
-      "reports": 1,
+      "testers": 2,
+      "reports": 2,
       "url": "https://github.com/linkoovosh/LinkoArts-build"
     },
     "revictory-rdna3": {
@@ -1960,27 +1960,27 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.2,
+      "score": 75.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 68.1,
+        "score": 67.8,
         "fps": 15.3
       },
       "rt_off": {
-        "score": 75.2,
-        "fps": 19.4
+        "score": 75.4,
+        "fps": 19.5
       },
-      "testers": 433,
-      "reports": 365,
+      "testers": 439,
+      "reports": 369,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
       "name": "VIctory-INTEL",
       "repo": "djesseazy/VIctory-INTEL",
       "status": "testing",
-      "score": 15.0,
+      "score": 24.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1988,10 +1988,10 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 15.0
+        "score": 24.0
       },
-      "testers": 4,
-      "reports": 4,
+      "testers": 5,
+      "reports": 5,
       "url": "https://github.com/djesseazy/VIctory-INTEL"
     },
     "victory-nvidia-fire": {
