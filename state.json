@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-04T19:22:44.005Z",
-  "community_updated": "2026-12-04T19:44:14.641Z",
+  "community_updated": "2026-12-04T20:35:56.172Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1422,8 +1422,8 @@
         "fps": 9.6
       },
       "rt_off": {
-        "score": 47.4,
-        "fps": 3.6
+        "score": 47.2,
+        "fps": 3.5
       },
       "testers": 63,
       "reports": 25,
@@ -1433,7 +1433,7 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 69.2,
+      "score": 69.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1442,8 +1442,8 @@
         "fps": 8.0
       },
       "rt_off": {
-        "score": 69.2,
-        "fps": 16.8
+        "score": 69.3,
+        "fps": 16.9
       },
       "testers": 310,
       "reports": 260,
@@ -1453,27 +1453,27 @@
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 78.3,
-      "best_mode": "RT on",
+      "score": 78.1,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 78.3,
-        "fps": 18.5
+        "score": 77.8,
+        "fps": 18.3
       },
       "rt_off": {
         "score": 78.1,
         "fps": 21.0
       },
-      "testers": 173,
-      "reports": 91,
+      "testers": 175,
+      "reports": 102,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 56.5,
+      "score": 56.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1482,8 +1482,8 @@
         "fps": 2.4
       },
       "rt_off": {
-        "score": 56.5,
-        "fps": 12.4
+        "score": 56.3,
+        "fps": 12.3
       },
       "testers": 66,
       "reports": 38,
@@ -1498,8 +1498,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 48.5,
-        "fps": 6.6
+        "score": 48.8,
+        "fps": 6.7
       },
       "rt_off": {
         "score": 49.7,
@@ -1583,15 +1583,15 @@
         "score": 72.4,
         "fps": 17.2
       },
-      "testers": 228,
-      "reports": 185,
+      "testers": 229,
+      "reports": 186,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 70.6,
+      "score": 69.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1600,11 +1600,11 @@
         "fps": 10.2
       },
       "rt_off": {
-        "score": 70.6,
-        "fps": 16.5
+        "score": 69.9,
+        "fps": 16.4
       },
-      "testers": 292,
-      "reports": 248,
+      "testers": 293,
+      "reports": 249,
       "url": "https://github.com/ProjectLeonida/mandy"
     },
     "victorynvidialinux": {
@@ -1629,7 +1629,7 @@
       "name": "sixmoon",
       "repo": "srmooon/sixmoon",
       "status": "testing",
-      "score": 66.9,
+      "score": 66.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1637,7 +1637,7 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 66.9,
+        "score": 66.1,
         "fps": 14.5
       },
       "testers": 62,
@@ -1724,20 +1724,20 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 65.7,
+      "score": 65.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 44.9,
-        "fps": 3.6
+        "score": 44.7,
+        "fps": 3.5
       },
       "rt_off": {
-        "score": 65.7,
-        "fps": 13.4
+        "score": 65.5,
+        "fps": 13.3
       },
-      "testers": 86,
-      "reports": 76,
+      "testers": 87,
+      "reports": 77,
       "url": "https://github.com/Androtim/MiniVI"
     },
     "ivlime-1-0": {
@@ -1762,7 +1762,7 @@
       "name": "VIctory-LITE",
       "repo": "vix0e0e/VIctory-LITE",
       "status": "testing",
-      "score": 60.6,
+      "score": 60.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1770,8 +1770,8 @@
         "score": 15.0
       },
       "rt_off": {
-        "score": 60.6,
-        "fps": 10.9
+        "score": 60.8,
+        "fps": 10.8
       },
       "testers": 34,
       "reports": 32,
@@ -1819,20 +1819,20 @@
       "name": "longroad",
       "repo": "Lesloo/longroad",
       "status": "testing",
-      "score": 64.7,
+      "score": 67.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 61.6,
+        "score": 56.3,
         "fps": 13.0
       },
       "rt_off": {
-        "score": 64.7,
+        "score": 67.2,
         "fps": 16.4
       },
-      "testers": 52,
-      "reports": 37,
+      "testers": 53,
+      "reports": 38,
       "url": "https://github.com/Lesloo/longroad"
     },
     "blackbebec": {
@@ -1970,15 +1970,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.5,
-        "fps": 14.8
+        "score": 68.1,
+        "fps": 15.1
       },
       "rt_off": {
         "score": 75.2,
         "fps": 19.2
       },
-      "testers": 567,
-      "reports": 483,
+      "testers": 580,
+      "reports": 494,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2057,14 +2057,16 @@
       "name": "victory-rx580",
       "repo": "bymsec/victory-rx580",
       "status": "testing",
-      "score": null,
-      "best_mode": "",
+      "score": 0.0,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
-      "rt_off": {},
-      "testers": 0,
-      "reports": 0,
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 1,
+      "reports": 1,
       "url": "https://github.com/bymsec/victory-rx580"
     }
   },
