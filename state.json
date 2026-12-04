@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-04T04:30:50.454Z",
-  "community_updated": "2026-12-04T05:15:48.608Z",
+  "community_updated": "2026-12-04T06:23:59.079Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1413,13 +1413,13 @@
       "name": "SlaktarnVI",
       "repo": "Slaktarn700/SlaktarnVI",
       "status": "testing",
-      "score": 58.3,
+      "score": 58.1,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 58.3,
-        "fps": 9.4
+        "score": 58.1,
+        "fps": 9.3
       },
       "rt_off": {
         "score": 47.4,
@@ -1525,8 +1525,8 @@
         "score": 60.2,
         "fps": 12.6
       },
-      "testers": 144,
-      "reports": 83,
+      "testers": 145,
+      "reports": 84,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "northstar": {
@@ -1551,7 +1551,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 62.9,
+      "score": 62.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1560,8 +1560,8 @@
         "fps": 11.6
       },
       "rt_off": {
-        "score": 62.9,
-        "fps": 12.9
+        "score": 62.7,
+        "fps": 12.8
       },
       "testers": 75,
       "reports": 48,
@@ -1583,8 +1583,8 @@
         "score": 71.2,
         "fps": 16.6
       },
-      "testers": 211,
-      "reports": 171,
+      "testers": 214,
+      "reports": 174,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
@@ -1596,8 +1596,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.8,
-        "fps": 10.2
+        "score": 60.0,
+        "fps": 10.3
       },
       "rt_off": {
         "score": 70.4,
@@ -1629,7 +1629,7 @@
       "name": "sixmoon",
       "repo": "srmooon/sixmoon",
       "status": "testing",
-      "score": 66.6,
+      "score": 66.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1637,27 +1637,27 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 66.6,
+        "score": 66.7,
         "fps": 14.4
       },
-      "testers": 55,
-      "reports": 47,
+      "testers": 56,
+      "reports": 48,
       "url": "https://github.com/srmooon/sixmoon"
     },
     "kuma": {
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 63.8,
+      "score": 62.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.1,
-        "fps": 9.2
+        "score": 55.3,
+        "fps": 9.3
       },
       "rt_off": {
-        "score": 63.8,
+        "score": 62.7,
         "fps": 12.9
       },
       "testers": 38,
@@ -1668,7 +1668,7 @@
       "name": "Leila",
       "repo": "tshadofr/Leila",
       "status": "testing",
-      "score": 64.6,
+      "score": 64.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1677,8 +1677,8 @@
         "fps": 7.6
       },
       "rt_off": {
-        "score": 64.6,
-        "fps": 13.8
+        "score": 64.4,
+        "fps": 13.7
       },
       "testers": 154,
       "reports": 126,
@@ -1724,17 +1724,17 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 63.1,
+      "score": 62.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 47.0,
+        "score": 46.9,
         "fps": 3.7
       },
       "rt_off": {
-        "score": 63.1,
-        "fps": 12.7
+        "score": 62.9,
+        "fps": 12.6
       },
       "testers": 81,
       "reports": 72,
@@ -1781,7 +1781,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 61.0,
+      "score": 60.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1789,11 +1789,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.0,
-        "fps": 11.9
+        "score": 60.6,
+        "fps": 11.7
       },
-      "testers": 44,
-      "reports": 38,
+      "testers": 45,
+      "reports": 39,
       "url": "https://github.com/composerdemon-design/HITMAN-V7"
     },
     "victory-bogdy": {
@@ -1818,20 +1818,20 @@
       "name": "longroad",
       "repo": "Lesloo/longroad",
       "status": "testing",
-      "score": 65.9,
+      "score": 67.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 62.2,
-        "fps": 13.3
+        "score": 56.7,
+        "fps": 13.2
       },
       "rt_off": {
-        "score": 65.9,
-        "fps": 16.8
+        "score": 67.6,
+        "fps": 16.6
       },
-      "testers": 46,
-      "reports": 34,
+      "testers": 47,
+      "reports": 35,
       "url": "https://github.com/Lesloo/longroad"
     },
     "blackbebec": {
@@ -1856,14 +1856,16 @@
       "name": "LinkoArts-build",
       "repo": "linkoovosh/LinkoArts-build",
       "status": "testing",
-      "score": null,
-      "best_mode": "",
+      "score": 0.0,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
-      "rt_off": {},
-      "testers": 0,
-      "reports": 0,
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 1,
+      "reports": 1,
       "url": "https://github.com/linkoovosh/LinkoArts-build"
     },
     "revictory-rdna3": {
@@ -1906,18 +1908,18 @@
       "name": "VIctory-xmem-cadyx",
       "repo": "Xayia/VIctory-xmem-cadyx",
       "status": "testing",
-      "score": 9.0,
-      "best_mode": "RT off",
+      "score": 30.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 3.0
+        "score": 30.0
       },
       "rt_off": {
-        "score": 9.0
+        "score": 3.0
       },
       "testers": 9,
-      "reports": 6,
+      "reports": 4,
       "url": "https://github.com/Xayia/VIctory-xmem-cadyx"
     },
     "arbor-mix": {
@@ -1958,20 +1960,20 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.2,
+      "score": 75.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 68.0,
-        "fps": 15.7
+        "fps": 15.6
       },
       "rt_off": {
-        "score": 75.2,
+        "score": 75.0,
         "fps": 19.3
       },
-      "testers": 407,
-      "reports": 346,
+      "testers": 416,
+      "reports": 353,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
