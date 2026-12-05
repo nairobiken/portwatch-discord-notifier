@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-05T01:41:55.556Z",
-  "community_updated": "2026-12-05T03:05:43.750Z",
+  "community_updated": "2026-12-05T04:09:29.257Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,7 +1393,7 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 64.8,
+      "score": 64.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1402,7 +1402,7 @@
         "fps": 14.4
       },
       "rt_off": {
-        "score": 64.8,
+        "score": 64.9,
         "fps": 15.4
       },
       "testers": 713,
@@ -1465,7 +1465,7 @@
         "score": 78.3,
         "fps": 21.0
       },
-      "testers": 183,
+      "testers": 184,
       "reports": 106,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
@@ -1518,8 +1518,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.9,
-        "fps": 12.7
+        "score": 59.7,
+        "fps": 12.6
       },
       "rt_off": {
         "score": 60.2,
@@ -1551,7 +1551,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 61.2,
+      "score": 61.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1559,8 +1559,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.2,
-        "fps": 12.1
+        "score": 61.3,
+        "fps": 12.2
       },
       "testers": 78,
       "reports": 50,
@@ -1582,8 +1582,8 @@
         "score": 75.0,
         "fps": 18.4
       },
-      "testers": 241,
-      "reports": 197,
+      "testers": 242,
+      "reports": 198,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
@@ -1652,7 +1652,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.1,
+        "score": 55.3,
         "fps": 9.3
       },
       "rt_off": {
@@ -1679,8 +1679,8 @@
         "score": 63.6,
         "fps": 13.7
       },
-      "testers": 162,
-      "reports": 133,
+      "testers": 163,
+      "reports": 134,
       "url": "https://github.com/tshadofr/Leila"
     },
     "vktory": {
@@ -1761,7 +1761,7 @@
       "name": "VIctory-LITE",
       "repo": "vix0e0e/VIctory-LITE",
       "status": "testing",
-      "score": 59.8,
+      "score": 60.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1769,8 +1769,8 @@
         "score": 15.0
       },
       "rt_off": {
-        "score": 59.8,
-        "fps": 10.3
+        "score": 60.3,
+        "fps": 10.6
       },
       "testers": 35,
       "reports": 33,
@@ -1823,7 +1823,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.7,
+        "score": 61.0,
         "fps": 12.8
       },
       "rt_off": {
@@ -1901,7 +1901,7 @@
         "score": 63.0,
         "fps": 17.9
       },
-      "testers": 27,
+      "testers": 28,
       "reports": 22,
       "url": "https://github.com/ToLIManl/VIctory-Hydra"
     },
@@ -1964,7 +1964,7 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.2,
+      "score": 75.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1973,11 +1973,11 @@
         "fps": 14.6
       },
       "rt_off": {
-        "score": 75.2,
+        "score": 75.5,
         "fps": 19.2
       },
-      "testers": 638,
-      "reports": 540,
+      "testers": 645,
+      "reports": 547,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
