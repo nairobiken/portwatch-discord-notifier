@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-05T15:58:15.440Z",
-  "community_updated": "2026-12-05T16:35:19.487Z",
+  "community_updated": "2026-12-05T17:16:48.144Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,17 +1393,17 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 65.4,
+      "score": 65.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.3,
-        "fps": 14.6
+        "score": 59.5,
+        "fps": 14.7
       },
       "rt_off": {
-        "score": 65.4,
-        "fps": 15.6
+        "score": 65.5,
+        "fps": 15.7
       },
       "testers": 716,
       "reports": 588,
@@ -1453,20 +1453,20 @@
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 78.0,
+      "score": 78.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 76.2,
-        "fps": 17.8
+        "score": 76.5,
+        "fps": 17.9
       },
       "rt_off": {
-        "score": 78.0,
-        "fps": 20.8
+        "score": 78.4,
+        "fps": 20.9
       },
-      "testers": 192,
-      "reports": 111,
+      "testers": 193,
+      "reports": 112,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
@@ -1513,8 +1513,8 @@
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 60.4,
-      "best_mode": "RT on",
+      "score": 60.8,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
@@ -1522,11 +1522,11 @@
         "fps": 12.8
       },
       "rt_off": {
-        "score": 60.2,
+        "score": 60.8,
         "fps": 12.6
       },
       "testers": 147,
-      "reports": 86,
+      "reports": 65,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "northstar": {
@@ -1551,7 +1551,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 63.1,
+      "score": 63.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1559,8 +1559,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 63.1,
-        "fps": 12.9
+        "score": 63.3,
+        "fps": 13.0
       },
       "testers": 82,
       "reports": 52,
@@ -1570,17 +1570,17 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 74.9,
+      "score": 75.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.2,
-        "fps": 13.8
+        "score": 66.6,
+        "fps": 13.7
       },
       "rt_off": {
-        "score": 74.9,
-        "fps": 18.6
+        "score": 75.3,
+        "fps": 18.7
       },
       "testers": 254,
       "reports": 206,
@@ -1595,7 +1595,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.7,
+        "score": 59.9,
         "fps": 10.3
       },
       "rt_off": {
@@ -1723,16 +1723,16 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 63.7,
+      "score": 66.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.4,
-        "fps": 12.2
+        "score": 55.1,
+        "fps": 11.5
       },
       "rt_off": {
-        "score": 63.7,
+        "score": 66.4,
         "fps": 14.5
       },
       "testers": 96,
@@ -1766,7 +1766,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 12.0
+        "score": 9.0
       },
       "rt_off": {
         "score": 60.7,
@@ -1780,7 +1780,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 61.3,
+      "score": 61.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1788,8 +1788,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.3,
-        "fps": 12.1
+        "score": 61.4,
+        "fps": 12.2
       },
       "testers": 47,
       "reports": 40,
@@ -1838,18 +1838,18 @@
       "name": "blackbebec",
       "repo": "fxceless/blackbebec",
       "status": "testing",
-      "score": 3.0,
-      "best_mode": "RT off",
+      "score": 0.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 0.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 0.0
       },
       "testers": 7,
-      "reports": 6,
+      "reports": 3,
       "url": "https://github.com/fxceless/blackbebec"
     },
     "linkoarts-build": {
@@ -1883,15 +1883,15 @@
         "score": 79.2,
         "fps": 21.9
       },
-      "testers": 93,
-      "reports": 73,
+      "testers": 96,
+      "reports": 76,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
     "victory-hydra": {
       "name": "VIctory-Hydra",
       "repo": "ToLIManl/VIctory-Hydra",
       "status": "testing",
-      "score": 63.7,
+      "score": 72.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1899,7 +1899,7 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 63.7,
+        "score": 72.3,
         "fps": 18.3
       },
       "testers": 34,
@@ -1928,7 +1928,7 @@
       "name": "Arbor-mix",
       "repo": "0Arbor0/Arbor-mix",
       "status": "testing",
-      "score": 72.5,
+      "score": 72.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1936,11 +1936,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 72.5,
-        "fps": 17.6
+        "score": 72.3,
+        "fps": 17.5
       },
-      "testers": 38,
-      "reports": 30,
+      "testers": 39,
+      "reports": 31,
       "url": "https://github.com/0Arbor0/Arbor-mix"
     },
     "victory-amd-xen": {
@@ -1965,7 +1965,7 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.5,
+      "score": 75.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1974,11 +1974,11 @@
         "fps": 14.9
       },
       "rt_off": {
-        "score": 75.5,
-        "fps": 19.3
+        "score": 75.4,
+        "fps": 19.4
       },
-      "testers": 719,
-      "reports": 611,
+      "testers": 723,
+      "reports": 615,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2103,22 +2103,22 @@
     },
     "cnf": {
       "name": "CNF",
-      "repo": "",
+      "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 74.3,
+      "score": 84.4,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 74.3,
-        "fps": 21.1
+        "score": 84.4,
+        "fps": 21.7
       },
       "rt_off": {
-        "score": 3.0
+        "score": 30.0
       },
-      "testers": 13,
-      "reports": 11,
-      "url": "https://portwatch-vi.xyz/lab/"
+      "testers": 32,
+      "reports": 27,
+      "url": "https://github.com/gamingwithhomie/larp"
     }
   },
   "news_ids": [
