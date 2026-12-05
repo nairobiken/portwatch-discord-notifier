@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-05T10:08:00.968Z",
-  "community_updated": "2026-12-05T11:40:28.203Z",
+  "community_updated": "2026-12-05T12:42:43.853Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1413,13 +1413,13 @@
       "name": "SlaktarnVI",
       "repo": "Slaktarn700/SlaktarnVI",
       "status": "testing",
-      "score": 60.0,
+      "score": 59.8,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 60.0,
-        "fps": 9.7
+        "score": 59.8,
+        "fps": 9.6
       },
       "rt_off": {
         "score": 47.2,
@@ -1551,7 +1551,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 62.0,
+      "score": 62.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1559,8 +1559,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 62.0,
-        "fps": 12.6
+        "score": 62.2,
+        "fps": 12.7
       },
       "testers": 81,
       "reports": 51,
@@ -1575,8 +1575,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.4,
-        "fps": 14.0
+        "score": 67.2,
+        "fps": 13.9
       },
       "rt_off": {
         "score": 74.3,
@@ -1667,7 +1667,7 @@
       "name": "Leila",
       "repo": "tshadofr/Leila",
       "status": "testing",
-      "score": 64.2,
+      "score": 64.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1676,7 +1676,7 @@
         "fps": 7.7
       },
       "rt_off": {
-        "score": 64.2,
+        "score": 64.4,
         "fps": 14.0
       },
       "testers": 165,
@@ -1728,8 +1728,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.4,
-        "fps": 12.2
+        "score": 55.2,
+        "fps": 12.1
       },
       "rt_off": {
         "score": 65.1,
@@ -1799,7 +1799,7 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 67.9,
+      "score": 68.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1807,8 +1807,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 67.9,
-        "fps": 16.5
+        "score": 68.1,
+        "fps": 16.6
       },
       "testers": 41,
       "reports": 33,
@@ -1856,13 +1856,13 @@
       "name": "LinkoArts-build",
       "repo": "linkoovosh/LinkoArts-build",
       "status": "testing",
-      "score": 3.0,
+      "score": 0.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
       "rt_off": {
-        "score": 3.0
+        "score": 0.0
       },
       "testers": 2,
       "reports": 2,
@@ -1872,7 +1872,7 @@
       "name": "ReVictory-RDNA3",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "status": "testing",
-      "score": 81.7,
+      "score": 81.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1880,11 +1880,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 81.7,
-        "fps": 21.3
+        "score": 81.5,
+        "fps": 21.1
       },
-      "testers": 47,
-      "reports": 37,
+      "testers": 52,
+      "reports": 40,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
     "victory-hydra": {
@@ -1902,8 +1902,8 @@
         "score": 63.7,
         "fps": 18.3
       },
-      "testers": 29,
-      "reports": 23,
+      "testers": 31,
+      "reports": 25,
       "url": "https://github.com/ToLIManl/VIctory-Hydra"
     },
     "victory-xmem-cadyx": {
@@ -1965,20 +1965,20 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.7,
+      "score": 75.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.3,
-        "fps": 14.8
+        "score": 67.5,
+        "fps": 14.9
       },
       "rt_off": {
-        "score": 75.7,
-        "fps": 19.3
+        "score": 75.5,
+        "fps": 19.2
       },
-      "testers": 681,
-      "reports": 581,
+      "testers": 686,
+      "reports": 585,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2067,8 +2067,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 5,
-      "reports": 4,
+      "testers": 6,
+      "reports": 5,
       "url": "https://github.com/bymsec/victory-rx580"
     }
   },
