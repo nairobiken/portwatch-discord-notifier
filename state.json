@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-05T04:19:17.304Z",
-  "community_updated": "2026-12-05T05:25:55.899Z",
+  "community_updated": "2026-12-05T06:28:36.720Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1398,15 +1398,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 58.7,
-        "fps": 14.3
+        "score": 58.9,
+        "fps": 14.4
       },
       "rt_off": {
         "score": 64.9,
         "fps": 15.4
       },
-      "testers": 713,
-      "reports": 585,
+      "testers": 714,
+      "reports": 586,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     "slaktarnvi": {
@@ -1433,7 +1433,7 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 69.3,
+      "score": 69.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1442,8 +1442,8 @@
         "fps": 8.1
       },
       "rt_off": {
-        "score": 69.3,
-        "fps": 16.9
+        "score": 69.5,
+        "fps": 17.0
       },
       "testers": 310,
       "reports": 260,
@@ -1551,7 +1551,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 61.9,
+      "score": 62.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1559,8 +1559,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.9,
-        "fps": 12.5
+        "score": 62.0,
+        "fps": 12.6
       },
       "testers": 79,
       "reports": 51,
@@ -1595,8 +1595,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.5,
-        "fps": 10.2
+        "score": 59.7,
+        "fps": 10.3
       },
       "rt_off": {
         "score": 70.1,
@@ -1723,20 +1723,20 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 65.1,
+      "score": 64.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 44.7,
-        "fps": 3.5
+        "score": 44.8,
+        "fps": 3.6
       },
       "rt_off": {
-        "score": 65.1,
+        "score": 64.7,
         "fps": 13.2
       },
-      "testers": 89,
-      "reports": 79,
+      "testers": 92,
+      "reports": 82,
       "url": "https://github.com/Androtim/MiniVI"
     },
     "ivlime-1-0": {
@@ -1799,7 +1799,7 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 69.7,
+      "score": 70.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1807,11 +1807,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 69.7,
-        "fps": 17.5
+        "score": 70.1,
+        "fps": 17.7
       },
       "testers": 41,
-      "reports": 32,
+      "reports": 33,
       "url": "https://github.com/ByBogdy/victory-bogdy"
     },
     "longroad": {
@@ -1883,7 +1883,7 @@
         "score": 80.9,
         "fps": 20.1
       },
-      "testers": 30,
+      "testers": 31,
       "reports": 23,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
@@ -1891,7 +1891,7 @@
       "name": "VIctory-Hydra",
       "repo": "ToLIManl/VIctory-Hydra",
       "status": "testing",
-      "score": 71.4,
+      "score": 71.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1899,11 +1899,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 71.4,
-        "fps": 17.8
+        "score": 71.2,
+        "fps": 17.7
       },
-      "testers": 28,
-      "reports": 22,
+      "testers": 29,
+      "reports": 23,
       "url": "https://github.com/ToLIManl/VIctory-Hydra"
     },
     "victory-xmem-cadyx": {
@@ -1939,8 +1939,8 @@
         "score": 72.3,
         "fps": 17.3
       },
-      "testers": 33,
-      "reports": 27,
+      "testers": 34,
+      "reports": 28,
       "url": "https://github.com/0Arbor0/Arbor-mix"
     },
     "victory-amd-xen": {
@@ -1977,8 +1977,8 @@
         "score": 75.5,
         "fps": 19.2
       },
-      "testers": 651,
-      "reports": 553,
+      "testers": 656,
+      "reports": 558,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2003,7 +2003,7 @@
       "name": "VIctory-Nvidia-Fire",
       "repo": "HmzMoha/VIctory-Nvidia-Fire",
       "status": "testing",
-      "score": 27.0,
+      "score": 30.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2011,10 +2011,10 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 30.0
       },
-      "testers": 11,
-      "reports": 10,
+      "testers": 12,
+      "reports": 11,
       "url": "https://github.com/HmzMoha/VIctory-Nvidia-Fire"
     },
     "launcher-anizz": {
@@ -2039,7 +2039,7 @@
       "name": "kilo-nvidia",
       "repo": "Kiloutre/kilo-nvidia",
       "status": "testing",
-      "score": 27.0,
+      "score": 30.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2047,10 +2047,10 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 30.0
       },
-      "testers": 5,
-      "reports": 4,
+      "testers": 6,
+      "reports": 5,
       "url": "https://github.com/Kiloutre/kilo-nvidia"
     },
     "victory-rx580": {
