@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-05T19:09:13.737Z",
-  "community_updated": "2026-12-05T19:24:37.347Z",
+  "community_updated": "2026-12-05T19:33:32.601Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1438,8 +1438,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 50.6,
-        "fps": 7.8
+        "score": 50.7,
+        "fps": 7.9
       },
       "rt_off": {
         "score": 68.3,
@@ -1473,7 +1473,7 @@
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 59.3,
+      "score": 59.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1482,8 +1482,8 @@
         "fps": 2.4
       },
       "rt_off": {
-        "score": 59.3,
-        "fps": 12.4
+        "score": 59.5,
+        "fps": 12.5
       },
       "testers": 66,
       "reports": 38,
@@ -1570,7 +1570,7 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 75.3,
+      "score": 75.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1579,8 +1579,8 @@
         "fps": 13.6
       },
       "rt_off": {
-        "score": 75.3,
-        "fps": 18.7
+        "score": 75.5,
+        "fps": 18.8
       },
       "testers": 254,
       "reports": 206,
@@ -1647,7 +1647,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 63.2,
+      "score": 63.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1656,8 +1656,8 @@
         "fps": 9.3
       },
       "rt_off": {
-        "score": 63.2,
-        "fps": 13.2
+        "score": 63.6,
+        "fps": 13.3
       },
       "testers": 38,
       "reports": 28,
@@ -1672,7 +1672,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 51.4,
+        "score": 51.2,
         "fps": 7.7
       },
       "rt_off": {
@@ -1780,7 +1780,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 61.6,
+      "score": 61.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1788,8 +1788,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.6,
-        "fps": 12.3
+        "score": 61.8,
+        "fps": 12.4
       },
       "testers": 47,
       "reports": 40,
@@ -1799,7 +1799,7 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 66.6,
+      "score": 66.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1807,8 +1807,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 66.6,
-        "fps": 15.8
+        "score": 66.8,
+        "fps": 15.9
       },
       "testers": 43,
       "reports": 34,
@@ -1872,17 +1872,17 @@
       "name": "ReVictory-RDNA3",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "status": "testing",
-      "score": 79.4,
+      "score": 77.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 74.0,
-        "fps": 20.0
+        "score": 77.3,
+        "fps": 20.1
       },
       "rt_off": {
-        "score": 79.4,
-        "fps": 22.1
+        "score": 77.7,
+        "fps": 21.2
       },
       "testers": 106,
       "reports": 85,
@@ -1892,7 +1892,7 @@
       "name": "VIctory-Hydra",
       "repo": "ToLIManl/VIctory-Hydra",
       "status": "testing",
-      "score": 72.1,
+      "score": 71.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1900,8 +1900,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 72.1,
-        "fps": 18.2
+        "score": 71.9,
+        "fps": 18.1
       },
       "testers": 35,
       "reports": 29,
@@ -1929,7 +1929,7 @@
       "name": "Arbor-mix",
       "repo": "0Arbor0/Arbor-mix",
       "status": "testing",
-      "score": 72.9,
+      "score": 72.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1937,11 +1937,11 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 72.9,
-        "fps": 17.6
+        "score": 72.1,
+        "fps": 17.3
       },
-      "testers": 39,
-      "reports": 31,
+      "testers": 40,
+      "reports": 32,
       "url": "https://github.com/0Arbor0/Arbor-mix"
     },
     "victory-amd-xen": {
@@ -1971,8 +1971,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.5,
-        "fps": 14.9
+        "score": 67.3,
+        "fps": 14.8
       },
       "rt_off": {
         "score": 75.6,
@@ -2106,20 +2106,20 @@
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 86.4,
+      "score": 87.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 83.7,
-        "fps": 21.5
+        "fps": 21.6
       },
       "rt_off": {
-        "score": 86.4,
-        "fps": 25.3
+        "score": 87.1,
+        "fps": 25.5
       },
-      "testers": 75,
-      "reports": 24,
+      "testers": 78,
+      "reports": 25,
       "url": "https://github.com/gamingwithhomie/larp"
     }
   },
