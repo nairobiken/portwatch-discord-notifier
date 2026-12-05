@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-05T07:28:44.415Z",
-  "community_updated": "2026-12-05T09:40:31.502Z",
+  "updated": "2026-12-05T10:08:00.968Z",
+  "community_updated": "2026-12-05T10:42:06.944Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1433,7 +1433,7 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 69.2,
+      "score": 68.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1442,27 +1442,27 @@
         "fps": 8.0
       },
       "rt_off": {
-        "score": 69.2,
+        "score": 68.7,
         "fps": 16.8
       },
-      "testers": 311,
-      "reports": 261,
+      "testers": 312,
+      "reports": 262,
       "url": "https://github.com/eikkapine/victory-amd"
     },
     "victory-xmem": {
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 78.3,
+      "score": 78.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 76.5,
-        "fps": 17.9
+        "score": 76.7,
+        "fps": 18.0
       },
       "rt_off": {
-        "score": 78.3,
+        "score": 78.4,
         "fps": 20.9
       },
       "testers": 187,
@@ -1570,19 +1570,19 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 74.5,
+      "score": 74.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.8,
-        "fps": 13.8
+        "score": 67.4,
+        "fps": 14.0
       },
       "rt_off": {
-        "score": 74.5,
+        "score": 74.3,
         "fps": 18.3
       },
-      "testers": 247,
+      "testers": 249,
       "reports": 203,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
@@ -1590,7 +1590,7 @@
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 70.1,
+      "score": 70.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1599,7 +1599,7 @@
         "fps": 10.2
       },
       "rt_off": {
-        "score": 70.1,
+        "score": 70.3,
         "fps": 16.6
       },
       "testers": 295,
@@ -1610,7 +1610,7 @@
       "name": "LINUX-NVIDIA-VI",
       "repo": "kc01-8/LINUX-NVIDIA-VI",
       "status": "testing",
-      "score": 27.0,
+      "score": 15.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1618,7 +1618,7 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 15.0
       },
       "testers": 8,
       "reports": 6,
@@ -1647,7 +1647,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 63.4,
+      "score": 63.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1656,7 +1656,7 @@
         "fps": 9.3
       },
       "rt_off": {
-        "score": 63.4,
+        "score": 63.2,
         "fps": 13.2
       },
       "testers": 38,
@@ -1723,17 +1723,17 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 65.7,
+      "score": 65.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.6,
-        "fps": 12.0
+        "score": 55.4,
+        "fps": 12.2
       },
       "rt_off": {
-        "score": 65.7,
-        "fps": 13.9
+        "score": 65.1,
+        "fps": 13.8
       },
       "testers": 94,
       "reports": 84,
@@ -1743,18 +1743,18 @@
       "name": "IVlime-1.0",
       "repo": "spwebfamily-crypto/IVlime-1.0",
       "status": "testing",
-      "score": 27.0,
-      "best_mode": "RT off",
+      "score": 15.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 15.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 15.0
       },
       "testers": 9,
-      "reports": 8,
+      "reports": 4,
       "url": "https://github.com/spwebfamily-crypto/IVlime-1.0"
     },
     "victory-lite": {
@@ -1780,7 +1780,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 61.3,
+      "score": 61.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1788,8 +1788,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.3,
-        "fps": 12.1
+        "score": 61.1,
+        "fps": 12.0
       },
       "testers": 47,
       "reports": 40,
@@ -1799,7 +1799,7 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 67.7,
+      "score": 67.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1807,8 +1807,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 67.7,
-        "fps": 16.4
+        "score": 67.9,
+        "fps": 16.5
       },
       "testers": 41,
       "reports": 33,
@@ -1872,7 +1872,7 @@
       "name": "ReVictory-RDNA3",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "status": "testing",
-      "score": 81.6,
+      "score": 81.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1880,18 +1880,18 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 81.6,
-        "fps": 20.9
+        "score": 81.7,
+        "fps": 21.3
       },
-      "testers": 37,
-      "reports": 28,
+      "testers": 42,
+      "reports": 33,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
     "victory-hydra": {
       "name": "VIctory-Hydra",
       "repo": "ToLIManl/VIctory-Hydra",
       "status": "testing",
-      "score": 63.5,
+      "score": 63.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1899,8 +1899,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 63.5,
-        "fps": 18.2
+        "score": 63.7,
+        "fps": 18.3
       },
       "testers": 29,
       "reports": 23,
@@ -1977,8 +1977,8 @@
         "score": 75.5,
         "fps": 19.2
       },
-      "testers": 673,
-      "reports": 574,
+      "testers": 676,
+      "reports": 577,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
