@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-05T10:08:00.968Z",
-  "community_updated": "2026-12-05T10:42:06.944Z",
+  "community_updated": "2026-12-05T11:40:28.203Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1413,13 +1413,13 @@
       "name": "SlaktarnVI",
       "repo": "Slaktarn700/SlaktarnVI",
       "status": "testing",
-      "score": 59.8,
+      "score": 60.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.8,
-        "fps": 9.6
+        "score": 60.0,
+        "fps": 9.7
       },
       "rt_off": {
         "score": 47.2,
@@ -1505,8 +1505,8 @@
         "score": 49.5,
         "fps": 10.2
       },
-      "testers": 93,
-      "reports": 42,
+      "testers": 94,
+      "reports": 43,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
@@ -1518,7 +1518,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.9,
+        "score": 60.2,
         "fps": 12.7
       },
       "rt_off": {
@@ -1679,20 +1679,20 @@
         "score": 64.2,
         "fps": 14.0
       },
-      "testers": 163,
-      "reports": 134,
+      "testers": 165,
+      "reports": 136,
       "url": "https://github.com/tshadofr/Leila"
     },
     "vktory": {
       "name": "VKtory",
       "repo": "vktory6/VKtory",
       "status": "testing",
-      "score": 30.0,
+      "score": 27.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 30.0
+        "score": 27.0
       },
       "rt_off": {
         "score": 0.0
@@ -1735,8 +1735,8 @@
         "score": 65.1,
         "fps": 13.8
       },
-      "testers": 94,
-      "reports": 84,
+      "testers": 95,
+      "reports": 85,
       "url": "https://github.com/Androtim/MiniVI"
     },
     "ivlime-1-0": {
@@ -1780,7 +1780,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 61.1,
+      "score": 61.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1788,8 +1788,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.1,
-        "fps": 12.0
+        "score": 61.3,
+        "fps": 12.1
       },
       "testers": 47,
       "reports": 40,
@@ -1883,8 +1883,8 @@
         "score": 81.7,
         "fps": 21.3
       },
-      "testers": 42,
-      "reports": 33,
+      "testers": 47,
+      "reports": 37,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
     "victory-hydra": {
@@ -1957,7 +1957,7 @@
       "rt_off": {
         "score": 0.0
       },
-      "testers": 2,
+      "testers": 3,
       "reports": 1,
       "url": "https://github.com/GeoKuz/victory-amd-xen"
     },
@@ -1965,20 +1965,20 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.5,
+      "score": 75.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.2,
+        "score": 67.3,
         "fps": 14.8
       },
       "rt_off": {
-        "score": 75.5,
-        "fps": 19.2
+        "score": 75.7,
+        "fps": 19.3
       },
-      "testers": 676,
-      "reports": 577,
+      "testers": 681,
+      "reports": 581,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
