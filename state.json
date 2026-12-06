@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-06T04:12:07.603Z",
-  "community_updated": "2026-12-06T04:39:56.949Z",
+  "community_updated": "2026-12-06T05:43:45.270Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1452,16 +1452,16 @@
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 78.3,
+      "score": 78.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 76.0,
-        "fps": 17.7
+        "score": 76.2,
+        "fps": 17.8
       },
       "rt_off": {
-        "score": 78.3,
+        "score": 78.4,
         "fps": 20.8
       },
       "testers": 196,
@@ -1472,7 +1472,7 @@
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 56.8,
+      "score": 57.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1481,8 +1481,8 @@
         "fps": 2.4
       },
       "rt_off": {
-        "score": 56.8,
-        "fps": 12.6
+        "score": 57.0,
+        "fps": 12.7
       },
       "testers": 66,
       "reports": 38,
@@ -1492,8 +1492,8 @@
       "name": "Whiplash-AMD",
       "repo": "",
       "status": "testing",
-      "score": 49.3,
-      "best_mode": "RT off",
+      "score": 49.2,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
@@ -1501,11 +1501,11 @@
         "fps": 6.9
       },
       "rt_off": {
-        "score": 49.3,
-        "fps": 10.1
+        "score": 49.1,
+        "fps": 10.0
       },
       "testers": 94,
-      "reports": 43,
+      "reports": 54,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
@@ -1532,18 +1532,18 @@
       "name": "Northstar",
       "repo": "Zetsukae/Northstar",
       "status": "testing",
-      "score": 9.0,
-      "best_mode": "RT off",
+      "score": 3.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 3.0
       },
       "rt_off": {
-        "score": 9.0
+        "score": 3.0
       },
       "testers": 19,
-      "reports": 16,
+      "reports": 7,
       "url": "https://github.com/Zetsukae/Northstar"
     },
     "vesper": {
@@ -1581,8 +1581,8 @@
         "score": 75.5,
         "fps": 18.8
       },
-      "testers": 259,
-      "reports": 209,
+      "testers": 260,
+      "reports": 210,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
@@ -1594,8 +1594,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 62.1,
-        "fps": 13.1
+        "score": 62.4,
+        "fps": 13.2
       },
       "rt_off": {
         "score": 67.0,
@@ -1646,7 +1646,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 64.1,
+      "score": 64.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1655,8 +1655,8 @@
         "fps": 9.5
       },
       "rt_off": {
-        "score": 64.1,
-        "fps": 13.6
+        "score": 64.3,
+        "fps": 13.7
       },
       "testers": 40,
       "reports": 29,
@@ -1671,7 +1671,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 51.4,
+        "score": 51.6,
         "fps": 7.8
       },
       "rt_off": {
@@ -1779,7 +1779,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 61.6,
+      "score": 62.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1787,8 +1787,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 61.6,
-        "fps": 12.3
+        "score": 62.0,
+        "fps": 12.4
       },
       "testers": 49,
       "reports": 41,
@@ -1883,8 +1883,8 @@
         "score": 79.0,
         "fps": 20.7
       },
-      "testers": 119,
-      "reports": 98,
+      "testers": 120,
+      "reports": 99,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
     "victory-hydra": {
@@ -1928,7 +1928,7 @@
       "name": "Arbor-mix",
       "repo": "0Arbor0/Arbor-mix",
       "status": "testing",
-      "score": 71.7,
+      "score": 71.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1936,8 +1936,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 71.7,
-        "fps": 17.0
+        "score": 71.9,
+        "fps": 17.1
       },
       "testers": 44,
       "reports": 35,
@@ -1965,7 +1965,7 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.1,
+      "score": 75.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1974,8 +1974,8 @@
         "fps": 15.2
       },
       "rt_off": {
-        "score": 75.1,
-        "fps": 19.6
+        "score": 75.3,
+        "fps": 19.7
       },
       "testers": 755,
       "reports": 641,
@@ -2155,55 +2155,55 @@
       "name": "JustCity",
       "repo": "JustNowaa/JustCity",
       "status": "testing",
-      "score": 0.0,
+      "score": 3.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
       "rt_off": {
-        "score": 0.0
+        "score": 3.0
       },
-      "testers": 2,
-      "reports": 2,
+      "testers": 3,
+      "reports": 3,
       "url": "https://github.com/JustNowaa/JustCity"
     },
     "cnf": {
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 87.7,
+      "score": 88.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 85.7,
-        "fps": 22.6
+        "score": 85.8,
+        "fps": 22.7
       },
       "rt_off": {
-        "score": 87.7,
-        "fps": 25.8
+        "score": 88.4,
+        "fps": 26.5
       },
-      "testers": 413,
-      "reports": 186,
+      "testers": 434,
+      "reports": 196,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "larp-amd": {
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 85.4,
+      "score": 96.6,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 85.4,
-        "fps": 31.4
+        "score": 96.6,
+        "fps": 30.6
       },
       "rt_off": {
         "score": 3.0
       },
-      "testers": 18,
-      "reports": 12,
+      "testers": 26,
+      "reports": 17,
       "url": "https://github.com/iceboerg00/larp-amd"
     }
   },
