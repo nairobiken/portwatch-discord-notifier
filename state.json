@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-06T10:05:52.268Z",
-  "community_updated": "2026-12-06T11:51:35.355Z",
+  "community_updated": "2026-12-06T12:43:07.106Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1398,8 +1398,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.9,
-        "fps": 14.9
+        "score": 60.1,
+        "fps": 15.0
       },
       "rt_off": {
         "score": 65.2,
@@ -1432,7 +1432,7 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 67.7,
+      "score": 67.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1441,8 +1441,8 @@
         "fps": 7.9
       },
       "rt_off": {
-        "score": 67.7,
-        "fps": 16.4
+        "score": 67.9,
+        "fps": 16.5
       },
       "testers": 313,
       "reports": 263,
@@ -1472,7 +1472,7 @@
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 60.0,
+      "score": 59.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1481,8 +1481,8 @@
         "fps": 2.4
       },
       "rt_off": {
-        "score": 60.0,
-        "fps": 12.8
+        "score": 59.8,
+        "fps": 12.7
       },
       "testers": 66,
       "reports": 38,
@@ -1550,7 +1550,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 62.6,
+      "score": 62.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1558,8 +1558,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 62.6,
-        "fps": 12.6
+        "score": 62.8,
+        "fps": 12.7
       },
       "testers": 82,
       "reports": 52,
@@ -1569,7 +1569,7 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 75.4,
+      "score": 75.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1578,8 +1578,8 @@
         "fps": 14.1
       },
       "rt_off": {
-        "score": 75.4,
-        "fps": 18.6
+        "score": 75.6,
+        "fps": 18.7
       },
       "testers": 260,
       "reports": 210,
@@ -1594,8 +1594,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 62.6,
-        "fps": 13.3
+        "score": 62.8,
+        "fps": 13.4
       },
       "rt_off": {
         "score": 67.0,
@@ -1722,7 +1722,7 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 67.3,
+      "score": 67.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1731,8 +1731,8 @@
         "fps": 11.6
       },
       "rt_off": {
-        "score": 67.3,
-        "fps": 15.0
+        "score": 67.5,
+        "fps": 15.1
       },
       "testers": 97,
       "reports": 86,
@@ -1742,7 +1742,7 @@
       "name": "IVlime-1.0",
       "repo": "spwebfamily-crypto/IVlime-1.0",
       "status": "testing",
-      "score": 27.0,
+      "score": 21.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1750,7 +1750,7 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 21.0
       },
       "testers": 11,
       "reports": 10,
@@ -1760,16 +1760,16 @@
       "name": "VIctory-LITE",
       "repo": "vix0e0e/VIctory-LITE",
       "status": "testing",
-      "score": 62.5,
+      "score": 63.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 24.0
+        "score": 15.0
       },
       "rt_off": {
-        "score": 62.5,
-        "fps": 11.8
+        "score": 63.2,
+        "fps": 12.2
       },
       "testers": 36,
       "reports": 34,
@@ -1817,7 +1817,7 @@
       "name": "longroad",
       "repo": "Lesloo/longroad",
       "status": "testing",
-      "score": 72.5,
+      "score": 72.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1826,8 +1826,8 @@
         "fps": 13.9
       },
       "rt_off": {
-        "score": 72.5,
-        "fps": 16.8
+        "score": 72.7,
+        "fps": 16.9
       },
       "testers": 53,
       "reports": 38,
@@ -1876,15 +1876,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.6,
-        "fps": 18.2
+        "score": 66.8,
+        "fps": 18.3
       },
       "rt_off": {
         "score": 78.9,
         "fps": 20.7
       },
-      "testers": 125,
-      "reports": 103,
+      "testers": 126,
+      "reports": 104,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
     "victory-hydra": {
@@ -1902,8 +1902,8 @@
         "score": 66.4,
         "fps": 15.0
       },
-      "testers": 40,
-      "reports": 34,
+      "testers": 41,
+      "reports": 35,
       "url": "https://github.com/ToLIManl/VIctory-Hydra"
     },
     "victory-xmem-cadyx": {
@@ -1970,51 +1970,51 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 68.5,
-        "fps": 15.3
+        "score": 68.7,
+        "fps": 15.4
       },
       "rt_off": {
         "score": 75.5,
         "fps": 19.7
       },
-      "testers": 759,
-      "reports": 644,
+      "testers": 760,
+      "reports": 645,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
       "name": "VIctory-INTEL",
       "repo": "djesseazy/VIctory-INTEL",
       "status": "testing",
-      "score": 15.0,
-      "best_mode": "RT off",
+      "score": 3.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 3.0
       },
       "rt_off": {
-        "score": 15.0
+        "score": 3.0
       },
       "testers": 6,
-      "reports": 6,
+      "reports": 2,
       "url": "https://github.com/djesseazy/VIctory-INTEL"
     },
     "victory-nvidia-fire": {
       "name": "VIctory-Nvidia-Fire",
       "repo": "HmzMoha/VIctory-Nvidia-Fire",
       "status": "testing",
-      "score": 27.0,
+      "score": 30.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 24.0
+        "score": 15.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 30.0
       },
-      "testers": 14,
-      "reports": 12,
+      "testers": 15,
+      "reports": 13,
       "url": "https://github.com/HmzMoha/VIctory-Nvidia-Fire"
     },
     "launcher-anizz": {
@@ -2044,7 +2044,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 24.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 30.0
@@ -2157,13 +2157,13 @@
       "name": "JustCity",
       "repo": "JustNowaa/JustCity",
       "status": "testing",
-      "score": 3.0,
+      "score": 0.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
       "rt_off": {
-        "score": 3.0
+        "score": 0.0
       },
       "testers": 3,
       "reports": 3,
@@ -2173,7 +2173,7 @@
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 87.6,
+      "score": 87.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2182,31 +2182,31 @@
         "fps": 23.2
       },
       "rt_off": {
-        "score": 87.6,
+        "score": 87.9,
         "fps": 26.1
       },
-      "testers": 529,
-      "reports": 243,
+      "testers": 547,
+      "reports": 249,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "larp-amd": {
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 90.9,
-      "best_mode": "RT on",
+      "score": 90.8,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 90.9,
-        "fps": 24.7
+        "score": 87.4,
+        "fps": 24.2
       },
       "rt_off": {
-        "score": 89.7,
-        "fps": 24.7
+        "score": 90.8,
+        "fps": 25.8
       },
-      "testers": 67,
-      "reports": 43,
+      "testers": 78,
+      "reports": 30,
       "url": "https://github.com/iceboerg00/larp-amd"
     }
   },
