@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-06T04:12:07.603Z",
-  "community_updated": "2026-12-06T05:43:45.270Z",
+  "community_updated": "2026-12-06T06:45:42.033Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,17 +1393,17 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 65.0,
+      "score": 65.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 59.7,
-        "fps": 14.8
+        "score": 59.9,
+        "fps": 14.9
       },
       "rt_off": {
-        "score": 65.0,
-        "fps": 15.5
+        "score": 65.2,
+        "fps": 15.6
       },
       "testers": 719,
       "reports": 591,
@@ -1413,7 +1413,7 @@
       "name": "SlaktarnVI",
       "repo": "Slaktarn700/SlaktarnVI",
       "status": "testing",
-      "score": 47.4,
+      "score": 47.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1421,8 +1421,8 @@
         "score": 27.0
       },
       "rt_off": {
-        "score": 47.4,
-        "fps": 3.6
+        "score": 47.6,
+        "fps": 3.7
       },
       "testers": 63,
       "reports": 43,
@@ -1457,8 +1457,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 76.2,
-        "fps": 17.8
+        "score": 76.0,
+        "fps": 17.7
       },
       "rt_off": {
         "score": 78.4,
@@ -1727,8 +1727,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 54.6,
-        "fps": 11.5
+        "score": 54.0,
+        "fps": 11.4
       },
       "rt_off": {
         "score": 67.1,
@@ -1765,7 +1765,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 9.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 61.0,
@@ -1928,7 +1928,7 @@
       "name": "Arbor-mix",
       "repo": "0Arbor0/Arbor-mix",
       "status": "testing",
-      "score": 71.9,
+      "score": 71.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1936,8 +1936,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 71.9,
-        "fps": 17.1
+        "score": 71.7,
+        "fps": 17.0
       },
       "testers": 44,
       "reports": 35,
@@ -1965,7 +1965,7 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.3,
+      "score": 75.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1974,11 +1974,11 @@
         "fps": 15.2
       },
       "rt_off": {
-        "score": 75.3,
-        "fps": 19.7
+        "score": 75.1,
+        "fps": 19.6
       },
-      "testers": 755,
-      "reports": 641,
+      "testers": 756,
+      "reports": 642,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2021,18 +2021,18 @@
       "name": "Launcher-AnizZ",
       "repo": "anizz123/Launcher-AnizZ",
       "status": "testing",
-      "score": 3.0,
-      "best_mode": "RT off",
+      "score": 0.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 0.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 0.0
       },
       "testers": 9,
-      "reports": 4,
+      "reports": 7,
       "url": "https://github.com/anizz123/Launcher-AnizZ"
     },
     "kilo-nvidia": {
@@ -2105,14 +2105,16 @@
       "name": "DarlingLucia",
       "repo": "Praisser/DarlingLucia",
       "status": "testing",
-      "score": null,
-      "best_mode": "",
+      "score": 0.0,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
-      "rt_off": {},
-      "testers": 0,
-      "reports": 0,
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 1,
+      "reports": 1,
       "url": "https://github.com/Praisser/DarlingLucia"
     },
     "fatality": {
@@ -2171,20 +2173,20 @@
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 88.4,
+      "score": 88.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 85.8,
-        "fps": 22.7
+        "score": 85.5,
+        "fps": 22.6
       },
       "rt_off": {
-        "score": 88.4,
-        "fps": 26.5
+        "score": 88.0,
+        "fps": 26.6
       },
-      "testers": 434,
-      "reports": 196,
+      "testers": 456,
+      "reports": 206,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "larp-amd": {
@@ -2202,7 +2204,7 @@
       "rt_off": {
         "score": 3.0
       },
-      "testers": 26,
+      "testers": 27,
       "reports": 17,
       "url": "https://github.com/iceboerg00/larp-amd"
     }
