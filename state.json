@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-07T16:22:29.586Z",
-  "community_updated": "2026-12-07T18:48:32.187Z",
+  "updated": "2026-12-07T19:38:56.878Z",
+  "community_updated": "2026-12-07T20:19:52.557Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1398,8 +1398,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 61.1,
-        "fps": 15.5
+        "score": 60.9,
+        "fps": 15.4
       },
       "rt_off": {
         "score": 65.8,
@@ -1436,7 +1436,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 50.2,
+        "score": 50.4,
         "fps": 7.6
       },
       "rt_off": {
@@ -1507,13 +1507,13 @@
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 66.1,
+      "score": 66.3,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.1,
-        "fps": 14.2
+        "score": 66.3,
+        "fps": 14.3
       },
       "rt_off": {
         "score": 30.0
@@ -1544,7 +1544,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 62.8,
+      "score": 63.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1552,8 +1552,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 62.8,
-        "fps": 12.7
+        "score": 63.1,
+        "fps": 12.9
       },
       "testers": 82,
       "reports": 52,
@@ -1563,37 +1563,37 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "testing",
-      "score": 74.7,
+      "score": 75.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.1,
-        "fps": 13.8
+        "score": 66.3,
+        "fps": 13.9
       },
       "rt_off": {
-        "score": 74.7,
-        "fps": 18.3
+        "score": 75.5,
+        "fps": 18.5
       },
-      "testers": 266,
-      "reports": 214,
+      "testers": 267,
+      "reports": 215,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 67.4,
+      "score": 67.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.5,
-        "fps": 14.2
+        "score": 65.1,
+        "fps": 14.1
       },
       "rt_off": {
-        "score": 67.4,
-        "fps": 15.9
+        "score": 67.2,
+        "fps": 15.8
       },
       "testers": 299,
       "reports": 254,
@@ -1715,16 +1715,16 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 69.8,
+      "score": 69.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 55.2,
-        "fps": 12.2
+        "score": 55.4,
+        "fps": 12.3
       },
       "rt_off": {
-        "score": 69.8,
+        "score": 69.6,
         "fps": 16.3
       },
       "testers": 101,
@@ -1776,7 +1776,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 15.0
+        "score": 9.0
       },
       "rt_off": {
         "score": 60.2,
@@ -1799,8 +1799,8 @@
         "fps": 22.5
       },
       "rt_off": {
-        "score": 81.7,
-        "fps": 23.5
+        "score": 82.4,
+        "fps": 24.0
       },
       "testers": 51,
       "reports": 24,
@@ -1871,8 +1871,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 70.8,
-        "fps": 16.7
+        "score": 70.4,
+        "fps": 16.5
       },
       "rt_off": {
         "score": 77.9,
@@ -1946,8 +1946,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 70.1,
-        "fps": 16.0
+        "score": 70.3,
+        "fps": 16.1
       },
       "rt_off": {
         "score": 75.9,
@@ -2073,8 +2073,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 17,
-      "reports": 13,
+      "testers": 18,
+      "reports": 14,
       "url": "https://github.com/bymsec/victory-rx580"
     },
     "victoryx": {
@@ -2201,8 +2201,8 @@
         "score": 88.7,
         "fps": 26.9
       },
-      "testers": 838,
-      "reports": 363,
+      "testers": 853,
+      "reports": 368,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "victory-sandbar": {
@@ -2217,8 +2217,8 @@
       "rt_off": {
         "score": 3.0
       },
-      "testers": 4,
-      "reports": 4,
+      "testers": 5,
+      "reports": 5,
       "url": "https://github.com/SandBar-developer/VIctory-SandBar"
     },
     "larp-amd": {
@@ -2230,54 +2230,55 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.5,
-        "fps": 24.5
+        "score": 87.4,
+        "fps": 24.4
       },
       "rt_off": {
         "score": 89.7,
         "fps": 28.9
       },
-      "testers": 395,
-      "reports": 193,
+      "testers": 410,
+      "reports": 199,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
       "name": "Gimmzy",
       "repo": "",
       "status": "testing",
-      "score": 84.1,
+      "score": 85.1,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 84.1,
-        "fps": 22.3
+        "score": 85.1,
+        "fps": 23.1
       },
       "rt_off": {
-        "score": 71.2,
-        "fps": 21.9
+        "score": 80.9,
+        "fps": 22.6
       },
-      "testers": 28,
-      "reports": 20,
+      "testers": 41,
+      "reports": 30,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "minixs": {
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 78.3,
+      "score": 74.2,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 78.3,
-        "fps": 23.0
+        "score": 74.2,
+        "fps": 22.2
       },
       "rt_off": {
-        "score": 30.0
+        "score": 71.1,
+        "fps": 19.5
       },
-      "testers": 12,
-      "reports": 10,
+      "testers": 15,
+      "reports": 12,
       "url": "https://github.com/Androtim/MiniXS"
     }
   },
