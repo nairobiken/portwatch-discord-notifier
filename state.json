@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-07T07:52:03.642Z",
-  "community_updated": "2026-12-07T08:05:55.200Z",
+  "community_updated": "2026-12-07T09:35:44.783Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1393,7 +1393,7 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "testing",
-      "score": 65.1,
+      "score": 65.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1402,8 +1402,8 @@
         "fps": 15.4
       },
       "rt_off": {
-        "score": 65.1,
-        "fps": 15.7
+        "score": 65.3,
+        "fps": 15.8
       },
       "testers": 723,
       "reports": 594,
@@ -1431,7 +1431,7 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 68.0,
+      "score": 67.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1440,8 +1440,8 @@
         "fps": 7.7
       },
       "rt_off": {
-        "score": 68.0,
-        "fps": 16.6
+        "score": 67.7,
+        "fps": 16.5
       },
       "testers": 313,
       "reports": 263,
@@ -1538,7 +1538,7 @@
         "score": 3.0
       },
       "testers": 20,
-      "reports": 9,
+      "reports": 10,
       "url": "https://github.com/Zetsukae/Northstar"
     },
     "vesper": {
@@ -1569,8 +1569,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.3,
-        "fps": 13.9
+        "score": 66.1,
+        "fps": 13.8
       },
       "rt_off": {
         "score": 74.7,
@@ -1589,8 +1589,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 63.7,
-        "fps": 13.8
+        "score": 64.1,
+        "fps": 14.0
       },
       "rt_off": {
         "score": 67.0,
@@ -1641,7 +1641,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 64.1,
+      "score": 64.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1649,8 +1649,8 @@
         "score": 27.0
       },
       "rt_off": {
-        "score": 64.1,
-        "fps": 13.6
+        "score": 64.3,
+        "fps": 13.7
       },
       "testers": 40,
       "reports": 29,
@@ -1665,8 +1665,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 58.7,
-        "fps": 10.6
+        "score": 58.3,
+        "fps": 10.4
       },
       "rt_off": {
         "score": 66.6,
@@ -1716,7 +1716,7 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 69.4,
+      "score": 69.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1725,8 +1725,8 @@
         "fps": 12.0
       },
       "rt_off": {
-        "score": 69.4,
-        "fps": 16.3
+        "score": 69.2,
+        "fps": 16.2
       },
       "testers": 101,
       "reports": 90,
@@ -1772,7 +1772,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 60.1,
+      "score": 60.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1780,8 +1780,8 @@
         "score": 15.0
       },
       "rt_off": {
-        "score": 60.1,
-        "fps": 11.2
+        "score": 60.2,
+        "fps": 11.1
       },
       "testers": 50,
       "reports": 43,
@@ -1791,7 +1791,7 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 70.8,
+      "score": 71.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1799,8 +1799,8 @@
         "score": 40.1
       },
       "rt_off": {
-        "score": 70.8,
-        "fps": 16.5
+        "score": 71.0,
+        "fps": 16.6
       },
       "testers": 49,
       "reports": 35,
@@ -1815,8 +1815,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.2,
-        "fps": 13.6
+        "score": 65.8,
+        "fps": 14.3
       },
       "rt_off": {
         "score": 72.3,
@@ -1853,12 +1853,12 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 0.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 27.0
       },
-      "testers": 5,
+      "testers": 6,
       "reports": 5,
       "url": "https://github.com/linkoovosh/LinkoArts-build"
     },
@@ -1941,16 +1941,16 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.8,
+      "score": 75.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 68.1,
-        "fps": 15.1
+        "score": 68.5,
+        "fps": 15.3
       },
       "rt_off": {
-        "score": 75.8,
+        "score": 75.7,
         "fps": 19.8
       },
       "testers": 784,
@@ -2118,11 +2118,11 @@
       "repo": "MiguelSilva34/fatality",
       "status": "testing",
       "score": 27.0,
-      "best_mode": "RT off",
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 9.0
+        "score": 27.0
       },
       "rt_off": {
         "score": 27.0
@@ -2171,25 +2171,26 @@
       "name": "JustCity",
       "repo": "JustNowaa/JustCity",
       "status": "testing",
-      "score": 30.0,
-      "best_mode": "RT on",
+      "score": 74.8,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 30.0
       },
       "rt_off": {
-        "score": 30.0
+        "score": 74.8,
+        "fps": 23.7
       },
       "testers": 11,
-      "reports": 6,
+      "reports": 9,
       "url": "https://github.com/JustNowaa/JustCity"
     },
     "cnf": {
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 88.3,
+      "score": 88.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2198,47 +2199,47 @@
         "fps": 23.3
       },
       "rt_off": {
-        "score": 88.3,
-        "fps": 26.6
+        "score": 88.4,
+        "fps": 26.7
       },
-      "testers": 795,
-      "reports": 345,
+      "testers": 807,
+      "reports": 352,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "victory-sandbar": {
       "name": "VIctory-SandBar",
       "repo": "SandBar-developer/VIctory-SandBar",
       "status": "testing",
-      "score": 0.0,
+      "score": 3.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
       "rt_off": {
-        "score": 0.0
+        "score": 3.0
       },
-      "testers": 2,
-      "reports": 2,
+      "testers": 3,
+      "reports": 3,
       "url": "https://github.com/SandBar-developer/VIctory-SandBar"
     },
     "larp-amd": {
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 90.0,
+      "score": 89.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.8,
+        "score": 87.7,
         "fps": 24.8
       },
       "rt_off": {
-        "score": 90.0,
-        "fps": 29.2
+        "score": 89.2,
+        "fps": 28.9
       },
-      "testers": 335,
-      "reports": 163,
+      "testers": 351,
+      "reports": 167,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
