@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-06T22:00:01.244Z",
-  "community_updated": "2026-12-06T23:22:38.058Z",
+  "community_updated": "2026-12-07T00:21:53.484Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1498,8 +1498,7 @@
         "fps": 6.8
       },
       "rt_off": {
-        "score": 48.8,
-        "fps": 9.4
+        "score": 27.0
       },
       "testers": 95,
       "reports": 54,
@@ -1571,8 +1570,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.1,
-        "fps": 13.8
+        "score": 65.9,
+        "fps": 13.7
       },
       "rt_off": {
         "score": 75.1,
@@ -1662,7 +1661,7 @@
       "name": "Leila",
       "repo": "tshadofr/Leila",
       "status": "testing",
-      "score": 67.7,
+      "score": 67.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1670,8 +1669,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 67.7,
-        "fps": 15.8
+        "score": 67.9,
+        "fps": 15.9
       },
       "testers": 169,
       "reports": 140,
@@ -1681,12 +1680,12 @@
       "name": "VKtory",
       "repo": "vktory6/VKtory",
       "status": "testing",
-      "score": 30.0,
+      "score": 9.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 30.0
+        "score": 9.0
       },
       "rt_off": {
         "score": 0.0
@@ -1722,8 +1721,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 56.9,
-        "fps": 11.2
+        "score": 56.7,
+        "fps": 11.1
       },
       "rt_off": {
         "score": 68.7,
@@ -1773,7 +1772,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 64.7,
+      "score": 65.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1781,8 +1780,8 @@
         "score": 15.0
       },
       "rt_off": {
-        "score": 64.7,
-        "fps": 13.9
+        "score": 65.2,
+        "fps": 14.2
       },
       "testers": 49,
       "reports": 41,
@@ -1792,7 +1791,7 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 70.0,
+      "score": 69.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1800,8 +1799,8 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 70.0,
-        "fps": 16.1
+        "score": 69.6,
+        "fps": 15.9
       },
       "testers": 48,
       "reports": 35,
@@ -1865,7 +1864,7 @@
       "name": "ReVictory-RDNA3",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "status": "testing",
-      "score": 79.1,
+      "score": 79.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1874,8 +1873,8 @@
         "fps": 18.8
       },
       "rt_off": {
-        "score": 79.1,
-        "fps": 20.9
+        "score": 79.0,
+        "fps": 20.8
       },
       "testers": 129,
       "reports": 106,
@@ -1885,7 +1884,7 @@
       "name": "VIctory-Hydra",
       "repo": "ToLIManl/VIctory-Hydra",
       "status": "testing",
-      "score": 63.9,
+      "score": 64.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1893,8 +1892,8 @@
         "score": 15.0
       },
       "rt_off": {
-        "score": 63.9,
-        "fps": 15.3
+        "score": 64.1,
+        "fps": 15.4
       },
       "testers": 41,
       "reports": 35,
@@ -1922,7 +1921,7 @@
       "name": "Arbor-mix",
       "repo": "0Arbor0/Arbor-mix",
       "status": "testing",
-      "score": 73.5,
+      "score": 73.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1930,7 +1929,7 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 73.5,
+        "score": 73.3,
         "fps": 17.9
       },
       "testers": 48,
@@ -1959,7 +1958,7 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 76.1,
+      "score": 76.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1968,11 +1967,11 @@
         "fps": 14.7
       },
       "rt_off": {
-        "score": 76.1,
-        "fps": 20.0
+        "score": 76.0,
+        "fps": 19.9
       },
-      "testers": 778,
-      "reports": 660,
+      "testers": 779,
+      "reports": 661,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2086,10 +2085,12 @@
       "repo": "VictoryX-dev/VictoryX",
       "status": "testing",
       "score": 0.0,
-      "best_mode": "RT off",
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
-      "rt_on": {},
+      "rt_on": {
+        "score": 0.0
+      },
       "rt_off": {
         "score": 0.0
       },
@@ -2194,15 +2195,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 85.6,
-        "fps": 23.3
+        "score": 85.9,
+        "fps": 23.5
       },
       "rt_off": {
         "score": 88.5,
         "fps": 26.8
       },
-      "testers": 725,
-      "reports": 320,
+      "testers": 736,
+      "reports": 324,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "larp-amd": {
@@ -2214,15 +2215,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.6,
-        "fps": 24.6
+        "score": 87.7,
+        "fps": 24.7
       },
       "rt_off": {
         "score": 90.2,
-        "fps": 30.1
+        "fps": 30.2
       },
-      "testers": 247,
-      "reports": 113,
+      "testers": 263,
+      "reports": 124,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2239,24 +2240,26 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 16,
-      "reports": 11,
+      "testers": 17,
+      "reports": 12,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "minixs": {
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 3.0,
+      "score": 30.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
+        "score": 30.0
+      },
+      "rt_off": {
         "score": 3.0
       },
-      "rt_off": {},
-      "testers": 2,
-      "reports": 2,
+      "testers": 5,
+      "reports": 4,
       "url": "https://github.com/Androtim/MiniXS"
     }
   },
