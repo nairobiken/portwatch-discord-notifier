@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-08T01:32:10.336Z",
-  "community_updated": "2026-12-08T02:10:10.566Z",
+  "community_updated": "2026-12-08T03:24:23.960Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1534,7 +1534,7 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 0.0
       },
       "testers": 20,
       "reports": 10,
@@ -1568,8 +1568,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.5,
-        "fps": 14.0
+        "score": 66.7,
+        "fps": 14.1
       },
       "rt_off": {
         "score": 76.2,
@@ -1679,12 +1679,12 @@
       "name": "VKtory",
       "repo": "vktory6/VKtory",
       "status": "testing",
-      "score": 27.0,
+      "score": 9.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 27.0
+        "score": 9.0
       },
       "rt_off": {
         "score": 0.0
@@ -1715,7 +1715,7 @@
       "name": "MiniVI",
       "repo": "Androtim/MiniVI",
       "status": "testing",
-      "score": 69.8,
+      "score": 70.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1724,8 +1724,8 @@
         "fps": 12.4
       },
       "rt_off": {
-        "score": 69.8,
-        "fps": 16.3
+        "score": 70.0,
+        "fps": 16.4
       },
       "testers": 102,
       "reports": 90,
@@ -1771,7 +1771,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 59.9,
+      "score": 59.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1779,8 +1779,8 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 59.9,
-        "fps": 10.6
+        "score": 59.7,
+        "fps": 10.5
       },
       "testers": 50,
       "reports": 43,
@@ -1799,8 +1799,8 @@
         "fps": 23.8
       },
       "rt_off": {
-        "score": 79.0,
-        "fps": 20.8
+        "score": 78.8,
+        "fps": 20.6
       },
       "testers": 54,
       "reports": 26,
@@ -1871,8 +1871,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 71.3,
-        "fps": 16.8
+        "score": 71.5,
+        "fps": 16.9
       },
       "rt_off": {
         "score": 78.0,
@@ -1946,15 +1946,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 71.5,
-        "fps": 16.8
+        "score": 71.7,
+        "fps": 16.9
       },
       "rt_off": {
         "score": 75.6,
         "fps": 19.7
       },
-      "testers": 789,
-      "reports": 666,
+      "testers": 790,
+      "reports": 667,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2203,20 +2203,20 @@
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 88.6,
+      "score": 88.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 85.8,
-        "fps": 23.3
+        "score": 85.9,
+        "fps": 23.4
       },
       "rt_off": {
-        "score": 88.6,
-        "fps": 26.6
+        "score": 88.5,
+        "fps": 26.5
       },
-      "testers": 915,
-      "reports": 405,
+      "testers": 924,
+      "reports": 407,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "victory-sandbar": {
@@ -2239,60 +2239,60 @@
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 89.0,
+      "score": 89.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.0,
-        "fps": 24.5
+        "score": 87.1,
+        "fps": 24.6
       },
       "rt_off": {
-        "score": 89.0,
-        "fps": 28.7
+        "score": 89.2,
+        "fps": 28.9
       },
-      "testers": 471,
-      "reports": 228,
+      "testers": 482,
+      "reports": 232,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
       "name": "Gimmzy",
       "repo": "",
       "status": "testing",
-      "score": 83.7,
+      "score": 84.1,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 83.7,
-        "fps": 22.2
+        "score": 84.1,
+        "fps": 22.3
       },
       "rt_off": {
-        "score": 80.3,
-        "fps": 21.6
+        "score": 80.4,
+        "fps": 21.7
       },
-      "testers": 57,
-      "reports": 40,
+      "testers": 58,
+      "reports": 41,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "minixs": {
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 73.9,
+      "score": 76.4,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 73.9,
-        "fps": 21.5
+        "score": 76.4,
+        "fps": 21.8
       },
       "rt_off": {
-        "score": 71.5,
-        "fps": 20.2
+        "score": 71.6,
+        "fps": 20.3
       },
-      "testers": 21,
-      "reports": 15,
+      "testers": 23,
+      "reports": 16,
       "url": "https://github.com/Androtim/MiniXS"
     }
   },
