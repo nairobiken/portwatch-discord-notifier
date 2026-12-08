@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-08T04:22:46.236Z",
-  "community_updated": "2026-12-08T06:50:12.905Z",
+  "updated": "2026-12-08T07:36:54.372Z",
+  "community_updated": "2026-12-08T08:17:19.595Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1431,7 +1431,7 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 67.9,
+      "score": 68.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1440,8 +1440,8 @@
         "fps": 7.7
       },
       "rt_off": {
-        "score": 67.9,
-        "fps": 16.6
+        "score": 68.1,
+        "fps": 16.7
       },
       "testers": 313,
       "reports": 263,
@@ -1456,7 +1456,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 77.0,
+        "score": 77.1,
         "fps": 18.2
       },
       "rt_off": {
@@ -1507,16 +1507,17 @@
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 65.9,
+      "score": 65.7,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 65.9,
-        "fps": 14.1
+        "score": 65.7,
+        "fps": 14.0
       },
       "rt_off": {
-        "score": 30.0
+        "score": 59.0,
+        "fps": 14.6
       },
       "testers": 150,
       "reports": 88,
@@ -1568,8 +1569,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 68.5,
-        "fps": 15.0
+        "score": 68.7,
+        "fps": 15.1
       },
       "rt_off": {
         "score": 75.9,
@@ -1621,7 +1622,7 @@
       "name": "sixmoon",
       "repo": "srmooon/sixmoon",
       "status": "testing",
-      "score": 65.2,
+      "score": 65.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1629,10 +1630,10 @@
         "score": 27.0
       },
       "rt_off": {
-        "score": 65.2,
-        "fps": 14.1
+        "score": 65.0,
+        "fps": 14.0
       },
-      "testers": 70,
+      "testers": 71,
       "reports": 60,
       "url": "https://github.com/srmooon/sixmoon"
     },
@@ -1640,7 +1641,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 64.5,
+      "score": 64.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1648,10 +1649,10 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 64.5,
-        "fps": 13.8
+        "score": 64.1,
+        "fps": 13.9
       },
-      "testers": 40,
+      "testers": 41,
       "reports": 29,
       "url": "https://github.com/klong4/kuma"
     },
@@ -1664,8 +1665,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 57.5,
-        "fps": 9.7
+        "score": 57.3,
+        "fps": 9.6
       },
       "rt_off": {
         "score": 66.5,
@@ -1758,7 +1759,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 27.0
+        "score": 15.0
       },
       "rt_off": {
         "score": 41.0
@@ -1771,7 +1772,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 58.5,
+      "score": 57.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1779,10 +1780,10 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 58.5,
-        "fps": 9.9
+        "score": 57.7,
+        "fps": 9.5
       },
-      "testers": 50,
+      "testers": 51,
       "reports": 43,
       "url": "https://github.com/composerdemon-design/HITMAN-V7"
     },
@@ -1799,8 +1800,8 @@
         "fps": 23.9
       },
       "rt_off": {
-        "score": 79.1,
-        "fps": 20.9
+        "score": 79.3,
+        "fps": 21.1
       },
       "testers": 54,
       "reports": 26,
@@ -1810,17 +1811,17 @@
       "name": "longroad",
       "repo": "Lesloo/longroad",
       "status": "testing",
-      "score": 75.4,
+      "score": 75.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.4,
-        "fps": 14.6
+        "score": 66.8,
+        "fps": 14.5
       },
       "rt_off": {
-        "score": 75.4,
-        "fps": 18.3
+        "score": 75.2,
+        "fps": 18.2
       },
       "testers": 53,
       "reports": 38,
@@ -1848,18 +1849,18 @@
       "name": "LinkoArts-build",
       "repo": "linkoovosh/LinkoArts-build",
       "status": "testing",
-      "score": 27.0,
-      "best_mode": "RT off",
+      "score": 3.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 3.0
       },
       "testers": 6,
-      "reports": 5,
+      "reports": 2,
       "url": "https://github.com/linkoovosh/LinkoArts-build"
     },
     "revictory-rdna3": {
@@ -1871,8 +1872,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 71.5,
-        "fps": 16.9
+        "score": 71.9,
+        "fps": 17.1
       },
       "rt_off": {
         "score": 78.0,
@@ -1897,8 +1898,8 @@
         "score": 65.9,
         "fps": 14.6
       },
-      "testers": 45,
-      "reports": 37,
+      "testers": 46,
+      "reports": 38,
       "url": "https://github.com/ToLIManl/VIctory-Hydra"
     },
     "victory-xmem-cadyx": {
@@ -1941,20 +1942,20 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.6,
+      "score": 75.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 72.1,
-        "fps": 17.1
+        "score": 72.3,
+        "fps": 17.2
       },
       "rt_off": {
-        "score": 75.6,
+        "score": 75.5,
         "fps": 19.7
       },
-      "testers": 790,
-      "reports": 667,
+      "testers": 791,
+      "reports": 668,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2016,17 +2017,17 @@
       "repo": "Kiloutre/kilo-nvidia",
       "status": "testing",
       "score": 30.0,
-      "best_mode": "RT off",
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 27.0
+        "score": 30.0
       },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 13,
-      "reports": 12,
+      "testers": 14,
+      "reports": 5,
       "url": "https://github.com/Kiloutre/kilo-nvidia"
     },
     "hoopee-basado-en-victory": {
@@ -2215,8 +2216,8 @@
         "score": 88.3,
         "fps": 26.8
       },
-      "testers": 953,
-      "reports": 423,
+      "testers": 965,
+      "reports": 430,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "victory-sandbar": {
@@ -2239,20 +2240,20 @@
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 89.4,
+      "score": 89.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.0,
-        "fps": 24.5
+        "score": 87.1,
+        "fps": 24.6
       },
       "rt_off": {
-        "score": 89.4,
-        "fps": 29.1
+        "score": 89.3,
+        "fps": 29.0
       },
-      "testers": 500,
-      "reports": 238,
+      "testers": 511,
+      "reports": 244,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2268,11 +2269,11 @@
         "fps": 22.1
       },
       "rt_off": {
-        "score": 80.4,
-        "fps": 21.7
+        "score": 80.3,
+        "fps": 21.6
       },
-      "testers": 61,
-      "reports": 43,
+      "testers": 62,
+      "reports": 44,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "flint-vi": {
@@ -2291,24 +2292,40 @@
       "reports": 1,
       "url": "https://github.com/VexFlint/Flint-VI"
     },
-    "minixs": {
-      "name": "MiniXS",
-      "repo": "Androtim/MiniXS",
+    "gta-vi-port-lator": {
+      "name": "GTA-VI-PORT-LATOR",
+      "repo": "liam281648-web/GTA-VI-PORT-LATOR",
       "status": "testing",
-      "score": 76.5,
+      "score": 0.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 76.5,
-        "fps": 21.6
+        "score": 0.0
+      },
+      "rt_off": {},
+      "testers": 1,
+      "reports": 1,
+      "url": "https://github.com/liam281648-web/GTA-VI-PORT-LATOR"
+    },
+    "minixs": {
+      "name": "MiniXS",
+      "repo": "Androtim/MiniXS",
+      "status": "testing",
+      "score": 85.8,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 85.8,
+        "fps": 21.2
       },
       "rt_off": {
-        "score": 71.4,
-        "fps": 20.1
+        "score": 71.1,
+        "fps": 19.9
       },
-      "testers": 24,
-      "reports": 17,
+      "testers": 29,
+      "reports": 21,
       "url": "https://github.com/Androtim/MiniXS"
     }
   },
