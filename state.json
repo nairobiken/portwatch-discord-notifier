@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-08T07:36:54.372Z",
-  "community_updated": "2026-12-08T09:37:36.744Z",
+  "updated": "2026-12-08T10:22:48.315Z",
+  "community_updated": "2026-12-08T10:44:21.923Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1418,12 +1418,12 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 21.0
+        "score": 27.0
       },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 66,
+      "testers": 67,
       "reports": 44,
       "url": "https://github.com/Slaktarn700/SlaktarnVI"
     },
@@ -1490,30 +1490,30 @@
       "repo": "",
       "status": "testing",
       "score": 21.0,
-      "best_mode": "RT on",
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 21.0
+        "score": 15.0
       },
       "rt_off": {
         "score": 21.0
       },
       "testers": 96,
-      "reports": 54,
+      "reports": 45,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "whiplash-nvidia": {
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 64.9,
+      "score": 64.7,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.9,
-        "fps": 13.9
+        "score": 64.7,
+        "fps": 13.8
       },
       "rt_off": {
         "score": 58.8,
@@ -1545,7 +1545,7 @@
       "name": "vesper",
       "repo": "monte-alt/vesper",
       "status": "testing",
-      "score": 63.1,
+      "score": 63.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1553,8 +1553,8 @@
         "score": 39.8
       },
       "rt_off": {
-        "score": 63.1,
-        "fps": 12.9
+        "score": 63.3,
+        "fps": 13.0
       },
       "testers": 83,
       "reports": 52,
@@ -1584,7 +1584,7 @@
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 67.2,
+      "score": 67.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1593,8 +1593,8 @@
         "fps": 14.3
       },
       "rt_off": {
-        "score": 67.2,
-        "fps": 15.8
+        "score": 67.4,
+        "fps": 15.9
       },
       "testers": 299,
       "reports": 254,
@@ -1621,7 +1621,7 @@
     "sixmoon": {
       "name": "sixmoon",
       "repo": "srmooon/sixmoon",
-      "status": "testing",
+      "status": "held",
       "score": 65.0,
       "best_mode": "RT off",
       "fps": null,
@@ -1640,7 +1640,7 @@
     "kuma": {
       "name": "kuma",
       "repo": "klong4/kuma",
-      "status": "testing",
+      "status": "held",
       "score": 64.3,
       "best_mode": "RT off",
       "fps": null,
@@ -1753,7 +1753,7 @@
     "victory-lite": {
       "name": "VIctory-LITE",
       "repo": "vix0e0e/VIctory-LITE",
-      "status": "testing",
+      "status": "held",
       "score": 41.6,
       "best_mode": "RT off",
       "fps": null,
@@ -1771,7 +1771,7 @@
     "hitman-v7": {
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
-      "status": "testing",
+      "status": "held",
       "score": 58.3,
       "best_mode": "RT off",
       "fps": null,
@@ -1800,8 +1800,8 @@
         "fps": 23.9
       },
       "rt_off": {
-        "score": 79.4,
-        "fps": 21.2
+        "score": 79.6,
+        "fps": 21.4
       },
       "testers": 54,
       "reports": 26,
@@ -1872,8 +1872,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 72.5,
-        "fps": 17.3
+        "score": 72.7,
+        "fps": 17.4
       },
       "rt_off": {
         "score": 78.3,
@@ -1886,7 +1886,7 @@
     "victory-hydra": {
       "name": "VIctory-Hydra",
       "repo": "ToLIManl/VIctory-Hydra",
-      "status": "testing",
+      "status": "held",
       "score": 65.9,
       "best_mode": "RT off",
       "fps": null,
@@ -1934,7 +1934,7 @@
       "rt_off": {
         "score": 0.0
       },
-      "testers": 5,
+      "testers": 6,
       "reports": 3,
       "url": "https://github.com/GeoKuz/victory-amd-xen"
     },
@@ -1947,15 +1947,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 72.5,
-        "fps": 17.3
+        "score": 72.7,
+        "fps": 17.4
       },
       "rt_off": {
         "score": 75.6,
         "fps": 19.7
       },
-      "testers": 791,
-      "reports": 668,
+      "testers": 792,
+      "reports": 669,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2069,12 +2069,12 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 0.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 30.0
       },
-      "testers": 20,
+      "testers": 21,
       "reports": 16,
       "url": "https://github.com/bymsec/victory-rx580"
     },
@@ -2100,7 +2100,7 @@
       "name": "DarlingLucia",
       "repo": "Praisser/DarlingLucia",
       "status": "testing",
-      "score": 27.0,
+      "score": 3.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2108,7 +2108,7 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 3.0
       },
       "testers": 7,
       "reports": 5,
@@ -2203,7 +2203,7 @@
     "cnf": {
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
-      "status": "testing",
+      "status": "held",
       "score": 88.6,
       "best_mode": "RT off",
       "fps": null,
@@ -2239,7 +2239,7 @@
     "larp-amd": {
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
-      "status": "testing",
+      "status": "held",
       "score": 89.4,
       "best_mode": "RT off",
       "fps": null,
@@ -2259,7 +2259,7 @@
     "gimmzy": {
       "name": "Gimmzy",
       "repo": "",
-      "status": "testing",
+      "status": "held",
       "score": 84.2,
       "best_mode": "RT on",
       "fps": null,
@@ -2275,6 +2275,20 @@
       "testers": 63,
       "reports": 45,
       "url": "https://portwatch-vi.xyz/lab/"
+    },
+    "larp": {
+      "name": "larp",
+      "repo": "a76374915-coder/larp",
+      "status": "held",
+      "score": null,
+      "best_mode": "",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {},
+      "testers": 0,
+      "reports": 0,
+      "url": "https://github.com/a76374915-coder/larp"
     },
     "flint-vi": {
       "name": "Flint-VI",
@@ -2311,7 +2325,7 @@
     "minixs": {
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
-      "status": "testing",
+      "status": "held",
       "score": 85.9,
       "best_mode": "RT on",
       "fps": null,
