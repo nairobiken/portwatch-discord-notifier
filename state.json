@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-08T10:22:48.315Z",
-  "community_updated": "2026-12-08T11:45:57.615Z",
+  "community_updated": "2026-12-08T12:53:11.988Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1398,8 +1398,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 61.1,
-        "fps": 15.5
+        "score": 61.3,
+        "fps": 15.6
       },
       "rt_off": {
         "score": 65.9,
@@ -1431,17 +1431,17 @@
       "name": "Eikkapine's AMD Victory Build",
       "repo": "eikkapine/victory-amd",
       "status": "testing",
-      "score": 67.9,
+      "score": 68.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 50.4,
+        "score": 50.6,
         "fps": 7.7
       },
       "rt_off": {
-        "score": 67.9,
-        "fps": 16.6
+        "score": 68.1,
+        "fps": 16.7
       },
       "testers": 313,
       "reports": 263,
@@ -1463,8 +1463,8 @@
         "score": 78.9,
         "fps": 20.5
       },
-      "testers": 203,
-      "reports": 117,
+      "testers": 204,
+      "reports": 118,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     "nvictory": {
@@ -1596,8 +1596,8 @@
         "score": 67.4,
         "fps": 15.9
       },
-      "testers": 299,
-      "reports": 254,
+      "testers": 300,
+      "reports": 255,
       "url": "https://github.com/ProjectLeonida/mandy"
     },
     "victorynvidialinux": {
@@ -1641,7 +1641,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 65.6,
+      "score": 66.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1649,8 +1649,8 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 65.6,
-        "fps": 13.8
+        "score": 66.6,
+        "fps": 13.9
       },
       "testers": 41,
       "reports": 29,
@@ -1754,7 +1754,7 @@
       "name": "VIctory-LITE",
       "repo": "vix0e0e/VIctory-LITE",
       "status": "testing",
-      "score": 56.8,
+      "score": 57.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1762,8 +1762,8 @@
         "score": 15.0
       },
       "rt_off": {
-        "score": 56.8,
-        "fps": 8.8
+        "score": 57.0,
+        "fps": 8.9
       },
       "testers": 41,
       "reports": 39,
@@ -1801,8 +1801,8 @@
         "fps": 24.0
       },
       "rt_off": {
-        "score": 79.0,
-        "fps": 21.5
+        "score": 79.1,
+        "fps": 21.6
       },
       "testers": 54,
       "reports": 26,
@@ -1873,8 +1873,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 72.7,
-        "fps": 17.4
+        "score": 72.9,
+        "fps": 17.5
       },
       "rt_off": {
         "score": 78.4,
@@ -1948,15 +1948,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 73.1,
-        "fps": 17.6
+        "score": 73.3,
+        "fps": 17.7
       },
       "rt_off": {
         "score": 75.6,
         "fps": 19.7
       },
-      "testers": 794,
-      "reports": 671,
+      "testers": 795,
+      "reports": 672,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2049,16 +2049,16 @@
       "name": "victory-sauque1",
       "repo": "xavisauque1/victory-sauque1",
       "status": "testing",
-      "score": 0.0,
+      "score": 3.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
       "rt_off": {
-        "score": 0.0
+        "score": 3.0
       },
-      "testers": 2,
-      "reports": 2,
+      "testers": 3,
+      "reports": 3,
       "url": "https://github.com/xavisauque1/victory-sauque1"
     },
     "victory-rx580": {
@@ -2211,28 +2211,28 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 12,
-      "reports": 8,
+      "testers": 13,
+      "reports": 9,
       "url": "https://github.com/JustNowaa/JustCity"
     },
     "cnf": {
       "name": "CNF",
       "repo": "gamingwithhomie/larp",
       "status": "testing",
-      "score": 88.7,
+      "score": 89.3,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 86.3,
-        "fps": 23.4
+        "score": 86.5,
+        "fps": 23.5
       },
       "rt_off": {
-        "score": 88.7,
-        "fps": 27.0
+        "score": 89.3,
+        "fps": 27.1
       },
-      "testers": 980,
-      "reports": 437,
+      "testers": 989,
+      "reports": 442,
       "url": "https://github.com/gamingwithhomie/larp"
     },
     "victory-sandbar": {
@@ -2255,7 +2255,7 @@
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 89.2,
+      "score": 88.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2264,11 +2264,11 @@
         "fps": 24.6
       },
       "rt_off": {
-        "score": 89.2,
+        "score": 88.9,
         "fps": 28.9
       },
-      "testers": 515,
-      "reports": 246,
+      "testers": 521,
+      "reports": 249,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2295,14 +2295,18 @@
       "name": "larp",
       "repo": "a76374915-coder/larp",
       "status": "testing",
-      "score": null,
-      "best_mode": "",
+      "score": 3.0,
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
-      "rt_on": {},
-      "rt_off": {},
-      "testers": 0,
-      "reports": 0,
+      "rt_on": {
+        "score": 0.0
+      },
+      "rt_off": {
+        "score": 3.0
+      },
+      "testers": 5,
+      "reports": 4,
       "url": "https://github.com/a76374915-coder/larp"
     },
     "flint-vi": {
@@ -2343,16 +2347,16 @@
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 85.9,
+      "score": 87.3,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 85.9,
+        "score": 87.3,
         "fps": 21.3
       },
       "rt_off": {
-        "score": 70.9,
+        "score": 82.7,
         "fps": 19.8
       },
       "testers": 32,
