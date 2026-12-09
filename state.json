@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-09T01:35:48.750Z",
-  "community_updated": "2026-12-09T01:57:36.253Z",
+  "community_updated": "2026-12-09T03:14:24.758Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1527,12 +1527,12 @@
       "name": "Northstar",
       "repo": "Zetsukae/Northstar",
       "status": "testing",
-      "score": 3.0,
+      "score": 0.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 3.0
+        "score": 0.0
       },
       "rt_off": {
         "score": 0.0
@@ -1568,14 +1568,14 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 69.3,
-        "fps": 15.3
+        "score": 74.1,
+        "fps": 17.3
       },
       "rt_off": {
         "score": 76.0,
         "fps": 18.9
       },
-      "testers": 273,
+      "testers": 274,
       "reports": 219,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
@@ -1588,7 +1588,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.4,
+        "score": 66.6,
         "fps": 14.4
       },
       "rt_off": {
@@ -1621,16 +1621,16 @@
       "name": "sixmoon",
       "repo": "srmooon/sixmoon",
       "status": "testing",
-      "score": 63.8,
+      "score": 63.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 27.0
+        "score": 21.0
       },
       "rt_off": {
-        "score": 63.8,
-        "fps": 13.8
+        "score": 63.9,
+        "fps": 13.9
       },
       "testers": 72,
       "reports": 60,
@@ -1697,7 +1697,7 @@
       "name": "Valhalla-xmem",
       "repo": "Skrills68/Valhalla-xmem",
       "status": "testing",
-      "score": 9.0,
+      "score": 6.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1705,7 +1705,7 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 9.0
+        "score": 6.0
       },
       "testers": 25,
       "reports": 19,
@@ -1780,8 +1780,8 @@
         "fps": 25.8
       },
       "rt_off": {
-        "score": 82.7,
-        "fps": 23.5
+        "score": 82.6,
+        "fps": 23.4
       },
       "testers": 62,
       "reports": 31,
@@ -1852,8 +1852,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 76.1,
-        "fps": 19.1
+        "score": 76.3,
+        "fps": 19.2
       },
       "rt_off": {
         "score": 78.4,
@@ -1872,13 +1872,13 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 15.0
+        "score": 30.0
       },
       "rt_off": {
         "score": 66.8,
         "fps": 15.2
       },
-      "testers": 48,
+      "testers": 49,
       "reports": 39,
       "url": "https://github.com/ToLIManl/VIctory-Hydra"
     },
@@ -1922,19 +1922,19 @@
       "name": "Darner",
       "repo": "",
       "status": "testing",
-      "score": 75.6,
+      "score": 75.8,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 75.6,
-        "fps": 18.7
+        "score": 75.8,
+        "fps": 18.8
       },
       "rt_off": {
         "score": 75.1,
         "fps": 19.6
       },
-      "testers": 804,
+      "testers": 805,
       "reports": 165,
       "url": "https://portwatch-vi.xyz/lab/"
     },
@@ -2044,7 +2044,7 @@
       "name": "victory-rx580",
       "repo": "bymsec/victory-rx580",
       "status": "testing",
-      "score": 69.4,
+      "score": 69.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2052,8 +2052,8 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 69.4,
-        "fps": 27.2
+        "score": 69.6,
+        "fps": 27.4
       },
       "testers": 25,
       "reports": 20,
@@ -2174,14 +2174,14 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.6,
-        "fps": 13.7
+        "score": 64.9,
+        "fps": 13.8
       },
       "rt_off": {
         "score": 80.7,
         "fps": 23.1
       },
-      "testers": 20,
+      "testers": 21,
       "reports": 14,
       "url": "https://github.com/JustNowaa/JustCity"
     },
@@ -2189,33 +2189,33 @@
       "name": "LarpCity",
       "repo": "larpcity/larp",
       "status": "testing",
-      "score": 88.8,
+      "score": 89.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 86.9,
-        "fps": 23.8
+        "score": 86.8,
+        "fps": 23.7
       },
       "rt_off": {
-        "score": 88.8,
-        "fps": 27.5
+        "score": 89.0,
+        "fps": 27.7
       },
-      "testers": 1103,
-      "reports": 510,
+      "testers": 1112,
+      "reports": 514,
       "url": "https://github.com/larpcity/larp"
     },
     "victory-sandbar": {
       "name": "VIctory-SandBar",
       "repo": "SandBar-developer/VIctory-SandBar",
       "status": "testing",
-      "score": 27.0,
+      "score": 3.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {},
       "rt_off": {
-        "score": 27.0
+        "score": 3.0
       },
       "testers": 6,
       "reports": 6,
@@ -2237,8 +2237,8 @@
         "score": 88.6,
         "fps": 28.3
       },
-      "testers": 577,
-      "reports": 277,
+      "testers": 579,
+      "reports": 279,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2331,24 +2331,24 @@
         "score": 84.4,
         "fps": 21.6
       },
-      "testers": 54,
-      "reports": 41,
+      "testers": 55,
+      "reports": 42,
       "url": "https://github.com/Androtim/MiniXS"
     },
     "larp-xmem": {
       "name": "larp-xmem",
       "repo": "DekompileDisDih/larp-xmem",
       "status": "testing",
-      "score": 3.0,
+      "score": 30.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 3.0
+        "score": 30.0
       },
       "rt_off": {},
-      "testers": 2,
-      "reports": 2,
+      "testers": 4,
+      "reports": 4,
       "url": "https://github.com/DekompileDisDih/larp-xmem"
     }
   },
