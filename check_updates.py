@@ -9,29 +9,33 @@ from datetime import datetime, timezone
 
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
 COMMUNITY_URL = "https://portwatch-vi.xyz/data/community.json"
+MODS_URL = "https://portwatch-vi.xyz/data/mods.json"
 PINNED_URL = "https://portwatch-vi.xyz/data/pinned.json"
+
 SITE_URL = "https://portwatch-vi.xyz/"
 LAB_URL = "https://portwatch-vi.xyz/lab/"
+MODS_PAGE_URL = "https://portwatch-vi.xyz/mods/"
 STATE_FILE = "state.json"
 
-USER_AGENT = "PortWatchDiscordNotifier/3.0 (+https://portwatch-vi.xyz/)"
+USER_AGENT = "PortWatchDiscordNotifier/4.0 (+https://portwatch-vi.xyz/)"
 
-# Set to True if you also want unverified automated README "claim" alerts (hidden on the website)
-INCLUDE_UNVERIFIED_CLAIMS = False
+# --- Notification Toggles (True = ON, False = OFF) ---
+NOTIFY_PINNED = True           # Creator's pinned messages, screenshots & GIFs
+NOTIFY_NEWS = True             # News articles on PortWatch VI
+NOTIFY_DMCA_AND_NUKES = True   # Take-Two DMCA notices & newly nuked builds
+NOTIFY_MODS = True             # Newly listed mods in the Mods catalogue (mods.json)
+NOTIFY_TEAM_BARS = True        # Team goal bars (e.g., Whiplash-style cards)
+NOTIFY_CHANGELOG = True        # Verified "What changed" editorial notes
+INCLUDE_UNVERIFIED_CLAIMS = False  # Hidden automated README claim flags
 
-# Minimum community score change (%) in PortWatch Lab required to trigger a Discord alert
-LAB_MIN_SCORE_DELTA = 0.5
-
-STAGE_LABELS = [
-    ("playable", "Playable"),
-    ("world", "In the world"),
-    ("menu", "Main menu"),
-    ("boots", "First frame"),
-    ("loads", "Exe runs"),
-]
+NOTIFY_LAB_UPDATES = False     # Per-build PortWatch Lab score changes (OFF = no spam)
+NOTIFY_LAB_NEW_LEADER = False  # New #1 in PortWatch Lab race (OFF = no spam)
+LAB_MIN_SCORE_DELTA = 1.0      # Only used if NOTIFY_LAB_UPDATES is True
 
 CATEGORY_COLORS = {
     "Port": 0x7A5CFF,
+    "Lab": 0x1ABC9C,
+    "Mods": 0x9B59B6,
     "Takedown": 0xE74C3C,
     "Leak": 0xF39C12,
     "Safety": 0xE67E22,
@@ -93,84 +97,9 @@ def truncate(text: str, limit: int) -> str:
     return text if len(text) <= limit else text[: limit - 1] + "…"
 
 
-def compute_score(effort: dict) -> float:
-    gta = effort.get("gta") or {}
-    ladder = 0.0
-    for key in ("loads", "boots", "menu", "world", "playable"):
-        val = to_float(gta.get(key), 0.0)
-        ladder += 10.0 * val
-        if val < 1.0:
-            break
-
-    if ladder == 0.0:
-        gw = effort.get("groundwork") or {}
-        vals = [
-            to_float(gw.get("loader"), 0.0),
-            to_float(gw.get("shaders"), 0.0),
-            to_float(gw.get("graphics"), 0.0),
-            to_float(gw.get("proven"), 0.0),
-        ]
-        return round((sum(vals) / 4.0) * 100.0 / 10.0, 1)
-
-    if to_float(gta.get("playable"), 0.0) >= 1.0:
-        story = to_float(gta.get("story"), 0.0)
-        render = to_float(gta.get("render"), 0.0)
-        fps = min(to_float(gta.get("fps"), 0.0) / 30.0, 1.0)
-        stab_raw = gta.get("stability")
-        stability = float(stab_raw) if isinstance(stab_raw, (int, float)) else 0.0
-        bonus = 0.5 * (35.0 * story + 25.0 * render + 20.0 * fps + 20.0 * stability)
-        return round(50.0 + bonus, 1)
-
-    return round(ladder, 1)
-
-
-def get_stage_name(effort: dict) -> str:
-    gta = effort.get("gta") or {}
-    for key, label in STAGE_LABELS:
-        val = to_float(gta.get(key), 0.0)
-        if val >= 1.0:
-            return label
-        if val > 0:
-            return f"{label} (partial)"
-    return "Groundwork"
-
-
 def make_bar(pct: float, width: int = 12) -> str:
     filled = max(0, min(width, round((pct / 100.0) * width)))
     return "█" * filled + "░" * (width - filled)
-
-
-def effort_url(effort: dict) -> str:
-    repo = effort.get("repo")
-    if repo:
-        return f"https://github.com/{repo}"
-    proof = effort.get("proof") or {}
-    if isinstance(proof, dict) and proof.get("url"):
-        return proof["url"]
-    link = effort.get("link")
-    if link:
-        return abs_url(link)
-    return SITE_URL
-
-
-def snapshot_effort(effort: dict) -> dict:
-    nuked = effort.get("nuked")
-    return {
-        "name": effort.get("name") or effort.get("id"),
-        "tier": effort.get("tier"),
-        "repo": effort.get("repo"),
-        "gpu": effort.get("gpu") or [],
-        "verification": effort.get("verification"),
-        "nuked": bool(nuked),
-        "keep_score": bool(nuked.get("keepScore")) if isinstance(nuked, dict) else False,
-        "nuked_note": (nuked.get("note", "") if isinstance(nuked, dict) else ""),
-        "gta": effort.get("gta") or {},
-        "groundwork": effort.get("groundwork") or {},
-        "score": compute_score(effort),
-        "stage": get_stage_name(effort),
-        "summary": effort.get("summary") or "",
-        "url": effort_url(effort),
-    }
 
 
 def part_ratio(part: dict) -> float:
@@ -205,7 +134,6 @@ def snapshot_team_bar(team: dict) -> dict:
             parts[p["label"]] = {
                 "display": format_part_value(p),
                 "ratio": round(part_ratio(p), 4),
-                "note": (p.get("note") or "").strip(),
             }
     return {
         "name": team.get("name") or team.get("id"),
@@ -218,98 +146,37 @@ def snapshot_team_bar(team: dict) -> dict:
     }
 
 
-def extract_mode_metrics(obj) -> dict:
-    if not isinstance(obj, dict):
-        return {}
-    out = {}
-    for k in ("score", "progress", "overall"):
-        val = maybe_float(obj.get(k))
-        if val is not None:
-            out["score"] = val
-            break
-    for k in ("fps", "fpsAvg", "fps_avg", "avgFps"):
-        val = maybe_float(obj.get(k))
-        if val is not None:
-            out["fps"] = val
-            break
-    for k in ("stage", "reached", "furthest", "milestone"):
-        if obj.get(k):
-            out["stage"] = str(obj[k]).strip()
-            break
-    return out
-
-
 def snapshot_lab_builds(community) -> dict:
     if not isinstance(community, dict):
         return {}
     raw_builds = community.get("builds")
-    items = []
-    if isinstance(raw_builds, dict):
-        items = [(bid, b) for bid, b in raw_builds.items() if isinstance(b, dict)]
-    elif isinstance(raw_builds, list):
-        items = [
-            (b.get("id") or b.get("effortId") or b.get("repo") or b.get("name"), b)
-            for b in raw_builds
-            if isinstance(b, dict)
-        ]
+    if not isinstance(raw_builds, dict):
+        return {}
 
     result = {}
-    for bid, b in items:
-        if not bid:
+    for bid, b in raw_builds.items():
+        if not isinstance(b, dict):
             continue
-        modes_dict = b.get("modes") if isinstance(b.get("modes"), dict) else {}
-        rt_dict = b.get("rt") if isinstance(b.get("rt"), dict) else {}
-        rt_on = extract_mode_metrics(
-            b.get("rtOn") or b.get("rt_on") or modes_dict.get("on") or rt_dict.get("on")
-        )
-        rt_off = extract_mode_metrics(
-            b.get("rtOff") or b.get("rt_off") or modes_dict.get("off") or rt_dict.get("off")
-        )
-
-        top_score = None
-        for k in ("score", "bestScore", "communityScore", "labScore"):
-            val = maybe_float(b.get(k))
-            if val is not None:
-                top_score = val
-                break
-
-        mode_scores = [m["score"] for m in (rt_on, rt_off) if "score" in m]
-        if top_score is None and mode_scores:
-            top_score = max(mode_scores)
-
-        best_mode = b.get("bestMode") or b.get("bestRt") or b.get("mode") or ""
-        if not best_mode and ("score" in rt_on or "score" in rt_off):
-            if "score" in rt_on and "score" in rt_off:
-                best_mode = "RT on" if rt_on["score"] >= rt_off["score"] else "RT off"
-            elif "score" in rt_on:
-                best_mode = "RT on"
-            else:
-                best_mode = "RT off"
-
-        top_fps = None
-        for k in ("fps", "fpsAvg", "fps_avg", "avgFps"):
-            val = maybe_float(b.get(k))
-            if val is not None:
-                top_fps = val
-                break
-
-        top_stage = ""
-        for k in ("stage", "reached", "furthest", "milestone"):
-            if b.get(k):
-                top_stage = str(b[k]).strip()
-                break
+        lab = b.get("lab") if isinstance(b.get("lab"), dict) else {}
+        gta = b.get("gta") if isinstance(b.get("gta"), dict) else {}
+        modes = b.get("modes") if isinstance(b.get("modes"), dict) else {}
+        rt_on = modes.get("on") if isinstance(modes.get("on"), dict) else {}
+        rt_off = modes.get("off") if isinstance(modes.get("off"), dict) else {}
 
         repo = (b.get("repo") or "").strip()
+        rt_pref = (b.get("rt") or "").strip()
+        best_mode = f"RT {rt_pref}" if rt_pref in ("on", "off") else ""
+
         result[str(bid)] = {
             "name": (b.get("name") or str(bid)).strip(),
             "repo": repo,
             "status": (b.get("status") or "").strip(),
-            "score": top_score,
-            "best_mode": str(best_mode).strip(),
-            "fps": top_fps,
-            "stage": top_stage,
-            "rt_on": rt_on,
-            "rt_off": rt_off,
+            "score": maybe_float(lab.get("score")),
+            "stage": (lab.get("reached") or "").strip(),
+            "fps": maybe_float(gta.get("fps")),
+            "best_mode": best_mode,
+            "rt_on_score": maybe_float(rt_on.get("score")),
+            "rt_off_score": maybe_float(rt_off.get("score")),
             "testers": int(to_float(b.get("testers"), 0)),
             "reports": int(to_float(b.get("reports"), 0)),
             "url": f"https://github.com/{repo}" if repo else LAB_URL,
@@ -318,12 +185,13 @@ def snapshot_lab_builds(community) -> dict:
 
 
 def get_lab_leader(lab_builds: dict[str, dict]) -> tuple[str, float] | None:
-    scored = [
+    active = [
         (bid, b["score"])
         for bid, b in lab_builds.items()
-        if isinstance(b.get("score"), (int, float))
+        if b.get("status") not in ("retired", "held")
+        and isinstance(b.get("score"), (int, float))
     ]
-    return max(scored, key=lambda kv: kv[1], default=None)
+    return max(active, key=lambda kv: kv[1], default=None)
 
 
 def snapshot_pinned(pinned) -> dict:
@@ -337,6 +205,16 @@ def snapshot_pinned(pinned) -> dict:
         "name": (pinned.get("name") or "4lwayz").strip(),
         "avatar": (pinned.get("avatar") or "").strip(),
     }
+
+
+def nuked_key(entry: dict) -> str:
+    return str(
+        entry.get("repo")
+        or entry.get("lab")
+        or entry.get("effort")
+        or entry.get("name")
+        or ""
+    ).strip().lower()
 
 
 def change_hash(entry: dict) -> str:
@@ -355,31 +233,7 @@ def is_editorial_change(entry: dict) -> bool:
     return True
 
 
-def get_leaders(efforts_map: dict[str, dict]) -> tuple[tuple[str, float] | None, tuple[str, float] | None]:
-    overall_eligible = [
-        (eid, e) for eid, e in efforts_map.items()
-        if e.get("tier") == "tracked" and (not e.get("nuked") or e.get("keep_score"))
-    ]
-    overall = max(overall_eligible, key=lambda kv: kv[1]["score"], default=None)
-
-    public_eligible = [
-        (eid, e) for eid, e in efforts_map.items()
-        if e.get("tier") == "tracked" and not e.get("nuked") and e.get("repo")
-    ]
-    public_leader = max(public_eligible, key=lambda kv: kv[1]["score"], default=None)
-
-    return (
-        (overall[0], overall[1]["score"]) if overall else None,
-        (public_leader[0], public_leader[1]["score"]) if public_leader else None,
-    )
-
-
-def build_state(tracker: dict, community, pinned) -> dict:
-    efforts = {
-        e["id"]: snapshot_effort(e)
-        for e in (tracker.get("efforts") or [])
-        if isinstance(e, dict) and e.get("id")
-    }
+def build_state(tracker: dict, community, mods_data, pinned) -> dict:
     team_bars = {
         t["id"]: snapshot_team_bar(t)
         for t in (tracker.get("teamBars") or [])
@@ -393,19 +247,33 @@ def build_state(tracker: dict, community, pinned) -> dict:
         d["path"] for d in (tracker.get("dmca") or [])
         if isinstance(d, dict) and d.get("path")
     ]
+    nuked_keys = [
+        nuked_key(nb) for nb in (tracker.get("nukedBuilds") or [])
+        if isinstance(nb, dict) and nuked_key(nb)
+    ]
     editorial_hashes = [
         change_hash(c) for c in (tracker.get("changes") or [])
         if isinstance(c, dict) and is_editorial_change(c)
     ]
+    mod_ids = (
+        [
+            m["id"] for m in (mods_data.get("mods") or [])
+            if isinstance(m, dict) and m.get("id")
+        ]
+        if isinstance(mods_data, dict)
+        else []
+    )
     return {
-        "schema_version": 3,
+        "schema_version": 4,
         "updated": tracker.get("updated"),
         "community_updated": community.get("updated") if isinstance(community, dict) else None,
-        "efforts": efforts,
+        "mods_updated": mods_data.get("updated") if isinstance(mods_data, dict) else None,
         "team_bars": team_bars,
         "lab_builds": snapshot_lab_builds(community),
         "news_ids": news_ids,
         "dmca_paths": dmca_paths,
+        "nuked_keys": nuked_keys,
+        "mod_ids": mod_ids,
         "editorial_hashes": editorial_hashes,
         "pinned": snapshot_pinned(pinned),
     }
@@ -417,28 +285,15 @@ def load_old_state() -> dict | None:
     with open(STATE_FILE, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    if data.get("schema_version") not in (2, 3):
-        old_tracker = data.get("tracker")
-        if isinstance(old_tracker, dict):
-            migrated = build_state(old_tracker, None, data.get("pinned"))
-            migrated["lab_builds"] = None
-            return migrated
+    if data.get("schema_version") not in (2, 3, 4):
         return None
 
-    if "pinned" not in data:
-        data["pinned"] = {
-            "show": bool(data.get("pinned_text")),
-            "text": data.get("pinned_text") or "",
-            "gif": "",
-            "updated": "",
-            "name": "4lwayz",
-            "avatar": "",
-        }
-    if "team_bars" not in data:
-        data["team_bars"] = {}
-    if "lab_builds" not in data:
-        # Mark as unbaselined so upgrading to v3 silently snapshots current "testing" builds
-        data["lab_builds"] = None
+    data.setdefault("team_bars", {})
+    data.setdefault("pinned", {"show": False, "text": "", "gif": "", "updated": "", "name": "", "avatar": ""})
+    # None = silently baseline on first v4 run so we don't spam existing items
+    data.setdefault("mod_ids", None)
+    data.setdefault("nuked_keys", None)
+    data.setdefault("lab_builds", None)
     return data
 
 
@@ -489,76 +344,26 @@ def send_discord(embeds: list[dict]) -> None:
             time.sleep(1.5)
 
 
-def format_gta_deltas(old_gta: dict, new_gta: dict) -> list[str]:
-    lines = []
-    if old_gta.get("fps") != new_gta.get("fps"):
-        lines.append(f"• **FPS:** `{old_gta.get('fps', 0)}` → **`{new_gta.get('fps', 0)} fps`**")
-    if old_gta.get("story") != new_gta.get("story"):
-        o = int(round(to_float(old_gta.get("story"), 0.0) * 100))
-        n = int(round(to_float(new_gta.get("story"), 0.0) * 100))
-        lines.append(f"• **Story:** `{o}%` → **`{n}%`**")
-    if old_gta.get("render") != new_gta.get("render"):
-        lines.append(f"• **Rendering:** `{old_gta.get('render', 0)}` → **`{new_gta.get('render', 0)}`**")
-    if old_gta.get("stability") != new_gta.get("stability"):
-        lines.append(f"• **Stability:** `{old_gta.get('stability', 'unknown')}` → **`{new_gta.get('stability', 'unknown')}`**")
-    return lines
-
-
-def diff_mode(label: str, old_m: dict, new_m: dict) -> list[str]:
-    lines = []
-    os_ = old_m.get("score")
-    ns_ = new_m.get("score")
-    if ns_ is not None and (os_ is None or abs(ns_ - os_) >= LAB_MIN_SCORE_DELTA):
-        if os_ is None:
-            lines.append(f"• **{label}:** **`{ns_}%`**")
-        else:
-            delta = round(ns_ - os_, 1)
-            sign = f"+{delta}%" if delta > 0 else f"{delta}%"
-            lines.append(f"• **{label}:** `{os_}%` → **`{ns_}%`** (`{sign}`)")
-
-    of_ = old_m.get("fps")
-    nf_ = new_m.get("fps")
-    if nf_ is not None and (of_ is None or abs(nf_ - of_) >= 1.0):
-        if of_ is None:
-            lines.append(f"• **{label} FPS:** **`{nf_} fps`**")
-        else:
-            lines.append(f"• **{label} FPS:** `{of_}` → **`{nf_} fps`**")
-
-    if new_m.get("stage") and new_m.get("stage") != old_m.get("stage"):
-        if old_m.get("stage"):
-            lines.append(f"• **{label} Stage:** `{old_m['stage']}` → **`{new_m['stage']}`**")
-        else:
-            lines.append(f"• **{label} Stage:** **`{new_m['stage']}`**")
-    return lines
-
-
 def main() -> None:
     tracker = fetch_json(TRACKER_URL)
     if not isinstance(tracker, dict):
         print("[WARN] Could not fetch tracker.json; skipping run.", file=sys.stderr)
         sys.exit(0)
 
-    community = fetch_json(COMMUNITY_URL)
-    pinned = fetch_json(PINNED_URL)
+    community = fetch_json(COMMUNITY_URL) if (NOTIFY_LAB_UPDATES or NOTIFY_LAB_NEW_LEADER) else None
+    mods_data = fetch_json(MODS_URL) if NOTIFY_MODS else None
+    pinned = fetch_json(PINNED_URL) if NOTIFY_PINNED else None
+
     old_state = load_old_state()
-    new_state = build_state(tracker, community, pinned)
+    new_state = build_state(tracker, community, mods_data, pinned)
     now_iso = datetime.now(timezone.utc).isoformat()
 
-    overall_leader, public_leader = get_leaders(new_state["efforts"])
-    lab_leader = get_lab_leader(new_state["lab_builds"])
-
-    overall_str = (
-        f"{new_state['efforts'][overall_leader[0]]['name']} ({overall_leader[1]}%)"
-        if overall_leader else "N/A"
-    )
-    public_str = (
-        f"{new_state['efforts'][public_leader[0]]['name']} ({public_leader[1]}%)"
-        if public_leader else "N/A"
-    )
-    lab_str = (
-        f"{new_state['lab_builds'][lab_leader[0]]['name']} ({lab_leader[1]}%)"
-        if lab_leader else f"Testing ({len(new_state['lab_builds'])} builds)"
-    )
+    # Keep previous mod_ids / lab_builds if an optional endpoint temporarily failed
+    if old_state:
+        if mods_data is None and old_state.get("mod_ids") is not None:
+            new_state["mod_ids"] = old_state["mod_ids"]
+        if community is None and isinstance(old_state.get("lab_builds"), dict):
+            new_state["lab_builds"] = old_state["lab_builds"]
 
     if old_state is None:
         save_state(new_state)
@@ -566,9 +371,12 @@ def main() -> None:
             "title": "✅ PortWatch VI Tracker Connected",
             "url": SITE_URL,
             "description": (
-                f"**PortWatch Lab #1:** {lab_str}\n"
-                f"**Tracker Overall #1:** {overall_str}\n\n"
-                "Watching PortWatch Lab (`community.json`), team bars, news, pinned messages, and takedowns."
+                "Watching PortWatch VI for:\n"
+                "• 📌 Pinned announcements\n"
+                "• 📰 News articles\n"
+                "• ⚖️ DMCA notices & nuked builds\n"
+                "• 🧩 Newly listed mods\n"
+                "• 🎯 Team bars & verified changelog notes"
             ),
             "color": 0x7A5CFF,
             "timestamp": now_iso,
@@ -577,332 +385,277 @@ def main() -> None:
 
     embeds = []
 
-    # 1. Pinned announcement (supports text, GIF, or both)
-    old_pin = old_state.get("pinned") or {}
-    new_pin = new_state["pinned"]
-    pin_sig_old = (old_pin.get("text", ""), old_pin.get("gif", ""), old_pin.get("updated", ""))
-    pin_sig_new = (new_pin.get("text", ""), new_pin.get("gif", ""), new_pin.get("updated", ""))
-    if new_pin["show"] and (new_pin["text"] or new_pin["gif"]) and pin_sig_new != pin_sig_old:
-        pin_embed = {
-            "title": f"📌 New Pinned Message from {new_pin['name']}",
-            "url": SITE_URL,
-            "color": 0xFF8A3D,
-            "timestamp": new_pin["updated"] or now_iso,
-        }
-        if new_pin["text"]:
-            pin_embed["description"] = truncate(new_pin["text"], 1500)
-        if new_pin["avatar"]:
-            pin_embed["author"] = {
-                "name": f"{new_pin['name']} (Creator)",
-                "icon_url": abs_url(new_pin["avatar"]),
+    # 1. Pinned announcement (text, image/GIF, or both)
+    if NOTIFY_PINNED and pinned is not None:
+        old_pin = old_state.get("pinned") or {}
+        new_pin = new_state["pinned"]
+        pin_sig_old = (old_pin.get("text", ""), old_pin.get("gif", ""), old_pin.get("updated", ""))
+        pin_sig_new = (new_pin.get("text", ""), new_pin.get("gif", ""), new_pin.get("updated", ""))
+        if new_pin["show"] and (new_pin["text"] or new_pin["gif"]) and pin_sig_new != pin_sig_old:
+            pin_embed = {
+                "title": f"📌 New Pinned Message from {new_pin['name']}",
+                "url": SITE_URL,
+                "color": 0xFF8A3D,
+                "timestamp": new_pin["updated"] or now_iso,
             }
-        if new_pin["gif"]:
-            pin_embed["image"] = {"url": abs_url(new_pin["gif"])}
-        embeds.append(pin_embed)
+            if new_pin["text"]:
+                pin_embed["description"] = truncate(new_pin["text"], 1500)
+            if new_pin["avatar"]:
+                pin_embed["author"] = {
+                    "name": f"{new_pin['name']} (Creator)",
+                    "icon_url": abs_url(new_pin["avatar"]),
+                }
+            if new_pin["gif"]:
+                pin_embed["image"] = {"url": abs_url(new_pin["gif"])}
+            embeds.append(pin_embed)
 
-    # 2. PortWatch Lab (community.json) — main progress bar & community-tested race
-    old_lab = old_state.get("lab_builds")
-    new_lab = new_state["lab_builds"]
-    needs_lab_baseline = old_lab is None
+    # 2. News articles
+    if NOTIFY_NEWS:
+        seen_news = set(old_state.get("news_ids") or [])
+        fresh_news = [
+            n for n in (tracker.get("news") or [])
+            if isinstance(n, dict) and n.get("id") and n["id"] not in seen_news
+        ]
+        for item in reversed(fresh_news[:5]):
+            cat = item.get("category") or "News"
+            article_url = f"{SITE_URL}news/{item['id']}.html"
+            embed = {
+                "title": f"📰 [{cat}] {truncate(item.get('title', 'New Article'), 220)}",
+                "url": article_url,
+                "description": truncate(item.get("dek") or "", 500),
+                "color": CATEGORY_COLORS.get(cat, 0xFF2E7E),
+                "footer": {"text": f"PortWatch VI News • {item.get('date', '')}"},
+                "timestamp": now_iso,
+            }
+            img = item.get("image")
+            if isinstance(img, dict) and isinstance(img.get("url"), str) and img["url"].startswith("https://"):
+                embed["image"] = {"url": img["url"]}
+            embeds.append(embed)
 
-    if isinstance(old_lab, dict) and community is not None:
-        for bid, cur in new_lab.items():
-            footer_text = f"PortWatch Lab • {cur['testers']} tester(s), {cur['reports']} report(s)"
-            if bid not in old_lab:
-                score_line = (
-                    f"`{make_bar(cur['score'])}` **{cur['score']}%**"
-                    + (f" ({cur['best_mode']})" if cur["best_mode"] else "")
-                    if cur["score"] is not None
-                    else f"Status: **{cur['status'] or 'testing'}** (awaiting community reports)"
-                )
-                repo_line = f"\nRepo: [`{cur['repo']}`](https://github.com/{cur['repo']})" if cur["repo"] else ""
+    # 3. DMCA notices & newly nuked builds
+    if NOTIFY_DMCA_AND_NUKES:
+        seen_dmca = set(old_state.get("dmca_paths") or [])
+        for d in (tracker.get("dmca") or []):
+            if isinstance(d, dict) and d.get("path") and d["path"] not in seen_dmca:
+                affected = ", ".join(d.get("tracked") or []) or "See notice"
                 embeds.append({
-                    "title": f"🧪 New Build Added to PortWatch Lab: {cur['name']}",
-                    "url": cur["url"],
-                    "description": f"{score_line}{repo_line}",
-                    "color": 0x1ABC9C,
-                    "footer": {"text": footer_text},
+                    "title": "⚖️ New DMCA Notice Logged",
+                    "url": d.get("url") or SITE_URL,
+                    "description": (
+                        f"**Date:** {d.get('date', 'Unknown')}\n"
+                        f"**Affected tracked projects:** {affected}\n"
+                        f"**GTA VI related:** {'Yes' if d.get('gta6') else 'No'}"
+                    ),
+                    "color": 0xE74C3C,
                     "timestamp": now_iso,
                 })
+
+        old_nuked = old_state.get("nuked_keys")
+        if isinstance(old_nuked, list):
+            seen_nuked = set(old_nuked)
+            for nb in (tracker.get("nukedBuilds") or []):
+                if not isinstance(nb, dict):
+                    continue
+                k = nuked_key(nb)
+                if k and k not in seen_nuked:
+                    cause = (nb.get("cause") or "removed").upper()
+                    repo_line = f"\n**Repo:** `{nb['repo']}`" if nb.get("repo") else ""
+                    last = nb.get("last") if isinstance(nb.get("last"), dict) else {}
+                    score_line = f"\n**Last Lab Score:** `{last['score']}%`" if last.get("score") is not None else ""
+                    embeds.append({
+                        "title": f"💀 Build Nuked ({cause}): {nb.get('name', 'Unknown')}",
+                        "url": nb.get("url") or SITE_URL,
+                        "description": f"**Date:** {nb.get('at', 'Unknown')}{repo_line}{score_line}",
+                        "color": 0xE74C3C,
+                        "timestamp": now_iso,
+                    })
+
+    # 4. Newly listed mods in the Mods catalogue (mods.json)
+    if NOTIFY_MODS and isinstance(mods_data, dict):
+        old_mods = old_state.get("mod_ids")
+        if isinstance(old_mods, list):
+            seen_mods = set(old_mods)
+            fresh_mods = [
+                m for m in (mods_data.get("mods") or [])
+                if isinstance(m, dict) and m.get("id") and m["id"] not in seen_mods
+            ]
+            for m in reversed(fresh_mods[:5]):
+                gh = m.get("gh") if isinstance(m.get("gh"), dict) else {}
+                cat = (m.get("category") or "mod").capitalize()
+                repo = m.get("repo") or gh.get("fullName") or ""
+                desc = gh.get("description") or gh.get("lead") or "Newly listed in the PortWatch VI Mods catalogue."
+                meta_parts = [p for p in (repo, gh.get("language"), gh.get("licence")) if p]
+                embed = {
+                    "title": f"🧩 New Mod Listed [{cat}]: {truncate(m.get('name', m['id']), 200)}",
+                    "url": f"https://github.com/{repo}" if repo else MODS_PAGE_URL,
+                    "description": truncate(desc, 450),
+                    "color": 0x9B59B6,
+                    "footer": {"text": " • ".join(meta_parts) or "PortWatch VI Mods"},
+                    "timestamp": m.get("listedAt") or now_iso,
+                }
+                img_url = gh.get("image")
+                if isinstance(img_url, str) and img_url.startswith("https://"):
+                    embed["image"] = {"url": img_url}
+                embeds.append(embed)
+
+    # 5. Team bars (if any are added to tracker.json -> teamBars)
+    if NOTIFY_TEAM_BARS:
+        old_teams = old_state.get("team_bars") or {}
+        new_teams = new_state["team_bars"]
+        for tid, cur in new_teams.items():
+            if tid not in old_teams:
+                parts_lines = [
+                    f"• **{label}:** `{p['display']}`"
+                    for label, p in (cur.get("parts") or {}).items()
+                ]
+                desc = (
+                    f"`{make_bar(cur['score'])}` **{cur['score']}%**\n\n"
+                    f"{truncate(cur['summary'], 350)}\n\n"
+                    + "\n".join(parts_lines)
+                )
+                embed = {
+                    "title": f"🎯 Team Bar Added: {cur['name']} ({cur['score']}%)",
+                    "url": f"{SITE_URL}#team-bars",
+                    "description": truncate(desc, 1500),
+                    "color": 0x9B59B6,
+                    "footer": {"text": f"Team goals tracker • Updated {cur['updated_at'] or 'recently'}"},
+                    "timestamp": now_iso,
+                }
+                if cur.get("avatar"):
+                    embed["thumbnail"] = {"url": abs_url(cur["avatar"])}
+                embeds.append(embed)
                 continue
 
-            prev = old_lab[bid]
-            notes = []
+            prev = old_teams[tid]
+            prev_parts = prev.get("parts") or {}
+            cur_parts = cur.get("parts") or {}
+            part_changes = []
+            for label, p in cur_parts.items():
+                if label not in prev_parts:
+                    part_changes.append(f"• **Added {label}:** `{p['display']}`")
+                elif prev_parts[label].get("display") != p.get("display"):
+                    part_changes.append(f"• **{label}:** `{prev_parts[label]['display']}` → **`{p['display']}`**")
 
-            if cur["status"] != prev.get("status") and cur["status"]:
-                notes.append(f"• **Status:** `{prev.get('status') or 'unknown'}` → **`{cur['status']}`**")
+            score_changed = abs(cur["score"] - to_float(prev.get("score"), 0.0)) >= 0.1
+            summary_changed = cur.get("summary") != prev.get("summary")
+            access_changed = cur.get("access") != prev.get("access")
 
-            old_score = prev.get("score")
-            new_score = cur["score"]
-            score_triggered = new_score is not None and (
-                old_score is None or abs(new_score - old_score) >= LAB_MIN_SCORE_DELTA
-            )
-
-            if cur["stage"] and cur["stage"] != prev.get("stage"):
-                if prev.get("stage"):
-                    notes.append(f"• **Stage:** `{prev['stage']}` → **`{cur['stage']}`**")
-                else:
-                    notes.append(f"• **Stage:** **`{cur['stage']}`**")
-
-            if cur["fps"] is not None and (
-                prev.get("fps") is None or abs(cur["fps"] - prev["fps"]) >= 1.0
-            ):
-                if prev.get("fps") is None:
-                    notes.append(f"• **Average FPS:** **`{cur['fps']} fps`**")
-                else:
-                    notes.append(f"• **Average FPS:** `{prev['fps']}` → **`{cur['fps']} fps`**")
-
-            notes.extend(diff_mode("RT on", prev.get("rt_on") or {}, cur.get("rt_on") or {}))
-            notes.extend(diff_mode("RT off", prev.get("rt_off") or {}, cur.get("rt_off") or {}))
-
-            if score_triggered or notes:
-                if new_score is not None:
-                    if old_score is None:
-                        header = f"`{make_bar(new_score)}` **First Community Score: {new_score}%**"
-                        color = 0x1ABC9C
-                    elif score_triggered:
-                        diff = round(new_score - old_score, 1)
-                        arrow = f"+{diff}%" if diff > 0 else f"{diff}%"
-                        header = f"`{make_bar(new_score)}` **{old_score}% → {new_score}%** (`{arrow}`)"
-                        color = 0x2ECC71 if diff > 0 else 0xE67E22
-                    else:
-                        header = f"`{make_bar(new_score)}` **{new_score}%**"
-                        color = 0x1ABC9C
-                    if cur["best_mode"]:
-                        header += f" · *{cur['best_mode']}*"
-                else:
-                    header = f"Status: **{cur['status'] or 'testing'}**"
-                    color = 0x1ABC9C
-
-                body = header + ("\n\n" + "\n".join(notes) if notes else "")
-                embeds.append({
-                    "title": f"🧪 PortWatch Lab Update: {cur['name']}",
-                    "url": cur["url"],
+            if score_changed or part_changes or summary_changed or access_changed:
+                diff = round(cur["score"] - to_float(prev.get("score"), 0.0), 1)
+                arrow = f"+{diff}%" if diff > 0 else f"{diff}%"
+                score_line = (
+                    f"`{make_bar(cur['score'])}` **{prev.get('score')}% → {cur['score']}%** (`{arrow}`)"
+                    if score_changed
+                    else f"`{make_bar(cur['score'])}` **{cur['score']}%**"
+                )
+                extra = []
+                if access_changed and cur.get("access"):
+                    extra.append(f"• **Access:** {truncate(cur['access'], 200)}")
+                if summary_changed and cur.get("summary"):
+                    extra.append(f"• **Summary:** {truncate(cur['summary'], 250)}")
+                body = score_line + ("\n\n" + "\n".join(part_changes + extra) if (part_changes or extra) else "")
+                embed = {
+                    "title": f"🎯 Team Progress Updated: {cur['name']}",
+                    "url": f"{SITE_URL}#team-bars",
                     "description": truncate(body, 1500),
-                    "color": color,
-                    "footer": {"text": footer_text},
+                    "color": 0x2ECC71 if diff > 0 else (0xE67E22 if diff < 0 else 0x9B59B6),
+                    "footer": {"text": f"Team goals tracker • Updated {cur['updated_at'] or 'recently'}"},
                     "timestamp": now_iso,
-                })
+                }
+                if cur.get("avatar"):
+                    embed["thumbnail"] = {"url": abs_url(cur["avatar"])}
+                embeds.append(embed)
 
-        # New #1 in PortWatch Lab
-        old_lab_leader = get_lab_leader(old_lab)
-        if lab_leader and (not old_lab_leader or lab_leader[0] != old_lab_leader[0]):
-            embeds.insert(0, {
-                "title": "🏆 New #1 in PortWatch Lab Race!",
-                "url": f"{SITE_URL}#race",
-                "description": f"🧪 **{lab_str}** now leads the community-tested progress bar!",
-                "color": 0xF1C40F,
-                "timestamp": now_iso,
-            })
+    # 6. Optional PortWatch Lab updates (OFF by default — skips retired/held builds if enabled)
+    if (NOTIFY_LAB_UPDATES or NOTIFY_LAB_NEW_LEADER) and isinstance(community, dict):
+        old_lab = old_state.get("lab_builds")
+        new_lab = new_state["lab_builds"]
+        if isinstance(old_lab, dict):
+            if NOTIFY_LAB_UPDATES:
+                for bid, cur in new_lab.items():
+                    if cur["status"] in ("retired", "held"):
+                        continue
+                    footer_text = f"PortWatch Lab • {cur['testers']} tester(s), {cur['reports']} report(s)"
+                    if bid not in old_lab:
+                        score_text = f"`{make_bar(cur['score'])}` **{cur['score']}%**" if cur["score"] is not None else "Awaiting reports"
+                        embeds.append({
+                            "title": f"🧪 New Active Lab Build: {cur['name']}",
+                            "url": cur["url"],
+                            "description": score_text,
+                            "color": 0x1ABC9C,
+                            "footer": {"text": footer_text},
+                            "timestamp": now_iso,
+                        })
+                        continue
+                    prev = old_lab[bid]
+                    os_, ns_ = prev.get("score"), cur["score"]
+                    if ns_ is not None and (os_ is None or abs(ns_ - os_) >= LAB_MIN_SCORE_DELTA):
+                        diff = round(ns_ - (os_ or 0.0), 1)
+                        arrow = f"+{diff}%" if diff > 0 else f"{diff}%"
+                        header = (
+                            f"`{make_bar(ns_)}` **{os_}% → {ns_}%** (`{arrow}`)"
+                            if os_ is not None else f"`{make_bar(ns_)}` **{ns_}%**"
+                        )
+                        if cur["best_mode"]:
+                            header += f" · *{cur['best_mode']}*"
+                        embeds.append({
+                            "title": f"🧪 PortWatch Lab Update: {cur['name']}",
+                            "url": cur["url"],
+                            "description": header,
+                            "color": 0x2ECC71 if diff > 0 else 0xE67E22,
+                            "footer": {"text": footer_text},
+                            "timestamp": now_iso,
+                        })
 
-    # 3. News articles
-    seen_news = set(old_state.get("news_ids") or [])
-    fresh_news = [
-        n for n in (tracker.get("news") or [])
-        if isinstance(n, dict) and n.get("id") and n["id"] not in seen_news
-    ]
-    for item in reversed(fresh_news[:5]):
-        cat = item.get("category") or "News"
-        article_url = f"{SITE_URL}news/{item['id']}.html"
-        embed = {
-            "title": f"📰 [{cat}] {truncate(item.get('title', 'New Article'), 220)}",
-            "url": article_url,
-            "description": truncate(item.get("dek") or "", 500),
-            "color": CATEGORY_COLORS.get(cat, 0xFF2E7E),
-            "footer": {"text": f"PortWatch VI News • {item.get('date', '')}"},
-            "timestamp": now_iso,
-        }
-        img = item.get("image")
-        if isinstance(img, dict) and isinstance(img.get("url"), str) and img["url"].startswith("https://"):
-            embed["image"] = {"url": img["url"]}
-        embeds.append(embed)
-
-    # 4. New DMCA notices
-    seen_dmca = set(old_state.get("dmca_paths") or [])
-    for d in (tracker.get("dmca") or []):
-        if isinstance(d, dict) and d.get("path") and d["path"] not in seen_dmca:
-            affected = ", ".join(d.get("tracked") or []) or "See notice"
-            embeds.append({
-                "title": "⚖️ New DMCA Notice Logged",
-                "url": d.get("url") or SITE_URL,
-                "description": (
-                    f"**Date:** {d.get('date', 'Unknown')}\n"
-                    f"**Affected tracked projects:** {affected}\n"
-                    f"**GTA VI related:** {'Yes' if d.get('gta6') else 'No'}"
-                ),
-                "color": 0xE74C3C,
-                "timestamp": now_iso,
-            })
-
-    # 5. Team bars (e.g., Whiplash)
-    old_teams = old_state.get("team_bars") or {}
-    new_teams = new_state["team_bars"]
-    for tid, cur in new_teams.items():
-        if tid not in old_teams:
-            parts_lines = [
-                f"• **{label}:** `{p['display']}`"
-                for label, p in (cur.get("parts") or {}).items()
-            ]
-            desc = (
-                f"`{make_bar(cur['score'])}` **{cur['score']}%**\n\n"
-                f"{truncate(cur['summary'], 350)}\n\n"
-                + "\n".join(parts_lines)
-            )
-            embed = {
-                "title": f"🎯 Team Bar Added: {cur['name']} ({cur['score']}%)",
-                "url": f"{SITE_URL}#team-bars",
-                "description": truncate(desc, 1500),
-                "color": 0x9B59B6,
-                "footer": {"text": f"Team goals tracker • Updated {cur['updated_at'] or 'recently'}"},
-                "timestamp": now_iso,
-            }
-            if cur.get("avatar"):
-                embed["thumbnail"] = {"url": abs_url(cur["avatar"])}
-            embeds.append(embed)
-            continue
-
-        prev = old_teams[tid]
-        prev_parts = prev.get("parts") or {}
-        cur_parts = cur.get("parts") or {}
-        part_changes = []
-        for label, p in cur_parts.items():
-            if label not in prev_parts:
-                part_changes.append(f"• **Added {label}:** `{p['display']}`")
-            elif prev_parts[label].get("display") != p.get("display"):
-                part_changes.append(f"• **{label}:** `{prev_parts[label]['display']}` → **`{p['display']}`**")
-
-        score_changed = abs(cur["score"] - to_float(prev.get("score"), 0.0)) >= 0.1
-        summary_changed = cur.get("summary") != prev.get("summary")
-        access_changed = cur.get("access") != prev.get("access")
-
-        if score_changed or part_changes or summary_changed or access_changed:
-            diff = round(cur["score"] - to_float(prev.get("score"), 0.0), 1)
-            arrow = f"+{diff}%" if diff > 0 else f"{diff}%"
-            score_line = (
-                f"`{make_bar(cur['score'])}` **{prev.get('score')}% → {cur['score']}%** (`{arrow}`)"
-                if score_changed
-                else f"`{make_bar(cur['score'])}` **{cur['score']}%**"
-            )
-            extra = []
-            if access_changed and cur.get("access"):
-                extra.append(f"• **Access:** {truncate(cur['access'], 200)}")
-            if summary_changed and cur.get("summary"):
-                extra.append(f"• **Summary:** {truncate(cur['summary'], 250)}")
-            body = score_line + ("\n\n" + "\n".join(part_changes + extra) if (part_changes or extra) else "")
-            embed = {
-                "title": f"🎯 Team Progress Updated: {cur['name']}",
-                "url": f"{SITE_URL}#team-bars",
-                "description": truncate(body, 1500),
-                "color": 0x2ECC71 if diff > 0 else (0xE67E22 if diff < 0 else 0x9B59B6),
-                "footer": {"text": f"Team goals tracker • Updated {cur['updated_at'] or 'recently'}"},
-                "timestamp": now_iso,
-            }
-            if cur.get("avatar"):
-                embed["thumbnail"] = {"url": abs_url(cur["avatar"])}
-            embeds.append(embed)
-
-    # 6. Effort updates (private builds, watchlist, takedowns, tracker.json updates)
-    old_efforts = old_state.get("efforts") or {}
-    new_efforts = new_state["efforts"]
-
-    for eid, cur in new_efforts.items():
-        gpu_tag = f" • {'/'.join(cur['gpu'])}" if cur["gpu"] else ""
-        visibility = "Public" if cur["repo"] else "Private"
-
-        if eid not in old_efforts:
-            embeds.append({
-                "title": f"🆕 New {visibility} Build Added: {cur['name']} ({cur['score']}%)",
-                "url": cur["url"],
-                "description": (
-                    f"`{make_bar(cur['score'])}` **{cur['score']}%** — *{cur['stage']}*{gpu_tag}\n\n"
-                    f"{truncate(cur['summary'], 400)}"
-                ),
-                "color": 0x2ECC71 if cur["tier"] == "tracked" else 0x3498DB,
-                "footer": {"text": f"Tier: {cur['tier']} • {cur['repo'] or 'Private code'}"},
-                "timestamp": now_iso,
-            })
-            continue
-
-        prev = old_efforts[eid]
-        notes = []
-
-        if cur["nuked"] and not prev.get("nuked"):
-            embeds.append({
-                "title": f"💀 Project Nuked: {cur['name']}",
-                "url": SITE_URL,
-                "description": truncate(cur["nuked_note"] or "Marked as nuked on PortWatch VI.", 500),
-                "color": 0xE74C3C,
-                "timestamp": now_iso,
-            })
-            continue
-
-        if prev.get("tier") != cur["tier"]:
-            notes.append(f"• **Tier:** `{prev.get('tier')}` → **`{cur['tier']}`**")
-
-        if bool(prev.get("repo")) != bool(cur["repo"]):
-            if cur["repo"]:
-                notes.append(f"• 🔓 **Code went PUBLIC:** [`{cur['repo']}`](https://github.com/{cur['repo']})")
-            else:
-                notes.append("• 🔒 **Code went PRIVATE / offline**")
-
-        score_changed = abs(cur["score"] - to_float(prev.get("score"), 0.0)) >= 0.1
-        stage_changed = cur["stage"] != prev.get("stage")
-        gta_deltas = format_gta_deltas(prev.get("gta") or {}, cur.get("gta") or {})
-
-        if stage_changed:
-            notes.append(f"• **Milestone:** `{prev.get('stage')}` → **`{cur['stage']}`**")
-        notes.extend(gta_deltas)
-
-        if score_changed or notes:
-            diff = round(cur["score"] - to_float(prev.get("score"), 0.0), 1)
-            arrow = f"+{diff}%" if diff > 0 else f"{diff}%"
-            score_line = (
-                f"`{make_bar(cur['score'])}` **{prev.get('score')}% → {cur['score']}%** (`{arrow}`)"
-                if score_changed
-                else f"`{make_bar(cur['score'])}` **{cur['score']}%**"
-            )
-            color = 0x2ECC71 if diff > 0 else (0xE67E22 if diff < 0 else 0x7A5CFF)
-            body = f"{score_line} — *{cur['stage']}*{gpu_tag}\n"
-            if notes:
-                body += "\n" + "\n".join(notes)
-            embeds.append({
-                "title": f"🚀 {cur['name']} Updated ({visibility})",
-                "url": cur["url"],
-                "description": truncate(body, 1500),
-                "color": color,
-                "footer": {"text": f"Tier: {cur['tier']} • {cur['repo'] or 'Private build'}"},
-                "timestamp": now_iso,
-            })
+            if NOTIFY_LAB_NEW_LEADER:
+                old_leader = get_lab_leader(old_lab)
+                new_leader = get_lab_leader(new_lab)
+                if new_leader and (not old_leader or new_leader[0] != old_leader[0]):
+                    name = new_lab[new_leader[0]]["name"]
+                    embeds.insert(0, {
+                        "title": "🏆 New #1 in PortWatch Lab Race!",
+                        "url": f"{SITE_URL}#race",
+                        "description": f"🧪 **{name} ({new_leader[1]}%)** now leads the main progress bar!",
+                        "color": 0xF1C40F,
+                        "timestamp": now_iso,
+                    })
 
     # 7. Editorial changelog notes (non-scout entries)
-    seen_hashes = set(old_state.get("editorial_hashes") or [])
-    fresh_editorial = [
-        c for c in (tracker.get("changes") or [])
-        if isinstance(c, dict) and is_editorial_change(c) and change_hash(c) not in seen_hashes
-    ]
-    if fresh_editorial:
-        icons = {"up": "📈", "down": "📉", "flag": "🚩", "removed": "🗑️", "claim": "💬", "new": "✨"}
-        lines = [
-            f"{icons.get(c.get('kind'), '•')} {truncate(c.get('text', ''), 220)}"
-            for c in fresh_editorial[-10:]
+    if NOTIFY_CHANGELOG:
+        seen_hashes = set(old_state.get("editorial_hashes") or [])
+        fresh_editorial = [
+            c for c in (tracker.get("changes") or [])
+            if isinstance(c, dict) and is_editorial_change(c) and change_hash(c) not in seen_hashes
         ]
-        embeds.append({
-            "title": "📋 What Changed on PortWatch VI",
-            "url": f"{SITE_URL}#changes",
-            "description": truncate("\n".join(lines), 3500),
-            "color": 0x7A5CFF,
-            "timestamp": now_iso,
-        })
+        if fresh_editorial:
+            icons = {"up": "📈", "down": "📉", "flag": "🚩", "removed": "🗑️", "claim": "💬", "new": "✨"}
+            lines = [
+                f"{icons.get(c.get('kind'), '•')} {truncate(c.get('text', ''), 220)}"
+                for c in fresh_editorial[-10:]
+            ]
+            embeds.append({
+                "title": "📋 What Changed on PortWatch VI",
+                "url": f"{SITE_URL}#changes",
+                "description": truncate("\n".join(lines), 3500),
+                "color": 0x7A5CFF,
+                "timestamp": now_iso,
+            })
+
+    needs_migration = (
+        old_state.get("schema_version") != 4
+        or old_state.get("mod_ids") is None
+        or old_state.get("nuked_keys") is None
+    )
 
     if embeds:
         send_discord(embeds)
         save_state(new_state)
     else:
-        if needs_lab_baseline or old_state.get("schema_version") != 3:
+        if needs_migration:
             save_state(new_state)
         print(
-            f"[OK] Checked PortWatch VI | Lab: {lab_str} | "
-            f"Tracker #1: {overall_str} (Public: {public_str}) | No new updates."
+            f"[OK] Checked PortWatch VI (tracker {tracker.get('updated')}) | "
+            f"Mods: {len(new_state['mod_ids'])} | Lab alerts: OFF | No new updates."
         )
 
 
