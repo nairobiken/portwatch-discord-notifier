@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "updated": "2026-12-09T13:56:28.815Z",
-  "community_updated": "2026-12-09T12:22:39.728Z",
+  "community_updated": "2026-12-09T16:14:27.888Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1421,7 +1421,7 @@
         "score": 27.0
       },
       "rt_off": {
-        "score": 21.0
+        "score": 15.0
       },
       "testers": 68,
       "reports": 30,
@@ -1451,17 +1451,17 @@
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
       "status": "testing",
-      "score": 79.6,
+      "score": 79.9,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 77.5,
-        "fps": 18.4
+        "score": 77.3,
+        "fps": 18.3
       },
       "rt_off": {
-        "score": 79.6,
-        "fps": 20.9
+        "score": 79.9,
+        "fps": 21.2
       },
       "testers": 205,
       "reports": 118,
@@ -1471,7 +1471,7 @@
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 27.0,
+      "score": 21.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1479,7 +1479,7 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 21.0
       },
       "testers": 67,
       "reports": 39,
@@ -1507,17 +1507,17 @@
       "name": "Whiplash-NVIDIA",
       "repo": "",
       "status": "testing",
-      "score": 64.7,
+      "score": 64.9,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.7,
-        "fps": 13.8
+        "score": 64.9,
+        "fps": 13.9
       },
       "rt_off": {
-        "score": 58.6,
-        "fps": 14.4
+        "score": 58.8,
+        "fps": 14.5
       },
       "testers": 151,
       "reports": 88,
@@ -1553,7 +1553,7 @@
         "score": 40.0
       },
       "rt_off": {
-        "score": 21.0
+        "score": 15.0
       },
       "testers": 83,
       "reports": 40,
@@ -1716,17 +1716,17 @@
       "repo": "spwebfamily-crypto/IVlime-1.0",
       "status": "testing",
       "score": 3.0,
-      "best_mode": "RT on",
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 3.0
+        "score": 0.0
       },
       "rt_off": {
         "score": 3.0
       },
       "testers": 11,
-      "reports": 6,
+      "reports": 10,
       "url": "https://github.com/spwebfamily-crypto/IVlime-1.0"
     },
     "victory-lite": {
@@ -1744,7 +1744,7 @@
         "score": 58.1,
         "fps": 9.1
       },
-      "testers": 42,
+      "testers": 43,
       "reports": 40,
       "url": "https://github.com/vix0e0e/VIctory-LITE"
     },
@@ -1780,8 +1780,8 @@
         "fps": 25.6
       },
       "rt_off": {
-        "score": 85.2,
-        "fps": 24.6
+        "score": 84.7,
+        "fps": 24.1
       },
       "testers": 64,
       "reports": 33,
@@ -1791,7 +1791,7 @@
       "name": "longroad",
       "repo": "Lesloo/longroad",
       "status": "testing",
-      "score": 75.4,
+      "score": 75.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1800,8 +1800,8 @@
         "fps": 14.6
       },
       "rt_off": {
-        "score": 75.4,
-        "fps": 18.3
+        "score": 75.8,
+        "fps": 18.5
       },
       "testers": 54,
       "reports": 39,
@@ -1811,18 +1811,18 @@
       "name": "blackbebec",
       "repo": "fxceless/blackbebec",
       "status": "testing",
-      "score": 3.0,
-      "best_mode": "RT off",
+      "score": 0.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 0.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 0.0
       },
       "testers": 8,
-      "reports": 7,
+      "reports": 4,
       "url": "https://github.com/fxceless/blackbebec"
     },
     "linkoarts-build": {
@@ -1847,20 +1847,20 @@
       "name": "ReVictory-RDNA3",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "status": "testing",
-      "score": 78.4,
-      "best_mode": "RT off",
+      "score": 78.6,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 76.3,
-        "fps": 19.2
+        "score": 78.6,
+        "fps": 19.4
       },
       "rt_off": {
-        "score": 78.4,
-        "fps": 20.6
+        "score": 78.3,
+        "fps": 20.5
       },
       "testers": 136,
-      "reports": 111,
+      "reports": 40,
       "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
     },
     "victory-hydra": {
@@ -2057,7 +2057,7 @@
         "score": 69.6,
         "fps": 27.4
       },
-      "testers": 27,
+      "testers": 28,
       "reports": 21,
       "url": "https://github.com/bymsec/victory-rx580"
     },
@@ -2209,19 +2209,19 @@
       "name": "JustCity",
       "repo": "JustNowaa/JustCity",
       "status": "testing",
-      "score": 80.9,
+      "score": 81.1,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 65.1,
+        "score": 65.5,
         "fps": 13.9
       },
       "rt_off": {
-        "score": 80.9,
-        "fps": 23.3
+        "score": 81.1,
+        "fps": 23.5
       },
-      "testers": 26,
+      "testers": 27,
       "reports": 18,
       "url": "https://github.com/JustNowaa/JustCity"
     },
@@ -2229,20 +2229,20 @@
       "name": "LarpCity",
       "repo": "larpcity/larp",
       "status": "testing",
-      "score": 89.6,
+      "score": 89.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 86.9,
-        "fps": 23.8
+        "score": 87.0,
+        "fps": 23.9
       },
       "rt_off": {
-        "score": 89.6,
-        "fps": 28.2
+        "score": 89.8,
+        "fps": 28.4
       },
-      "testers": 1172,
-      "reports": 552,
+      "testers": 1188,
+      "reports": 562,
       "url": "https://github.com/larpcity/larp"
     },
     "victory-sandbar": {
@@ -2277,7 +2277,7 @@
         "score": 88.5,
         "fps": 28.2
       },
-      "testers": 597,
+      "testers": 601,
       "reports": 284,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
@@ -2285,20 +2285,20 @@
       "name": "Gimmzy",
       "repo": "",
       "status": "testing",
-      "score": 85.0,
+      "score": 85.2,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 85.0,
-        "fps": 23.0
+        "score": 85.2,
+        "fps": 23.2
       },
       "rt_off": {
-        "score": 81.8,
-        "fps": 22.9
+        "score": 81.9,
+        "fps": 23.0
       },
-      "testers": 72,
-      "reports": 49,
+      "testers": 73,
+      "reports": 50,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "larp": {
@@ -2323,18 +2323,18 @@
       "name": "Flint-VI",
       "repo": "VexFlint/Flint-VI",
       "status": "testing",
-      "score": 0.0,
+      "score": 3.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 0.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 0.0
       },
-      "testers": 4,
-      "reports": 1,
+      "testers": 5,
+      "reports": 2,
       "url": "https://github.com/VexFlint/Flint-VI"
     },
     "gta-vi-port-lator": {
@@ -2359,20 +2359,20 @@
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 87.2,
+      "score": 87.1,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.2,
-        "fps": 23.7
+        "score": 87.1,
+        "fps": 23.6
       },
       "rt_off": {
         "score": 85.0,
-        "fps": 21.6
+        "fps": 20.7
       },
-      "testers": 61,
-      "reports": 47,
+      "testers": 65,
+      "reports": 49,
       "url": "https://github.com/Androtim/MiniXS"
     },
     "delusionfix": {
@@ -2405,8 +2405,8 @@
       "rt_off": {
         "score": 0.0
       },
-      "testers": 10,
-      "reports": 8,
+      "testers": 13,
+      "reports": 11,
       "url": "https://github.com/DekompileDisDih/larp-xmem"
     },
     "kestrel-next": {
