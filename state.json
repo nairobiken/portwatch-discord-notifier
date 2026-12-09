@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-09T13:56:28.815Z",
-  "community_updated": "2026-12-09T16:14:27.888Z",
+  "updated": "2026-12-09T16:55:14.304Z",
+  "community_updated": "2026-12-09T17:51:55.469Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1421,7 +1421,7 @@
         "score": 27.0
       },
       "rt_off": {
-        "score": 15.0
+        "score": 9.0
       },
       "testers": 68,
       "reports": 30,
@@ -1461,7 +1461,7 @@
       },
       "rt_off": {
         "score": 79.9,
-        "fps": 21.2
+        "fps": 21.3
       },
       "testers": 205,
       "reports": 118,
@@ -1471,7 +1471,7 @@
       "name": "NVIctory",
       "repo": "n-romanovich/NVIctory",
       "status": "testing",
-      "score": 21.0,
+      "score": 15.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1479,7 +1479,7 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 21.0
+        "score": 15.0
       },
       "testers": 67,
       "reports": 39,
@@ -1588,8 +1588,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.6,
-        "fps": 14.5
+        "score": 66.6,
+        "fps": 14.4
       },
       "rt_off": {
         "score": 67.8,
@@ -1603,18 +1603,18 @@
       "name": "LINUX-NVIDIA-VI",
       "repo": "kc01-8/LINUX-NVIDIA-VI",
       "status": "testing",
-      "score": 3.0,
-      "best_mode": "RT off",
+      "score": 0.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 0.0
       },
       "rt_off": {
-        "score": 3.0
+        "score": 0.0
       },
       "testers": 12,
-      "reports": 9,
+      "reports": 4,
       "url": "https://github.com/kc01-8/LINUX-NVIDIA-VI"
     },
     "sixmoon": {
@@ -1752,7 +1752,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 60.2,
+      "score": 60.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1760,8 +1760,8 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 60.2,
-        "fps": 10.8
+        "score": 60.4,
+        "fps": 10.9
       },
       "testers": 51,
       "reports": 43,
@@ -1847,13 +1847,13 @@
       "name": "ReVictory-RDNA3",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "status": "testing",
-      "score": 78.6,
+      "score": 78.9,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 78.6,
-        "fps": 19.4
+        "score": 78.9,
+        "fps": 19.5
       },
       "rt_off": {
         "score": 78.3,
@@ -2046,7 +2046,7 @@
       "name": "victory-rx580",
       "repo": "bymsec/victory-rx580",
       "status": "testing",
-      "score": 69.6,
+      "score": 69.5,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2054,8 +2054,8 @@
         "score": 24.0
       },
       "rt_off": {
-        "score": 69.6,
-        "fps": 27.4
+        "score": 69.5,
+        "fps": 27.3
       },
       "testers": 28,
       "reports": 21,
@@ -2109,7 +2109,7 @@
         "score": 30.0
       },
       "rt_off": {
-        "score": 30.0
+        "score": 27.0
       },
       "testers": 8,
       "reports": 6,
@@ -2214,7 +2214,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 65.5,
+        "score": 65.1,
         "fps": 13.9
       },
       "rt_off": {
@@ -2241,8 +2241,8 @@
         "score": 89.8,
         "fps": 28.4
       },
-      "testers": 1188,
-      "reports": 562,
+      "testers": 1204,
+      "reports": 570,
       "url": "https://github.com/larpcity/larp"
     },
     "victory-sandbar": {
@@ -2277,8 +2277,8 @@
         "score": 88.5,
         "fps": 28.2
       },
-      "testers": 601,
-      "reports": 284,
+      "testers": 604,
+      "reports": 286,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2294,8 +2294,8 @@
         "fps": 23.2
       },
       "rt_off": {
-        "score": 81.9,
-        "fps": 23.0
+        "score": 82.0,
+        "fps": 23.1
       },
       "testers": 73,
       "reports": 50,
@@ -2359,20 +2359,20 @@
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 87.1,
+      "score": 87.2,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.1,
-        "fps": 23.6
+        "score": 87.2,
+        "fps": 23.7
       },
       "rt_off": {
         "score": 85.0,
         "fps": 20.7
       },
-      "testers": 65,
-      "reports": 49,
+      "testers": 67,
+      "reports": 51,
       "url": "https://github.com/Androtim/MiniXS"
     },
     "delusionfix": {
