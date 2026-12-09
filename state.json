@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-09T04:45:38.376Z",
-  "community_updated": "2026-12-09T06:44:24.915Z",
+  "updated": "2026-12-09T08:04:56.537Z",
+  "community_updated": "2026-12-09T08:53:54.420Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1553,7 +1553,7 @@
         "score": 40.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 21.0
       },
       "testers": 83,
       "reports": 40,
@@ -1568,8 +1568,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 74.9,
-        "fps": 17.7
+        "score": 75.3,
+        "fps": 17.9
       },
       "rt_off": {
         "score": 76.2,
@@ -1584,19 +1584,19 @@
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
       "score": 67.6,
-      "best_mode": "RT off",
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.4,
-        "fps": 14.4
+        "score": 67.6,
+        "fps": 14.5
       },
       "rt_off": {
         "score": 67.6,
         "fps": 15.9
       },
       "testers": 302,
-      "reports": 255,
+      "reports": 61,
       "url": "https://github.com/ProjectLeonida/mandy"
     },
     "victorynvidialinux": {
@@ -1626,7 +1626,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 9.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 63.9,
@@ -1640,7 +1640,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "testing",
-      "score": 65.6,
+      "score": 65.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1648,8 +1648,8 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 65.6,
-        "fps": 13.8
+        "score": 65.8,
+        "fps": 13.9
       },
       "testers": 41,
       "reports": 29,
@@ -1697,7 +1697,7 @@
       "name": "Valhalla-xmem",
       "repo": "Skrills68/Valhalla-xmem",
       "status": "testing",
-      "score": 6.0,
+      "score": 3.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1705,7 +1705,7 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 6.0
+        "score": 3.0
       },
       "testers": 25,
       "reports": 19,
@@ -1777,11 +1777,11 @@
       "stage": "",
       "rt_on": {
         "score": 88.0,
-        "fps": 25.8
+        "fps": 25.9
       },
       "rt_off": {
         "score": 82.5,
-        "fps": 23.3
+        "fps": 23.2
       },
       "testers": 62,
       "reports": 31,
@@ -1829,18 +1829,18 @@
       "name": "LinkoArts-build",
       "repo": "linkoovosh/LinkoArts-build",
       "status": "testing",
-      "score": 27.0,
-      "best_mode": "RT off",
+      "score": 3.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 3.0
       },
       "testers": 7,
-      "reports": 6,
+      "reports": 3,
       "url": "https://github.com/linkoovosh/LinkoArts-build"
     },
     "revictory-rdna3": {
@@ -2036,8 +2036,8 @@
       "rt_off": {
         "score": 3.0
       },
-      "testers": 5,
-      "reports": 5,
+      "testers": 6,
+      "reports": 6,
       "url": "https://github.com/xavisauque1/victory-sauque1"
     },
     "victory-rx580": {
@@ -2167,20 +2167,6 @@
       "name": "ctavi",
       "repo": "hacktymusprime/ctavi",
       "status": "testing",
-      "score": null,
-      "best_mode": "",
-      "fps": null,
-      "stage": "",
-      "rt_on": {},
-      "rt_off": {},
-      "testers": 0,
-      "reports": 0,
-      "url": "https://github.com/hacktymusprime/ctavi"
-    },
-    "k0rruptt": {
-      "name": "K0rruptt",
-      "repo": "Korruptt-cd/K0rruptt",
-      "status": "testing",
       "score": 0.0,
       "best_mode": "RT off",
       "fps": null,
@@ -2189,8 +2175,26 @@
       "rt_off": {
         "score": 0.0
       },
+      "testers": 2,
+      "reports": 2,
+      "url": "https://github.com/hacktymusprime/ctavi"
+    },
+    "k0rruptt": {
+      "name": "K0rruptt",
+      "repo": "Korruptt-cd/K0rruptt",
+      "status": "testing",
+      "score": 0.0,
+      "best_mode": "RT on",
+      "fps": null,
+      "stage": "",
+      "rt_on": {
+        "score": 0.0
+      },
+      "rt_off": {
+        "score": 0.0
+      },
       "testers": 3,
-      "reports": 3,
+      "reports": 1,
       "url": "https://github.com/Korruptt-cd/K0rruptt"
     },
     "justcity": {
@@ -2202,8 +2206,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 65.1,
-        "fps": 13.9
+        "score": 65.3,
+        "fps": 14.0
       },
       "rt_off": {
         "score": 80.9,
@@ -2222,15 +2226,15 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 86.7,
-        "fps": 23.6
+        "score": 86.8,
+        "fps": 23.7
       },
       "rt_off": {
         "score": 89.2,
-        "fps": 27.9
+        "fps": 28.2
       },
-      "testers": 1144,
-      "reports": 533,
+      "testers": 1154,
+      "reports": 541,
       "url": "https://github.com/larpcity/larp"
     },
     "victory-sandbar": {
@@ -2253,7 +2257,7 @@
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 88.7,
+      "score": 88.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2262,11 +2266,11 @@
         "fps": 24.7
       },
       "rt_off": {
-        "score": 88.7,
-        "fps": 28.4
+        "score": 88.6,
+        "fps": 28.3
       },
-      "testers": 585,
-      "reports": 281,
+      "testers": 589,
+      "reports": 282,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2282,8 +2286,8 @@
         "fps": 22.9
       },
       "rt_off": {
-        "score": 81.6,
-        "fps": 22.7
+        "score": 81.7,
+        "fps": 22.8
       },
       "testers": 70,
       "reports": 48,
@@ -2321,7 +2325,7 @@
       "rt_off": {
         "score": 0.0
       },
-      "testers": 3,
+      "testers": 4,
       "reports": 1,
       "url": "https://github.com/VexFlint/Flint-VI"
     },
@@ -2347,20 +2351,20 @@
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 86.8,
+      "score": 86.9,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 86.8,
-        "fps": 23.3
+        "score": 86.9,
+        "fps": 23.4
       },
       "rt_off": {
-        "score": 84.5,
-        "fps": 21.1
+        "score": 84.8,
+        "fps": 21.4
       },
-      "testers": 57,
-      "reports": 44,
+      "testers": 59,
+      "reports": 45,
       "url": "https://github.com/Androtim/MiniXS"
     },
     "delusionfix": {
