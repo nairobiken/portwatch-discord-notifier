@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-09T16:55:14.304Z",
-  "community_updated": "2026-12-09T18:48:28.336Z",
+  "updated": "2026-12-09T19:20:41.059Z",
+  "community_updated": "2026-12-09T19:58:47.539Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1423,8 +1423,8 @@
       "rt_off": {
         "score": 3.0
       },
-      "testers": 68,
-      "reports": 30,
+      "testers": 69,
+      "reports": 31,
       "url": "https://github.com/Slaktarn700/SlaktarnVI"
     },
     "eikkapine-s-amd-victory-build": {
@@ -1456,14 +1456,14 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 77.3,
-        "fps": 18.3
+        "score": 77.9,
+        "fps": 18.6
       },
       "rt_off": {
         "score": 79.9,
         "fps": 21.3
       },
-      "testers": 205,
+      "testers": 206,
       "reports": 118,
       "url": "https://github.com/lobomfz/VIctory-xmem"
     },
@@ -1553,7 +1553,7 @@
         "score": 40.0
       },
       "rt_off": {
-        "score": 15.0
+        "score": 9.0
       },
       "testers": 83,
       "reports": 40,
@@ -1568,8 +1568,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 75.7,
-        "fps": 18.1
+        "score": 75.9,
+        "fps": 18.2
       },
       "rt_off": {
         "score": 76.0,
@@ -1751,7 +1751,7 @@
       "name": "HITMAN-V7",
       "repo": "composerdemon-design/HITMAN-V7",
       "status": "testing",
-      "score": 60.2,
+      "score": 60.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1759,8 +1759,8 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 60.2,
-        "fps": 10.8
+        "score": 60.4,
+        "fps": 10.9
       },
       "testers": 51,
       "reports": 43,
@@ -1770,20 +1770,20 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 87.6,
+      "score": 87.7,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.6,
-        "fps": 25.4
+        "score": 87.7,
+        "fps": 25.5
       },
       "rt_off": {
-        "score": 84.7,
-        "fps": 24.1
+        "score": 85.2,
+        "fps": 24.6
       },
-      "testers": 66,
-      "reports": 35,
+      "testers": 67,
+      "reports": 36,
       "url": "https://github.com/ByBogdy/victory-bogdy"
     },
     "longroad": {
@@ -1846,13 +1846,13 @@
       "name": "ReVictory-RDNA3",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "status": "testing",
-      "score": 78.9,
+      "score": 79.1,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 78.9,
-        "fps": 19.5
+        "score": 79.1,
+        "fps": 19.6
       },
       "rt_off": {
         "score": 78.3,
@@ -1930,11 +1930,11 @@
         "fps": 18.8
       },
       "rt_off": {
-        "score": 75.0,
-        "fps": 19.7
+        "score": 75.2,
+        "fps": 19.8
       },
-      "testers": 806,
-      "reports": 165,
+      "testers": 807,
+      "reports": 166,
       "url": "https://portwatch-vi.xyz/lab/"
     },
     "victory-intel": {
@@ -2045,7 +2045,7 @@
       "name": "victory-rx580",
       "repo": "bymsec/victory-rx580",
       "status": "testing",
-      "score": 69.5,
+      "score": 69.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2053,8 +2053,8 @@
         "score": 24.0
       },
       "rt_off": {
-        "score": 69.5,
-        "fps": 27.3
+        "score": 69.6,
+        "fps": 27.4
       },
       "testers": 28,
       "reports": 21,
@@ -2100,12 +2100,12 @@
       "name": "fatality",
       "repo": "MiguelSilva34/fatality",
       "status": "testing",
-      "score": 30.0,
+      "score": 27.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 30.0
+        "score": 27.0
       },
       "rt_off": {
         "score": 27.0
@@ -2213,8 +2213,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 65.5,
-        "fps": 13.9
+        "score": 64.9,
+        "fps": 13.8
       },
       "rt_off": {
         "score": 81.1,
@@ -2228,7 +2228,7 @@
       "name": "LarpCity",
       "repo": "larpcity/larp",
       "status": "testing",
-      "score": 89.7,
+      "score": 89.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2237,11 +2237,11 @@
         "fps": 23.9
       },
       "rt_off": {
-        "score": 89.7,
-        "fps": 28.3
+        "score": 89.8,
+        "fps": 28.4
       },
-      "testers": 1207,
-      "reports": 572,
+      "testers": 1216,
+      "reports": 577,
       "url": "https://github.com/larpcity/larp"
     },
     "victory-sandbar": {
@@ -2264,20 +2264,20 @@
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 88.5,
+      "score": 88.4,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.0,
-        "fps": 24.5
+        "score": 87.1,
+        "fps": 24.6
       },
       "rt_off": {
-        "score": 88.5,
-        "fps": 28.2
+        "score": 88.4,
+        "fps": 28.1
       },
-      "testers": 605,
-      "reports": 286,
+      "testers": 609,
+      "reports": 289,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2367,11 +2367,11 @@
         "fps": 23.7
       },
       "rt_off": {
-        "score": 85.0,
-        "fps": 20.7
+        "score": 84.9,
+        "fps": 20.6
       },
-      "testers": 67,
-      "reports": 51,
+      "testers": 70,
+      "reports": 53,
       "url": "https://github.com/Androtim/MiniXS"
     },
     "delusionfix": {
@@ -2394,18 +2394,19 @@
       "name": "larp-xmem",
       "repo": "DekompileDisDih/larp-xmem",
       "status": "testing",
-      "score": 41.3,
+      "score": 90.8,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 41.3
+        "score": 90.8,
+        "fps": 26.6
       },
       "rt_off": {
         "score": 0.0
       },
-      "testers": 14,
-      "reports": 12,
+      "testers": 15,
+      "reports": 13,
       "url": "https://github.com/DekompileDisDih/larp-xmem"
     },
     "kestrel-next": {
