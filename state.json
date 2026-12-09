@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-09T01:35:48.750Z",
-  "community_updated": "2026-12-09T03:14:24.758Z",
+  "updated": "2026-12-09T04:45:38.376Z",
+  "community_updated": "2026-12-09T04:56:24.649Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1476,7 +1476,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 15.0
+        "score": 3.0
       },
       "rt_off": {
         "score": 27.0
@@ -1516,8 +1516,8 @@
         "fps": 13.8
       },
       "rt_off": {
-        "score": 58.8,
-        "fps": 14.5
+        "score": 58.6,
+        "fps": 14.4
       },
       "testers": 151,
       "reports": 88,
@@ -1568,8 +1568,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 74.1,
-        "fps": 17.3
+        "score": 74.5,
+        "fps": 17.5
       },
       "rt_off": {
         "score": 76.0,
@@ -1583,17 +1583,17 @@
       "name": "mandy",
       "repo": "ProjectLeonida/mandy",
       "status": "testing",
-      "score": 67.8,
+      "score": 67.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.6,
+        "score": 67.4,
         "fps": 14.4
       },
       "rt_off": {
-        "score": 67.8,
-        "fps": 16.0
+        "score": 67.6,
+        "fps": 15.9
       },
       "testers": 302,
       "reports": 255,
@@ -1626,7 +1626,7 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 21.0
+        "score": 15.0
       },
       "rt_off": {
         "score": 63.9,
@@ -1780,8 +1780,8 @@
         "fps": 25.8
       },
       "rt_off": {
-        "score": 82.6,
-        "fps": 23.4
+        "score": 82.5,
+        "fps": 23.2
       },
       "testers": 62,
       "reports": 31,
@@ -1796,8 +1796,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.8,
-        "fps": 14.5
+        "score": 67.0,
+        "fps": 14.6
       },
       "rt_off": {
         "score": 74.7,
@@ -1931,8 +1931,8 @@
         "fps": 18.8
       },
       "rt_off": {
-        "score": 75.1,
-        "fps": 19.6
+        "score": 75.2,
+        "fps": 19.7
       },
       "testers": 805,
       "reports": 165,
@@ -1997,17 +1997,17 @@
       "repo": "Kiloutre/kilo-nvidia",
       "status": "testing",
       "score": 30.0,
-      "best_mode": "RT on",
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 30.0
+        "score": 27.0
       },
       "rt_off": {
         "score": 30.0
       },
       "testers": 15,
-      "reports": 5,
+      "reports": 14,
       "url": "https://github.com/Kiloutre/kilo-nvidia"
     },
     "hoopee-basado-en-victory": {
@@ -2044,7 +2044,7 @@
       "name": "victory-rx580",
       "repo": "bymsec/victory-rx580",
       "status": "testing",
-      "score": 69.6,
+      "score": 69.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2052,8 +2052,8 @@
         "score": 0.0
       },
       "rt_off": {
-        "score": 69.6,
-        "fps": 27.4
+        "score": 69.7,
+        "fps": 27.5
       },
       "testers": 25,
       "reports": 20,
@@ -2081,7 +2081,7 @@
       "name": "DarlingLucia",
       "repo": "Praisser/DarlingLucia",
       "status": "testing",
-      "score": 30.0,
+      "score": 27.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2089,7 +2089,7 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 30.0
+        "score": 27.0
       },
       "testers": 9,
       "reports": 7,
@@ -2149,6 +2149,34 @@
       "reports": 3,
       "url": "https://github.com/patife99/Orla"
     },
+    "vivid-8gb": {
+      "name": "VIvid-8GB",
+      "repo": "Awakelol/VIvid-8GB",
+      "status": "testing",
+      "score": null,
+      "best_mode": "",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {},
+      "testers": 0,
+      "reports": 0,
+      "url": "https://github.com/Awakelol/VIvid-8GB"
+    },
+    "ctavi": {
+      "name": "ctavi",
+      "repo": "hacktymusprime/ctavi",
+      "status": "testing",
+      "score": null,
+      "best_mode": "",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {},
+      "testers": 0,
+      "reports": 0,
+      "url": "https://github.com/hacktymusprime/ctavi"
+    },
     "k0rruptt": {
       "name": "K0rruptt",
       "repo": "Korruptt-cd/K0rruptt",
@@ -2174,8 +2202,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.9,
-        "fps": 13.8
+        "score": 65.1,
+        "fps": 13.9
       },
       "rt_off": {
         "score": 80.7,
@@ -2189,7 +2217,7 @@
       "name": "LarpCity",
       "repo": "larpcity/larp",
       "status": "testing",
-      "score": 89.0,
+      "score": 89.2,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2198,11 +2226,11 @@
         "fps": 23.7
       },
       "rt_off": {
-        "score": 89.0,
-        "fps": 27.7
+        "score": 89.2,
+        "fps": 27.9
       },
-      "testers": 1112,
-      "reports": 514,
+      "testers": 1121,
+      "reports": 518,
       "url": "https://github.com/larpcity/larp"
     },
     "victory-sandbar": {
@@ -2225,7 +2253,7 @@
       "name": "larp-amd",
       "repo": "iceboerg00/larp-amd",
       "status": "testing",
-      "score": 88.6,
+      "score": 88.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2234,11 +2262,11 @@
         "fps": 24.7
       },
       "rt_off": {
-        "score": 88.6,
-        "fps": 28.3
+        "score": 88.7,
+        "fps": 28.4
       },
-      "testers": 579,
-      "reports": 279,
+      "testers": 582,
+      "reports": 281,
       "url": "https://github.com/iceboerg00/larp-amd"
     },
     "gimmzy": {
@@ -2254,8 +2282,8 @@
         "fps": 22.8
       },
       "rt_off": {
-        "score": 81.3,
-        "fps": 22.4
+        "score": 81.5,
+        "fps": 22.6
       },
       "testers": 70,
       "reports": 48,
@@ -2319,21 +2347,37 @@
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 86.2,
+      "score": 86.8,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 86.2,
-        "fps": 23.2
+        "score": 86.8,
+        "fps": 23.3
       },
       "rt_off": {
-        "score": 84.4,
-        "fps": 21.6
+        "score": 84.6,
+        "fps": 21.2
       },
-      "testers": 55,
-      "reports": 42,
+      "testers": 57,
+      "reports": 44,
       "url": "https://github.com/Androtim/MiniXS"
+    },
+    "delusionfix": {
+      "name": "DelusionFix",
+      "repo": "DelusionalWizard/DelusionFix",
+      "status": "testing",
+      "score": 0.0,
+      "best_mode": "RT off",
+      "fps": null,
+      "stage": "",
+      "rt_on": {},
+      "rt_off": {
+        "score": 0.0
+      },
+      "testers": 1,
+      "reports": 1,
+      "url": "https://github.com/DelusionalWizard/DelusionFix"
     },
     "larp-xmem": {
       "name": "larp-xmem",
@@ -2347,8 +2391,8 @@
         "score": 30.0
       },
       "rt_off": {},
-      "testers": 4,
-      "reports": 4,
+      "testers": 5,
+      "reports": 5,
       "url": "https://github.com/DekompileDisDih/larp-xmem"
     }
   },
