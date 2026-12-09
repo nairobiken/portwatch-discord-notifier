@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-09T19:20:41.059Z",
-  "community_updated": "2026-12-09T21:33:48.863Z",
+  "updated": "2026-12-09T22:25:44.379Z",
+  "community_updated": "2026-12-09T22:30:42.378Z",
   "efforts": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -1398,8 +1398,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 57.4,
-        "fps": 10.7
+        "score": 57.6,
+        "fps": 10.8
       },
       "rt_off": {
         "score": 61.9,
@@ -1431,7 +1431,7 @@
       "name": "foxhound",
       "repo": "readmet3xt-lab/foxhound",
       "status": "retired",
-      "score": 65.6,
+      "score": 65.8,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1440,8 +1440,8 @@
         "fps": 15.7
       },
       "rt_off": {
-        "score": 65.6,
-        "fps": 15.7
+        "score": 65.8,
+        "fps": 15.8
       },
       "testers": 725,
       "reports": 595,
@@ -1474,8 +1474,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 50.4,
-        "fps": 7.6
+        "score": 50.3,
+        "fps": 7.5
       },
       "rt_off": {
         "score": 69.6,
@@ -1651,8 +1651,8 @@
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
       "status": "retired",
-      "score": 76.0,
-      "best_mode": "RT off",
+      "score": 75.9,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
@@ -1660,11 +1660,11 @@
         "fps": 18.2
       },
       "rt_off": {
-        "score": 76.0,
-        "fps": 18.9
+        "score": 75.8,
+        "fps": 18.8
       },
       "testers": 275,
-      "reports": 220,
+      "reports": 83,
       "url": "https://github.com/ReTerryDavis/ReVIctory"
     },
     "mandy": {
@@ -1676,8 +1676,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 66.6,
-        "fps": 14.4
+        "score": 66.8,
+        "fps": 14.5
       },
       "rt_off": {
         "score": 67.8,
@@ -1728,7 +1728,7 @@
       "name": "kuma",
       "repo": "klong4/kuma",
       "status": "retired",
-      "score": 27.0,
+      "score": 21.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -1736,7 +1736,7 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 21.0
       },
       "testers": 42,
       "reports": 30,
@@ -1769,8 +1769,8 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 57.5,
-        "fps": 9.7
+        "score": 57.7,
+        "fps": 9.8
       },
       "rt_off": {
         "score": 66.7,
@@ -1876,37 +1876,36 @@
       "name": "victory-bogdy",
       "repo": "ByBogdy/victory-bogdy",
       "status": "testing",
-      "score": 87.6,
+      "score": 87.1,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.6,
-        "fps": 25.4
+        "score": 87.1,
+        "fps": 25.6
       },
       "rt_off": {
-        "score": 85.4,
-        "fps": 24.9
+        "score": 85.3,
+        "fps": 24.8
       },
-      "testers": 67,
-      "reports": 36,
+      "testers": 68,
+      "reports": 37,
       "url": "https://github.com/ByBogdy/victory-bogdy"
     },
     "longroad": {
       "name": "longroad",
       "repo": "Lesloo/longroad",
       "status": "retired",
-      "score": 75.8,
+      "score": 76.0,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 67.0,
-        "fps": 14.6
+        "score": 27.0
       },
       "rt_off": {
-        "score": 75.8,
-        "fps": 18.5
+        "score": 76.0,
+        "fps": 18.6
       },
       "testers": 54,
       "reports": 39,
@@ -1961,8 +1960,8 @@
         "fps": 19.5
       },
       "rt_off": {
-        "score": 78.3,
-        "fps": 20.5
+        "score": 78.2,
+        "fps": 20.4
       },
       "testers": 136,
       "reports": 40,
@@ -2023,7 +2022,7 @@
       "name": "Arbor-mix",
       "repo": "0Arbor0/Arbor-mix",
       "status": "retired",
-      "score": 69.4,
+      "score": 69.6,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2031,8 +2030,8 @@
         "score": 3.0
       },
       "rt_off": {
-        "score": 69.4,
-        "fps": 16.2
+        "score": 69.6,
+        "fps": 16.3
       },
       "testers": 48,
       "reports": 39,
@@ -2144,8 +2143,8 @@
       "rt_off": {
         "score": 30.0
       },
-      "testers": 16,
-      "reports": 14,
+      "testers": 17,
+      "reports": 15,
       "url": "https://github.com/Kiloutre/kilo-nvidia"
     },
     "hoopee-basado-en-victory": {
@@ -2184,7 +2183,7 @@
       "name": "victory-rx580",
       "repo": "bymsec/victory-rx580",
       "status": "testing",
-      "score": 69.6,
+      "score": 69.7,
       "best_mode": "RT off",
       "fps": null,
       "stage": "",
@@ -2192,8 +2191,8 @@
         "score": 24.0
       },
       "rt_off": {
-        "score": 69.6,
-        "fps": 27.4
+        "score": 69.7,
+        "fps": 27.5
       },
       "testers": 28,
       "reports": 21,
@@ -2204,17 +2203,17 @@
       "repo": "VictoryX-dev/VictoryX",
       "status": "testing",
       "score": 3.0,
-      "best_mode": "RT on",
+      "best_mode": "RT off",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 3.0
+        "score": 0.0
       },
       "rt_off": {
         "score": 3.0
       },
       "testers": 7,
-      "reports": 4,
+      "reports": 5,
       "url": "https://github.com/VictoryX-dev/VictoryX"
     },
     "darlinglucia": {
@@ -2247,7 +2246,7 @@
         "score": 27.0
       },
       "rt_off": {
-        "score": 27.0
+        "score": 21.0
       },
       "testers": 8,
       "reports": 6,
@@ -2352,14 +2351,14 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 64.9,
-        "fps": 13.8
+        "score": 65.3,
+        "fps": 14.0
       },
       "rt_off": {
         "score": 80.7,
         "fps": 23.1
       },
-      "testers": 28,
+      "testers": 29,
       "reports": 19,
       "url": "https://github.com/JustNowaa/JustCity"
     },
@@ -2379,8 +2378,8 @@
         "score": 89.8,
         "fps": 28.4
       },
-      "testers": 1232,
-      "reports": 587,
+      "testers": 1238,
+      "reports": 591,
       "url": "https://github.com/larpcity/larp"
     },
     "victory-sandbar": {
@@ -2408,12 +2407,12 @@
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 86.7,
-        "fps": 24.5
+        "score": 86.6,
+        "fps": 24.4
       },
       "rt_off": {
         "score": 88.7,
-        "fps": 28.1
+        "fps": 28.2
       },
       "testers": 613,
       "reports": 290,
@@ -2432,8 +2431,8 @@
         "fps": 23.2
       },
       "rt_off": {
-        "score": 82.0,
-        "fps": 23.1
+        "score": 82.1,
+        "fps": 23.2
       },
       "testers": 73,
       "reports": 50,
@@ -2453,8 +2452,8 @@
       "rt_off": {
         "score": 3.0
       },
-      "testers": 9,
-      "reports": 3,
+      "testers": 10,
+      "reports": 4,
       "url": "https://github.com/a76374915-coder/smoothlarp"
     },
     "flint-vi": {
@@ -2497,20 +2496,20 @@
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
       "status": "testing",
-      "score": 87.1,
+      "score": 87.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 87.1,
-        "fps": 23.6
+        "score": 87.0,
+        "fps": 23.5
       },
       "rt_off": {
-        "score": 84.4,
-        "fps": 20.7
+        "score": 84.3,
+        "fps": 20.9
       },
-      "testers": 73,
-      "reports": 55,
+      "testers": 75,
+      "reports": 56,
       "url": "https://github.com/Androtim/MiniXS"
     },
     "delusionfix": {
@@ -2533,19 +2532,19 @@
       "name": "larp-xmem",
       "repo": "DekompileDisDih/larp-xmem",
       "status": "testing",
-      "score": 91.6,
+      "score": 88.0,
       "best_mode": "RT on",
       "fps": null,
       "stage": "",
       "rt_on": {
-        "score": 91.6,
+        "score": 88.0,
         "fps": 27.5
       },
       "rt_off": {
         "score": 0.0
       },
-      "testers": 17,
-      "reports": 14,
+      "testers": 18,
+      "reports": 15,
       "url": "https://github.com/DekompileDisDih/larp-xmem"
     },
     "kestrel-next": {
@@ -2570,14 +2569,16 @@
       "name": "vodka",
       "repo": "skuza-oss/vodka",
       "status": "testing",
-      "score": null,
-      "best_mode": "",
+      "score": 3.0,
+      "best_mode": "RT on",
       "fps": null,
       "stage": "",
-      "rt_on": {},
+      "rt_on": {
+        "score": 3.0
+      },
       "rt_off": {},
-      "testers": 0,
-      "reports": 0,
+      "testers": 2,
+      "reports": 2,
       "url": "https://github.com/skuza-oss/vodka"
     }
   },
