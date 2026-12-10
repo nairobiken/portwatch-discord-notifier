@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-10T01:57:22.963Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T02:23:16.896Z",
+  "mods_updated": "2026-12-10T04:03:17.035Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "viceasl",
+    "4-players-co-op",
     "vicenet",
     "fp-drivecam",
     "vicki-mod",
