@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-10T10:55:41.164Z",
+  "updated": "2026-12-10T14:03:23.511Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T12:14:21.585Z",
+  "mods_updated": "2026-12-10T14:19:55.900Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,10 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vi-larp-ued-vvc-unlocker",
+    "vicenativeels",
+    "worldsmith-trainer-vi",
+    "drivelab",
     "flyingcarsgtavi",
     "worldsmith-prone-firing",
     "larpfpv",
