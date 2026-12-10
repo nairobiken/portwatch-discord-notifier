@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-10T14:03:23.511Z",
+  "updated": "2026-12-10T19:43:56.908Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T14:19:55.900Z",
+  "mods_updated": "2026-12-10T21:42:48.481Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,20 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "larp-launcher",
+    "makita-launcher",
+    "launchervi",
+    "xuma-launcher",
+    "grass",
+    "nightsecond",
+    "scarlett-launcher",
+    "vicky-love",
+    "palmline",
+    "sixm",
+    "simple-camera",
+    "leonida-vr",
+    "larxing",
+    "gta-vi-spotify-radio",
     "vi-larp-ued-vvc-unlocker",
     "vicenativeels",
     "worldsmith-trainer-vi",
