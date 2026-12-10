@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-10T19:43:56.908Z",
+  "updated": "2026-12-10T22:28:42.198Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T21:42:48.481Z",
+  "mods_updated": "2026-12-10T23:43:08.251Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "imz-map-editor",
+    "ringtone6",
+    "launcher-do-rafa",
     "larp-launcher",
     "makita-launcher",
     "launchervi",
