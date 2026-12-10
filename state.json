@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-10T10:55:41.164Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T12:00:54.627Z",
+  "mods_updated": "2026-12-10T12:14:21.585Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,10 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "flyingcarsgtavi",
+    "worldsmith-prone-firing",
+    "larpfpv",
+    "vise-skate",
     "gta-vi-achievements",
     "zoelife",
     "xmp",
