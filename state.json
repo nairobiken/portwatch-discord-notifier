@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-09T22:25:44.379Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T00:02:18.843Z",
+  "mods_updated": "2026-12-10T00:28:45.335Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "victory-mods",
     "quicksilvervi",
     "open-all-interiors",
     "ai-npcs",
@@ -1296,11 +1297,11 @@
   ],
   "editorial_hashes": [],
   "pinned": {
-    "show": false,
-    "text": "",
+    "show": true,
+    "text": "If you're a mod developer claim your mod in the mods section or submit a new one!\n\nIt's free visibility!",
     "gif": "",
-    "updated": "",
-    "name": "",
-    "avatar": ""
+    "updated": "2026-12-10T00:26:28Z",
+    "name": "4lwayz",
+    "avatar": "assets/img/4lwayz-2.jpg"
   }
 }
