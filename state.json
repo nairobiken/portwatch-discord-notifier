@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-09T22:25:44.379Z",
   "community_updated": null,
-  "mods_updated": "2026-12-09T23:30:48.898Z",
+  "mods_updated": "2026-12-10T00:02:18.843Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,12 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "quicksilvervi",
+    "open-all-interiors",
+    "ai-npcs",
+    "gottwoapples",
+    "gta-vi-controller-icons-mod",
+    "yt-playlist-radio",
     "vimenu",
     "lightbar",
     "benflex1-vi-launcher",
