@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-10T01:57:22.963Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T02:13:57.671Z",
+  "mods_updated": "2026-12-10T02:14:35.927Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vicki-mod",
     "spotify-radio-kerosene",
     "vimp",
     "projectmandy",
