@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-10T01:57:22.963Z",
+  "updated": "2026-12-10T10:55:41.164Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T04:03:17.035Z",
+  "mods_updated": "2026-12-10T12:00:54.627Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,16 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "gta-vi-achievements",
+    "zoelife",
+    "xmp",
+    "leonidanet",
+    "larp-turkce",
+    "las-vegas-launcher",
+    "gamesub-overlay",
+    "vi-mp",
+    "kia-launcher",
+    "ember-launcher",
     "viceasl",
     "4-players-co-op",
     "vicenet",
