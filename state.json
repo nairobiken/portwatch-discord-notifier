@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-10T22:28:42.198Z",
   "community_updated": null,
-  "mods_updated": "2026-12-10T23:55:06.553Z",
+  "mods_updated": "2026-12-11T00:39:24.088Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "launchervi-launchervi",
+    "own-radio",
     "imz-map-editor",
     "ringtone6",
     "launcher-do-rafa",
