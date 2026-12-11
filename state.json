@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-11T16:45:17.267Z",
   "community_updated": null,
-  "mods_updated": "2026-12-11T17:55:24.583Z",
+  "mods_updated": "2026-12-11T19:16:00.551Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1264,6 +1264,21 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "leonida-patrol",
+    "gta-6-custom-radio-station",
+    "furrvi-launcher",
+    "dispatch-life",
+    "vicehustling",
+    "scorpion-youtube-phone",
+    "vi-stance",
+    "after-hours-save-editor",
+    "leonidacord",
+    "leonida-undead",
+    "persistant-bodyguard",
+    "audacity-6-launcher",
+    "larp-launcher-project",
+    "larp-ffb-mod",
+    "vi-mp-vi-mp",
     "xbox-save-sync",
     "revivedmp",
     "launchervi-launchervi",
