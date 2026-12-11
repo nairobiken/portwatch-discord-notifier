@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-11T20:24:22.602Z",
+  "updated": "2026-12-11T21:17:12.380Z",
   "community_updated": null,
-  "mods_updated": "2026-12-11T20:24:08.666Z",
+  "mods_updated": "2026-12-11T21:07:00.679Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1289,7 +1289,6 @@
     "ringtone6",
     "launcher-do-rafa",
     "larp-launcher",
-    "makita-launcher",
     "launchervi",
     "xuma-launcher",
     "grass",
@@ -1360,18 +1359,18 @@
     "vise"
   ],
   "editorial_hashes": [
-    "8a99f3bc18f3fd91",
-    "77e50f7e9ba2a287",
-    "c9b2af75eecaeecb",
-    "5f169ad683ef60b1",
-    "3676e8057430b39b",
-    "4edfddf07e585730",
-    "a15a80c297949491",
-    "dfd9ec59f9af2929",
-    "21c593214710e894",
-    "dfd9ec59f9af2929",
-    "ef6614672fd54577",
-    "be5ec5da4b6bfa91"
+    "ffd8b0a47179508f",
+    "62b5282e095502e3",
+    "b7bc836d64340157",
+    "c4763f32d22008fa",
+    "59ebfca6b6912e61",
+    "b68c4b931d4e16b3",
+    "49a3f0e5d36569fd",
+    "722fbbe47d515c63",
+    "9bcea3d5a5258517",
+    "4c0fb4da707b7b2d",
+    "8d2a1582bb1f4add",
+    "8a8ce173da84ebee"
   ],
   "pinned": {
     "show": true,
