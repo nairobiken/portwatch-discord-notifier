@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-11T21:17:12.380Z",
   "community_updated": null,
-  "mods_updated": "2026-12-11T21:07:00.679Z",
+  "mods_updated": "2026-12-11T22:24:32.494Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "local-achievements",
     "lard-s-speedometer",
     "leonida-patrol",
     "gta-6-custom-radio-station",
