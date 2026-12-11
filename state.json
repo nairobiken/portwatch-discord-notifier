@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-11T19:41:12.270Z",
+  "updated": "2026-12-11T20:24:22.602Z",
   "community_updated": null,
-  "mods_updated": "2026-12-11T19:53:08.399Z",
+  "mods_updated": "2026-12-11T20:24:08.666Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1199,6 +1199,7 @@
     }
   },
   "news_ids": [
+    "2026-12-11-take-two-takes-its-gta-vi-port-crackdown",
     "2026-12-08-mods-catalogue",
     "2026-12-06-fps-estimator-stats-redesign",
     "2026-12-01-take-two-dmca-victory",
@@ -1358,7 +1359,20 @@
     "menyoo-dx12",
     "vise"
   ],
-  "editorial_hashes": [],
+  "editorial_hashes": [
+    "8a99f3bc18f3fd91",
+    "77e50f7e9ba2a287",
+    "c9b2af75eecaeecb",
+    "5f169ad683ef60b1",
+    "3676e8057430b39b",
+    "4edfddf07e585730",
+    "a15a80c297949491",
+    "dfd9ec59f9af2929",
+    "21c593214710e894",
+    "dfd9ec59f9af2929",
+    "ef6614672fd54577",
+    "be5ec5da4b6bfa91"
+  ],
   "pinned": {
     "show": true,
     "text": "Kelvaroq is the best build right now in my opinion just private for now. Best launcher and in-game overlay I've seen so far and the team is very professional!",
