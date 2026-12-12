@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-11T21:17:12.380Z",
+  "updated": "2026-12-12T00:17:29.530Z",
   "community_updated": null,
-  "mods_updated": "2026-12-11T22:24:32.494Z",
+  "mods_updated": "2026-12-12T00:24:02.393Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,7 +1266,6 @@
   ],
   "mod_ids": [
     "local-achievements",
-    "lard-s-speedometer",
     "leonida-patrol",
     "gta-6-custom-radio-station",
     "furrvi-launcher",
@@ -1360,18 +1359,17 @@
     "vise"
   ],
   "editorial_hashes": [
-    "ffd8b0a47179508f",
-    "62b5282e095502e3",
-    "b7bc836d64340157",
-    "c4763f32d22008fa",
-    "59ebfca6b6912e61",
-    "b68c4b931d4e16b3",
-    "49a3f0e5d36569fd",
-    "722fbbe47d515c63",
-    "9bcea3d5a5258517",
-    "4c0fb4da707b7b2d",
-    "8d2a1582bb1f4add",
-    "8a8ce173da84ebee"
+    "cbd75c9c04ec1f8f",
+    "1d115ef36d76828e",
+    "2da961c287962ea0",
+    "73f1a075977387d0",
+    "6eaf333483deaeab",
+    "6fc912a13e488b46",
+    "1e0222faf4e07693",
+    "eb107d198a0e1a7f",
+    "968f196e3baf0965",
+    "250dff91f063d9d3",
+    "49738affa3a5af64"
   ],
   "pinned": {
     "show": true,
