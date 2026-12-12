@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-12T00:17:29.530Z",
+  "updated": "2026-12-12T03:17:29.468Z",
   "community_updated": null,
-  "mods_updated": "2026-12-12T00:24:02.393Z",
+  "mods_updated": "2026-12-12T02:24:32.214Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1359,17 +1359,7 @@
     "vise"
   ],
   "editorial_hashes": [
-    "cbd75c9c04ec1f8f",
-    "1d115ef36d76828e",
-    "2da961c287962ea0",
-    "73f1a075977387d0",
-    "6eaf333483deaeab",
-    "6fc912a13e488b46",
-    "1e0222faf4e07693",
-    "eb107d198a0e1a7f",
-    "968f196e3baf0965",
-    "250dff91f063d9d3",
-    "49738affa3a5af64"
+    "3227f1bed11f9c79"
   ],
   "pinned": {
     "show": true,
