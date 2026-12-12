@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-12T12:17:22.905Z",
   "community_updated": null,
-  "mods_updated": "2026-12-12T12:24:38.103Z",
+  "mods_updated": "2026-12-12T14:24:33.992Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "insidefm",
     "vodka-simulation-patch",
     "lucia-bust-fit",
     "mandy-love-total-voice-replacement",
