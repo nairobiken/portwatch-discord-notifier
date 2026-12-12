@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-12T12:17:22.905Z",
+  "updated": "2026-12-12T15:17:29.526Z",
   "community_updated": null,
-  "mods_updated": "2026-12-12T14:24:33.992Z",
+  "mods_updated": "2026-12-12T16:24:23.167Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vicecrash",
+    "gta-6-save-to-anything",
     "insidefm",
     "vodka-simulation-patch",
     "lucia-bust-fit",
