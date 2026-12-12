@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-12T03:17:29.468Z",
+  "updated": "2026-12-12T09:17:11.906Z",
   "community_updated": null,
-  "mods_updated": "2026-12-12T02:24:32.214Z",
+  "mods_updated": "2026-12-12T10:24:17.796Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "mandy-love-total-voice-replacement",
+    "leonida-interactive-map-overlay",
     "local-achievements",
     "leonida-patrol",
     "gta-6-custom-radio-station",
@@ -1358,9 +1360,7 @@
     "menyoo-dx12",
     "vise"
   ],
-  "editorial_hashes": [
-    "3227f1bed11f9c79"
-  ],
+  "editorial_hashes": [],
   "pinned": {
     "show": true,
     "text": "Kelvaroq is the best build right now in my opinion just private for now. Best launcher and in-game overlay I've seen so far and the team is very professional!",
