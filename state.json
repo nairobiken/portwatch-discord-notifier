@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-12T18:17:26.077Z",
+  "updated": "2026-12-12T21:17:30.000Z",
   "community_updated": null,
-  "mods_updated": "2026-12-12T18:24:36.429Z",
+  "mods_updated": "2026-12-12T22:24:37.529Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "karma-control",
     "americasm",
     "kozaku-launcher",
     "grand-theft-menu-gtm",
@@ -1276,6 +1277,7 @@
     "mandy-love-total-voice-replacement",
     "leonida-interactive-map-overlay",
     "local-achievements",
+    "lard-s-speedometer",
     "leonida-patrol",
     "gta-6-custom-radio-station",
     "furrvi-launcher",
