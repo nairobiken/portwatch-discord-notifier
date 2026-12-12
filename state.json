@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-12T09:17:11.906Z",
+  "updated": "2026-12-12T12:17:22.905Z",
   "community_updated": null,
-  "mods_updated": "2026-12-12T10:24:17.796Z",
+  "mods_updated": "2026-12-12T12:24:38.103Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vodka-simulation-patch",
+    "lucia-bust-fit",
     "mandy-love-total-voice-replacement",
     "leonida-interactive-map-overlay",
     "local-achievements",
