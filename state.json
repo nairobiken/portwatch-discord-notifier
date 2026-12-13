@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-13T03:17:25.041Z",
+  "updated": "2026-12-13T06:17:29.397Z",
   "community_updated": null,
-  "mods_updated": "2026-12-13T04:24:26.204Z",
+  "mods_updated": "2026-12-13T06:24:18.158Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "openvault",
+    "sprint-indoors-hotel-fast-travel",
+    "ultimate-edition-gta",
     "nuance",
     "brokestar-mp",
     "yt-playlist-radio-vodka-edition",
