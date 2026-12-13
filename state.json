@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-13T18:17:29.785Z",
   "community_updated": null,
-  "mods_updated": "2026-12-13T18:24:26.797Z",
+  "mods_updated": "2026-12-13T20:24:50.790Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "causeway-bank",
     "gta-modding-sdk",
     "deezer-radio",
     "audacity-6-modloader",
