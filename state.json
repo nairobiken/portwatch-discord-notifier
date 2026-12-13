@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-13T06:17:29.397Z",
   "community_updated": null,
-  "mods_updated": "2026-12-13T06:24:18.158Z",
+  "mods_updated": "2026-12-13T08:24:43.539Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vice-launcher",
     "openvault",
     "sprint-indoors-hotel-fast-travel",
     "ultimate-edition-gta",
