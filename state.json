@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-13T06:17:29.397Z",
+  "updated": "2026-12-13T12:17:04.252Z",
   "community_updated": null,
-  "mods_updated": "2026-12-13T08:24:43.539Z",
+  "mods_updated": "2026-12-13T12:24:43.878Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1286,6 +1286,7 @@
     "lucia-bust-fit",
     "mandy-love-total-voice-replacement",
     "leonida-interactive-map-overlay",
+    "spectrelaunchervi",
     "local-achievements",
     "lard-s-speedometer",
     "leonida-patrol",
