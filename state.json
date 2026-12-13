@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-12T21:17:30.000Z",
+  "updated": "2026-12-13T00:17:29.803Z",
   "community_updated": null,
-  "mods_updated": "2026-12-12T22:24:37.529Z",
+  "mods_updated": "2026-12-13T00:24:20.992Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,11 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "brokestar-mp",
+    "yt-playlist-radio-vodka-edition",
+    "scarlett-server",
+    "gta6repo-launcher",
+    "hleb-launcher",
     "karma-control",
     "americasm",
     "kozaku-launcher",
