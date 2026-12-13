@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-13T15:17:30.097Z",
+  "updated": "2026-12-13T18:17:29.785Z",
   "community_updated": null,
-  "mods_updated": "2026-12-13T16:24:38.001Z",
+  "mods_updated": "2026-12-13T18:24:26.797Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "gta-modding-sdk",
+    "deezer-radio",
+    "audacity-6-modloader",
     "viceradio",
     "vice-menu",
     "vibrant-emergency-lighting-enhancement",
