@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-14T09:17:03.746Z",
+  "updated": "2026-12-14T12:17:29.595Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T10:24:52.939Z",
+  "mods_updated": "2026-12-14T12:25:07.498Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "french-touch",
     "light-launcher",
     "mission-moments-replay",
     "honor-editor",
