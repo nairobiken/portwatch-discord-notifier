@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-14T03:17:29.445Z",
+  "updated": "2026-12-14T06:17:14.113Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T04:24:51.317Z",
+  "mods_updated": "2026-12-14T06:24:48.842Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "honor-editor",
+    "no-honor",
     "gta-vi-rich-presence",
     "vi-radio-apple-music-edition",
     "sixm-sixm-win",
