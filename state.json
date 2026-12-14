@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-14T18:17:21.941Z",
+  "updated": "2026-12-14T21:17:29.907Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T20:25:01.177Z",
+  "mods_updated": "2026-12-14T22:25:09.649Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "keyboard-rgb",
+    "leonida-map-tracker",
     "ahmad",
     "taxi-leonida",
     "fight-club",
