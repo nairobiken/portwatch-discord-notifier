@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-14T18:17:21.941Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T18:24:56.690Z",
+  "mods_updated": "2026-12-14T20:25:01.177Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1276,6 +1276,7 @@
     "gta-vi-lithuanian-translation-gta-kaunas",
     "ignite",
     "extendedshops",
+    "larpx-launcher",
     "french-touch",
     "light-launcher",
     "mission-moments-replay",
