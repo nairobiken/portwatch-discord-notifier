@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-14T15:17:29.521Z",
+  "updated": "2026-12-14T18:17:21.941Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T16:28:48.417Z",
+  "mods_updated": "2026-12-14T18:24:56.690Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,11 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "ahmad",
+    "taxi-leonida",
+    "fight-club",
+    "npc-clothing-1-3-0",
+    "vice-knights-vi",
     "leonida-voices",
     "vise-street-scene",
     "favela",
