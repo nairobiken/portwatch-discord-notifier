@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-14T06:17:14.113Z",
+  "updated": "2026-12-14T09:17:03.746Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T06:24:48.842Z",
+  "mods_updated": "2026-12-14T10:24:52.939Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "light-launcher",
+    "mission-moments-replay",
     "honor-editor",
     "no-honor",
     "gta-vi-rich-presence",
