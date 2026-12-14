@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-13T21:17:29.691Z",
+  "updated": "2026-12-14T00:17:15.114Z",
   "community_updated": null,
-  "mods_updated": "2026-12-13T22:24:50.991Z",
+  "mods_updated": "2026-12-14T00:24:28.367Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "kerosene-trainer-espa-ol-es-419",
+    "gtavi-vr",
     "workshopvi-trainer",
     "heavyweight-kerosene",
     "leekvi",
