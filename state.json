@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-14T12:17:29.595Z",
+  "updated": "2026-12-14T15:17:29.521Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T14:26:50.292Z",
+  "mods_updated": "2026-12-14T16:28:48.417Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "leonida-voices",
+    "vise-street-scene",
     "favela",
     "gta-vi-lithuanian-translation-gta-kaunas",
     "ignite",
