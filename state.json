@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-15T12:17:03.998Z",
+  "updated": "2026-12-15T15:17:18.213Z",
   "community_updated": null,
-  "mods_updated": "2026-12-15T12:25:25.193Z",
+  "mods_updated": "2026-12-15T16:25:23.408Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,10 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "lootgoblin-tracker",
+    "wheel-bridge-0-3-0-beta-racing-wheel-sup",
+    "qq-music-radio-qq",
+    "viceunbound",
     "rampages",
     "evail-speedometer",
     "scripthook-vi",
@@ -1421,7 +1425,6 @@
     "manual-6",
     "vicemods6-app",
     "hdr-larp",
-    "ignition",
     "minixs-launcher",
     "kerosene",
     "americaslauncher",
