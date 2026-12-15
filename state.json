@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-15T18:17:29.890Z",
+  "updated": "2026-12-15T21:17:19.294Z",
   "community_updated": null,
-  "mods_updated": "2026-12-15T18:25:15.823Z",
+  "mods_updated": "2026-12-15T22:25:38.430Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,10 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "fruitbowl-custom-apps-ifruit-irl-compani",
+    "gta-vi-t-rk-e-yama-100-turkish-localizat",
+    "ez-kerosene",
+    "rotating-quicksave-autosave",
     "minepunk-vi-gta-vi-minecraft",
     "splitpath-kerosene",
     "vexar-discordport-vi",
