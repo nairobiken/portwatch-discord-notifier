@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-14T21:17:29.907Z",
+  "updated": "2026-12-15T00:17:04.591Z",
   "community_updated": null,
-  "mods_updated": "2026-12-14T22:25:09.649Z",
+  "mods_updated": "2026-12-15T00:25:08.956Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "florinida-fr",
     "keyboard-rgb",
     "leonida-map-tracker",
     "ahmad",
