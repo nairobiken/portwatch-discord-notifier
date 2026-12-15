@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-15T15:17:18.213Z",
+  "updated": "2026-12-15T18:17:29.890Z",
   "community_updated": null,
-  "mods_updated": "2026-12-15T16:25:23.408Z",
+  "mods_updated": "2026-12-15T18:25:15.823Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "minepunk-vi-gta-vi-minecraft",
+    "splitpath-kerosene",
+    "vexar-discordport-vi",
     "lootgoblin-tracker",
     "wheel-bridge-0-3-0-beta-racing-wheel-sup",
     "qq-music-radio-qq",
