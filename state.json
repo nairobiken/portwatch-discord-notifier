@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-15T00:17:04.591Z",
   "community_updated": null,
-  "mods_updated": "2026-12-15T00:25:08.956Z",
+  "mods_updated": "2026-12-15T02:25:07.662Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "x3gps",
+    "sanlauncher",
     "florinida-fr",
     "keyboard-rgb",
     "leonida-map-tracker",
