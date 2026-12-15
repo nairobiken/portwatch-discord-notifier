@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-15T09:17:09.613Z",
+  "updated": "2026-12-15T12:17:03.998Z",
   "community_updated": null,
-  "mods_updated": "2026-12-15T10:25:08.279Z",
+  "mods_updated": "2026-12-15T12:25:25.193Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,10 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "rampages",
+    "evail-speedometer",
+    "scripthook-vi",
+    "vodka-voice-navigation",
     "ifruit-store",
     "show-me-the-logos",
     "rocket-powered-motorcycle-glider",
