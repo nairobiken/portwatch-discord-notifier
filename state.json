@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-15T06:17:07.975Z",
+  "updated": "2026-12-15T09:17:09.613Z",
   "community_updated": null,
-  "mods_updated": "2026-12-15T06:24:57.842Z",
+  "mods_updated": "2026-12-15T10:25:08.279Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1265,6 +1265,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "ifruit-store",
     "show-me-the-logos",
     "rocket-powered-motorcycle-glider",
     "radio-swap-vi",
