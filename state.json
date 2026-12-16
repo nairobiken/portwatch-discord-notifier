@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-16T00:17:29.607Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T00:25:25.030Z",
+  "mods_updated": "2026-12-16T02:25:26.236Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "bettersettings",
+    "leonida-exchange",
     "fruitbowl-custom-apps-ifruit-irl-compani",
     "gta-vi-t-rk-e-yama-100-turkish-localizat",
     "ez-kerosene",
