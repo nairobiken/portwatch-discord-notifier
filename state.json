@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-16T12:17:19.105Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T12:25:28.583Z",
+  "mods_updated": "2026-12-16T14:25:43.876Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vi-trainer",
+    "lucia-morph",
     "vise-tobii",
     "doloresgotchi-ifruit-store-app",
     "mktrainervi",
