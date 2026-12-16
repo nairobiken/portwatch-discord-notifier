@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-16T12:17:19.105Z",
+  "updated": "2026-12-16T15:17:30.175Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T14:25:43.876Z",
+  "mods_updated": "2026-12-16T16:25:14.762Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vi-dualsense-audio",
+    "vice-restoration",
     "vi-trainer",
     "lucia-morph",
     "vise-tobii",
