@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-16T06:17:17.824Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T06:25:01.446Z",
+  "mods_updated": "2026-12-16T08:25:38.708Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "mktrainervi",
+    "radio-wheel",
+    "holo-player-skin",
     "riptide",
     "itsnotpasttelito-vi",
     "radio-subs-radio-podcast-subtitles",
