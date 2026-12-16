@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-16T06:17:17.824Z",
+  "updated": "2026-12-16T09:17:14.307Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T08:25:38.708Z",
+  "mods_updated": "2026-12-16T10:25:22.717Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "doloresgotchi-ifruit-store-app",
     "mktrainervi",
     "radio-wheel",
     "holo-player-skin",
