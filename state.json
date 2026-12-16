@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-16T00:17:29.607Z",
+  "updated": "2026-12-16T03:17:29.728Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T02:25:26.236Z",
+  "mods_updated": "2026-12-16T04:25:28.827Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "safeexit",
+    "mimi-s-police-overhaul",
     "bettersettings",
     "leonida-exchange",
     "fruitbowl-custom-apps-ifruit-irl-compani",
@@ -1442,12 +1444,7 @@
     "menyoo-dx12",
     "vise"
   ],
-  "editorial_hashes": [
-    "1c153426ef9e5f9a",
-    "23c52242de776505",
-    "92593ecd3453d01d",
-    "286c437467bd8a87"
-  ],
+  "editorial_hashes": [],
   "pinned": {
     "show": true,
     "text": "Ok so I've decided to remove RT off builds from the race so every build from now on is only scored on RT on, also a lot of people have been abusing our community testing system to push fake builds, I'm working on it",
