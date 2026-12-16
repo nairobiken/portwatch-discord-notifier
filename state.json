@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-16T18:17:29.794Z",
+  "updated": "2026-12-16T21:17:27.357Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T20:08:31.520Z",
+  "mods_updated": "2026-12-16T22:25:37.900Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,11 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "xel-framework",
+    "fastermp",
+    "vi-presence",
+    "nofilter",
+    "pet-menu",
     "gta6-wheel",
     "radio-volume-control",
     "vi-dualsense-audio",
