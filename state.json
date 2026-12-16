@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-16T03:17:29.728Z",
+  "updated": "2026-12-16T06:17:17.824Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T04:25:28.827Z",
+  "mods_updated": "2026-12-16T06:25:01.446Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "riptide",
+    "itsnotpasttelito-vi",
+    "radio-subs-radio-podcast-subtitles",
     "safeexit",
     "mimi-s-police-overhaul",
     "bettersettings",
