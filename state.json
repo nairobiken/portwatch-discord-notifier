@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-15T21:17:19.294Z",
+  "updated": "2026-12-16T00:17:29.607Z",
   "community_updated": null,
   "mods_updated": "2026-12-15T22:25:38.430Z",
   "team_bars": {},
@@ -1231,6 +1231,7 @@
     "2026-11-16-kurtaj-plea"
   ],
   "dmca_paths": [
+    "2026/12/2026-12-15-take-two.md",
     "2026/12/2026-12-03-take-two.md",
     "2026/12/2026-12-03-take-two-2.md",
     "2026/12/2026-12-03-take-two-3.md",
@@ -1439,7 +1440,12 @@
     "menyoo-dx12",
     "vise"
   ],
-  "editorial_hashes": [],
+  "editorial_hashes": [
+    "1c153426ef9e5f9a",
+    "23c52242de776505",
+    "92593ecd3453d01d",
+    "286c437467bd8a87"
+  ],
   "pinned": {
     "show": true,
     "text": "Kelvaroq is the best build right now in my opinion just private for now. Best launcher and in-game overlay I've seen so far and the team is very professional!",
