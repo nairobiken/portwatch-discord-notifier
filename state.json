@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-16T00:17:29.607Z",
   "community_updated": null,
-  "mods_updated": "2026-12-15T22:25:38.430Z",
+  "mods_updated": "2026-12-16T00:25:25.030Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1448,9 +1448,9 @@
   ],
   "pinned": {
     "show": true,
-    "text": "Kelvaroq is the best build right now in my opinion just private for now. Best launcher and in-game overlay I've seen so far and the team is very professional!",
+    "text": "Ok so I've decided to remove RT off builds from the race so every build from now on is only scored on RT on, also a lot of people have been abusing our community testing system to push fake builds, I'm working on it",
     "gif": "",
-    "updated": "2026-12-11T18:27:33Z",
+    "updated": "2026-12-16T00:37:35Z",
     "name": "4lwayz",
     "avatar": "assets/img/4lwayz-2.jpg"
   }
