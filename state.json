@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-17T06:17:29.509Z",
+  "updated": "2026-12-17T09:17:29.539Z",
   "community_updated": null,
-  "mods_updated": "2026-12-17T06:25:33.942Z",
+  "mods_updated": "2026-12-17T10:25:36.837Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,10 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "larp-bot",
+    "kmod",
+    "palm-mod-manager",
+    "vice-patch",
     "vice-living",
     "nativefirstperson",
     "vicepeds",
