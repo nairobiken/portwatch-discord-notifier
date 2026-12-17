@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-17T18:17:29.729Z",
+  "updated": "2026-12-17T21:17:28.936Z",
   "community_updated": null,
-  "mods_updated": "2026-12-17T20:26:09.454Z",
+  "mods_updated": "2026-12-17T22:26:03.180Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "launcher-icon",
+    "vi-copblips",
     "keepheadphones",
     "vehicle-forge",
     "galleryexporter",
@@ -1276,6 +1278,7 @@
     "jacked-music-player-app",
     "gtavimap-native",
     "gps-heads-up-display",
+    "six-apples-launcher",
     "lyox-launcher",
     "leonidafpv-fpv-drone-flight",
     "ultimate-unlocker",
