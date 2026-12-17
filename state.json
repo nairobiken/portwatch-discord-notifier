@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-17T12:17:17.210Z",
   "community_updated": null,
-  "mods_updated": "2026-12-17T12:25:59.014Z",
+  "mods_updated": "2026-12-17T14:26:06.371Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "lyox-launcher",
+    "leonidafpv-fpv-drone-flight",
     "ultimate-unlocker",
     "larp-bot",
     "kmod",
