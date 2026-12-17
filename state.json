@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-17T03:17:15.214Z",
+  "updated": "2026-12-17T06:17:29.509Z",
   "community_updated": null,
-  "mods_updated": "2026-12-17T04:25:37.276Z",
+  "mods_updated": "2026-12-17T06:25:33.942Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vice-living",
     "nativefirstperson",
     "vicepeds",
     "vault-sticky-bombs",
