@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-17T18:17:29.729Z",
   "community_updated": null,
-  "mods_updated": "2026-12-17T18:26:00.007Z",
+  "mods_updated": "2026-12-17T20:26:09.454Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "keepheadphones",
+    "vehicle-forge",
     "galleryexporter",
     "allgarages99",
     "skyline",
