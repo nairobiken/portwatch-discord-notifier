@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-16T21:17:27.357Z",
+  "updated": "2026-12-17T00:17:29.539Z",
   "community_updated": null,
-  "mods_updated": "2026-12-16T22:25:37.900Z",
+  "mods_updated": "2026-12-17T00:25:41.203Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,10 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "larp-coop",
+    "completionistvi",
+    "bank-heist-mod",
+    "sorry-officer",
     "xel-framework",
     "fastermp",
     "vi-presence",
@@ -1288,6 +1292,7 @@
     "safeexit",
     "mimi-s-police-overhaul",
     "bettersettings",
+    "spotify-radio-gta-vi",
     "leonida-exchange",
     "fruitbowl-custom-apps-ifruit-irl-compani",
     "gta-vi-t-rk-e-yama-100-turkish-localizat",
