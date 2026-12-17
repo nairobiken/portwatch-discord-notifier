@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-17T00:17:29.539Z",
   "community_updated": null,
-  "mods_updated": "2026-12-17T00:25:41.203Z",
+  "mods_updated": "2026-12-17T02:25:19.157Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "vicepeds",
+    "vault-sticky-bombs",
+    "snap-gun-quick",
     "larp-coop",
     "completionistvi",
     "bank-heist-mod",
