@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-18T06:17:26.542Z",
+  "updated": "2026-12-18T09:17:29.552Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T08:26:06.993Z",
+  "mods_updated": "2026-12-18T10:26:26.805Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "native-quit",
     "islamic-gta",
     "frame-generation-but-better",
     "real-garages-vi",
