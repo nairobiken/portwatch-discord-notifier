@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-18T09:17:29.552Z",
+  "updated": "2026-12-18T12:17:25.624Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T10:26:26.805Z",
+  "mods_updated": "2026-12-18T12:26:11.103Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "6mp-smp-launcher",
     "native-quit",
     "islamic-gta",
     "frame-generation-but-better",
