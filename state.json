@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-17T21:17:28.936Z",
+  "updated": "2026-12-18T00:17:22.354Z",
   "community_updated": null,
-  "mods_updated": "2026-12-17T22:26:03.180Z",
+  "mods_updated": "2026-12-18T02:25:58.592Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "grooveanywhere",
+    "octane",
     "launcher-icon",
     "vi-copblips",
     "keepheadphones",
