@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-18T12:17:25.624Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T12:26:11.103Z",
+  "mods_updated": "2026-12-18T14:26:10.736Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "eq-transmission-control",
     "6mp-smp-launcher",
     "native-quit",
     "islamic-gta",
