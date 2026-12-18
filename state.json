@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-18T18:17:29.847Z",
+  "updated": "2026-12-18T21:17:29.832Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T20:26:21.494Z",
+  "mods_updated": "2026-12-18T22:25:51.884Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "companion-pets-k9",
     "scamduel",
     "vicex",
     "gta-vi-rpc",
