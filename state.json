@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-18T00:17:22.354Z",
+  "updated": "2026-12-18T03:17:13.176Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T02:25:58.592Z",
+  "mods_updated": "2026-12-18T04:26:10.336Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "real-garages-vi",
+    "german-touch",
+    "real-android-phone",
     "grooveanywhere",
     "octane",
     "launcher-icon",
