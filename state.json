@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-18T15:17:29.960Z",
+  "updated": "2026-12-18T18:17:29.847Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T16:26:16.685Z",
+  "mods_updated": "2026-12-18T18:25:57.625Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "mimivin",
     "vice-city-fpv",
     "eq-transmission-control",
     "6mp-smp-launcher",
