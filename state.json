@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-18T18:17:29.847Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T18:25:57.625Z",
+  "mods_updated": "2026-12-18T20:26:21.494Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "scamduel",
+    "vicex",
+    "gta-vi-rpc",
     "mimivin",
     "vice-city-fpv",
     "eq-transmission-control",
