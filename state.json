@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-18T03:17:13.176Z",
+  "updated": "2026-12-18T06:17:26.542Z",
   "community_updated": null,
-  "mods_updated": "2026-12-18T04:26:10.336Z",
+  "mods_updated": "2026-12-18T06:25:44.957Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1268,6 +1268,7 @@
   "mod_ids": [
     "real-garages-vi",
     "german-touch",
+    "vodka-rdna-xefg-x4x6",
     "real-android-phone",
     "grooveanywhere",
     "octane",
