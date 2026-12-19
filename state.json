@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-19T12:17:29.590Z",
+  "updated": "2026-12-19T18:17:26.785Z",
   "community_updated": null,
-  "mods_updated": "2026-12-19T14:26:06.131Z",
+  "mods_updated": "2026-12-19T18:26:12.925Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "topper-trainer",
     "openrage-browse-and-search-rpf-archives-",
     "volumetiers",
     "leonida-shiftworks",
