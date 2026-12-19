@@ -2,7 +2,7 @@
   "schema_version": 4,
   "updated": "2026-12-19T00:17:23.314Z",
   "community_updated": null,
-  "mods_updated": "2026-12-19T00:26:02.343Z",
+  "mods_updated": "2026-12-19T02:26:08.994Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,8 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "help-me",
+    "vimp-vimp",
     "dualsense-lightbar-indicator",
     "companion-pets-k9",
     "scamduel",
