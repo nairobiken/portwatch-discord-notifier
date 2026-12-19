@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-19T00:17:23.314Z",
+  "updated": "2026-12-19T03:17:03.943Z",
   "community_updated": null,
-  "mods_updated": "2026-12-19T02:26:08.994Z",
+  "mods_updated": "2026-12-19T04:26:15.981Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,9 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "tcat-s-aio",
+    "leonida-account",
+    "vanity-custom-license-plates",
     "help-me",
     "vimp-vimp",
     "dualsense-lightbar-indicator",
