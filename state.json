@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "updated": "2026-12-19T06:17:20.935Z",
+  "updated": "2026-12-19T09:17:14.940Z",
   "community_updated": null,
-  "mods_updated": "2026-12-19T08:25:58.004Z",
+  "mods_updated": "2026-12-19T10:26:08.754Z",
   "team_bars": {},
   "lab_builds": {
     "victory-nvidia": {
@@ -1266,6 +1266,7 @@
     "avatarmanz/victory-7900xtx"
   ],
   "mod_ids": [
+    "volumetiers",
     "leonida-shiftworks",
     "bikestripper",
     "tcat-s-aio",
